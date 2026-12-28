@@ -66,7 +66,8 @@
       c[3]++;
       const i = c[0];
       const first = c[3] === 1 && !c[4], w = !!(Z.items[id] && Z.items[id].k === 'w');
-      if (i === 0) { c[0] = c[5] ? Math.max(2, Math.round(c[5] * .4)) : first ? (w ? 2 : 14) : 1; c.length = 5; } // una frase bien hecha a la primera no necesita volver pronto: sus palabras ya se repasan solas
+      if (i === 0) c[0] = c[5] ? 1 : first ? (w ? 2 : 14) : 1; // una frase bien hecha a la primera no necesita volver pronto: sus palabras ya se repasan solas
+      else if (c[5]) { c[0] = Math.max(3, Math.round(c[5] * .4)); c.length = 5; } // olvidada y recuperada: vuelve a parte de su intervalo
       else c[0] = i < 3 ? 5 : Math.min(240, Math.max(i + 2, Math.round(i * (soft ? 1.5 : c[1]))));
       if (!soft) c[1] = Math.min(2.8, c[1] + 0.03);
       const fz = c[0] >= 7 ? Math.round((Math.random() - 0.5) * c[0] * 0.2) : 0; // reparte los repasos

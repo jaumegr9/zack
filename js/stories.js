@@ -90,7 +90,7 @@
     let h = '', sec = -1, k = 0;
     for (const s of data()) {
       const u = unitOf(s), i = u < 0 ? 0 : Z.units[u].sec, q = Z.sections[i];
-      if (i !== sec) { sec = i; h += `<div class="hs-sec"><span class="${q.ink ? 'k' : ''}" style="background:${q.c}">${q.line}</span>${esc(q.t)}</div>`; }
+      if (i !== sec) { sec = i; h += `<div class="hs-sec"><span>${q.line}</span>${esc(q.t)}</div>`; }
       const p = get(s.id); k++;
       h += `<button class="hs-it ${p.d ? 'done' : ''} ${ready(s) || p.d ? '' : 'far'} ${nx && nx.id === s.id ? 'next' : ''}" data-h="open" data-v="${s.id}"><span class="hs-n">${p.d ? I.ok : k}</span><div><b lang="de">${esc(s.t)}</b><small>${esc(sub(s))}</small></div></button>`;
     }
