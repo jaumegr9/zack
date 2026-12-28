@@ -44,7 +44,7 @@ Nora|Martí Vidal? Das ist mein Opa!|¿Martí Vidal? ¡Es mi abuelo!
 Emil|Er ist jung, und er ist nicht allein. Eine Frau ist auch da.|Es joven y no está solo. También hay una mujer.
 Nora|Wo sind sie?|¿Dónde están?
 Emil|In Berlin.|En Berlín.
-|Nora wartet kurz. Opa redet viel, aber nie redet er von Berlin.|Nora espera un momento. El abuelo habla mucho, pero nunca habla de Berlín.
+|Nora wartet kurz. Opa redet viel, aber er redet nie von Berlin.|Nora espera un momento. El abuelo habla mucho, pero nunca habla de Berlín.
 Nora|Wer ist die Frau?|¿Quién es la mujer?
 Emil|Sie heißt Greta. Greta ist meine Oma.|Se llama Greta. Greta es mi abuela.
 |Es ist zwölf Uhr. Morgen ist Montag, und Nora hat Schule.|Son las doce. Mañana es lunes y Nora tiene clase.
@@ -65,7 +65,7 @@ kurz = un momento (kurz: corto)`,
 qs: [
 ['¿Quién es Martí Vidal?', 'El abuelo de Nora', 'El padre de Emil', 'Un profesor de alemán', 'Nora lo reconoce enseguida: «Das ist mein Opa!».'],
 ['Was hat Emil?', 'Ein Foto', 'Ein Handy von Nora', 'Eine Schwester in Spanien', '«Ich habe hier ein Foto»: en él salen Martí y Greta.'],
-['¿Qué le sorprende a Nora?', 'Su abuelo nunca ha hablado de Berlín', 'Su abuelo vive en Berlín', 'Emil habla español', '«Nie redet er von Berlin»: «nie» es nunca.']] },
+['¿Qué le sorprende a Nora?', 'Su abuelo nunca ha hablado de Berlín', 'Su abuelo vive en Berlín', 'Emil habla español', '«Er redet nie von Berlin»: «nie» es nunca.']] },
 
 { id: 'h-zimmer', u: 'u8', t: 'Zimmer frei', d: 'Un piso perfecto, según el casero.', intro: 'Paul busca habitación en Hamburgo. El señor Krause le enseña el piso y todo le parece estupendo.',
 text: `
@@ -120,7 +120,7 @@ Emil|Komisch. Meine Oma hat ein Buch. Es ist sehr alt.|Qué raro. Mi abuela tien
 Emil|Im Buch ist ein Name: „Dein Martí“.|En el libro hay un nombre: «Tu Martí».
 Emil|Und auch eine Zahl: 24.|Y también un número: 24.
 Nora|Vierundzwanzig? Was ist das?|¿Veinticuatro? ¿Qué es eso?
-Emil|Das weiß auch meine Oma nicht. Vielleicht weiß es dein Opa.|Eso tampoco lo sabe mi abuela. Quizá lo sepa tu abuelo.`,
+Emil|Das sagt meine Oma nicht. Vielleicht sagt es dein Opa.|Eso no me lo dice mi abuela. Quizá te lo diga tu abuelo.`,
 gloss: `
 Noras = de Nora
 fünfundachtzig = ochenta y cinco
@@ -138,7 +138,7 @@ qs: [
 ['¿Qué dice el abuelo de la mujer?', 'Que no la conoce', 'Que es su hermana', 'Que vive en Barcelona', '«Ich kenne die Frau nicht». Con personas se usa «kennen», no «wissen».'],
 ['¿Por qué sospechamos que miente?', 'Le tiembla la mano', 'Se ríe mucho', 'Habla alemán', '«Seine Hand ist nicht ruhig»: la mano lo delata.'],
 ['Was ist im Buch von Greta?', 'Ein Name und eine Zahl', 'Ein Foto von Nora', 'Viel Geld', '«Dein Martí» y el número 24.'],
-['¿Quién sabe seguro qué significa el 24?', 'Todavía nadie lo ha dicho', 'Greta', 'Emil', 'Greta no lo sabe, y Emil cree que «vielleicht» lo sabe el abuelo.']] },
+['¿Quién sabe seguro qué significa el 24?', 'Todavía nadie lo ha dicho', 'Greta', 'Emil', 'Greta no quiere decirlo, y Emil cree que «vielleicht» lo dirá el abuelo.']] },
 
 { id: 'h-rechnung', u: 'u15', t: 'Zusammen oder getrennt?', d: 'Una primera cita, un restaurante caro y un problema.', intro: 'Lukas invita a Sofie a cenar. En Alemania, al pagar, te preguntan «zusammen oder getrennt?»: ¿todo junto o por separado?',
 text: `
@@ -189,7 +189,7 @@ qs: [
 
 { id: 'h-n3', u: 'u15', t: 'Greta 3: Die Dose', d: 'En la cocina del abuelo hay una lata que nadie abre.', intro: 'El abuelo Martí dice que no conoce a Greta. Nora va a verlo un sábado por la mañana, sin avisar.',
 text: `
-|Am Samstag besucht Nora ihren Opa. Sie bringt Brot, Käse und eine Schokolade.|El sábado Nora visita a su abuelo. Lleva pan, queso y una tableta de chocolate.
+|Am Samstag besucht Nora ihren Opa. Sie bringt Brot, Käse und Schokolade.|El sábado Nora visita a su abuelo. Lleva pan, queso y chocolate.
 Opa|Nora! Möchtest du einen Kaffee?|¡Nora! ¿Quieres un café?
 Nora|Ja, gern. Ich mache ihn. Bleib hier!|Sí, con gusto. Lo hago yo. ¡Quédate aquí!
 |In der Küche sucht sie den Kaffee. Es gibt drei Dosen.|En la cocina busca el café. Hay tres latas.
@@ -286,7 +286,7 @@ Nora|Emil lädt mich ein. Ich will nach Berlin fahren.|Emil me invita. Quiero ir
 Opa|Nein! Du darfst nicht fahren.|¡No! No puedes ir.
 Nora|Im Mai bin ich achtzehn. Dann darf ich alles.|En mayo cumplo dieciocho. Entonces podré hacerlo todo.
 |Opa steht auf, geht in die Küche und kommt zurück.|El abuelo se levanta, va a la cocina y vuelve.
-|Er hat den Schlüssel und eine Schokolade.|Trae la llave y una tableta de chocolate.
+|Er hat den Schlüssel und eine Tafel Schokolade.|Trae la llave y una tableta de chocolate.
 Opa|Also gut. Du fährst. Aber du musst drei Sachen machen.|Está bien. Irás. Pero tienes que hacer tres cosas.
 Opa|Nimm den Schlüssel mit. Ruf mich jeden Tag an.|Llévate la llave. Llámame todos los días.
 Nora|Und die dritte Sache?|¿Y la tercera cosa?
@@ -311,6 +311,7 @@ zurück = de vuelta («kommt zurück»: vuelve)
 einer = una (dativo)
 in = en, a
 gib = da (geben)
+Tafel = la tableta
 nimm = coge («nimm mit»: llévate)
 ruf = llama («ruf an»: llama por teléfono)
 an = parte de «anrufen» (llamar)
@@ -366,13 +367,13 @@ ab = parte de «abbiegen» (girar)
 biegen = «biegen ab»: girar`,
 qs: [
 ['¿Por qué no puede girar a la izquierda?', 'Hay un parque', 'Hay un atasco', 'Hay una iglesia', '«Links ist ein Park»: ahí no se puede circular.'],
-['Wo muss Herr Blum rechts fahren?', 'Hinter der Kirche', 'Vor der Brücke', 'Neben dem Park', '«Hinter der Kirche rechts»: dativo, porque dice dónde.'],
+['Wo muss Herr Blum rechts abbiegen?', 'Hinter der Kirche', 'Vor der Brücke', 'Neben dem Park', '«Hinter der Kirche rechts»: dativo, porque dice dónde.'],
 ['¿Qué se le ha olvidado al señor Blum?', 'El regalo para su suegra', 'La dirección', 'Las llaves del coche', 'Es el cumpleaños de la suegra y no lleva flores.'],
 ['¿Qué está pensando hacer al final?', 'Coger flores del jardín de los vecinos', 'Volver a casa', 'Regalar el coche', 'El navegador lo adivina: «Denken Sie nicht daran».']] },
 
 { id: 'h-n5', u: 'u25', t: 'Greta 5: Hinter der Tür', d: 'Nora llega a Berlín con una llave y chocolate.', intro: 'Es junio. Nora ya tiene dieciocho años y acaba de bajar del tren en Berlín. Emil la espera en la estación.',
 text: `
-|Nora steht mit ihrem Rucksack im Bahnhof. Ein Junge mit Fahrrad kommt zu ihr.|Nora está en la estación con su mochila. Un chico con bicicleta se le acerca.
+|Nora steht mit ihrem Rucksack am Bahnhof. Ein Junge mit Fahrrad kommt zu ihr.|Nora está en la estación con su mochila. Un chico con bicicleta se le acerca.
 Emil|Nora? Ich bin Emil. Willkommen in Berlin!|¿Nora? Soy Emil. ¡Bienvenida a Berlín!
 |Sie fahren mit der U-Bahn und gehen dann zu Fuß durch einen Park.|Van en metro y luego caminan por un parque.
 |Gretas Wohnung ist neben einer Kirche. Greta sitzt am Fenster.|El piso de Greta está al lado de una iglesia. Greta está sentada junto a la ventana.
@@ -413,7 +414,7 @@ qs: [
 ['Wo hängen die Briefkästen?', 'Hinter der Treppe', 'Neben der Kirche', 'Vor dem Museum', '«Hinter der Treppe»: dativo, porque responde a «wo?».'],
 ['¿Para quién es la carta?', 'Para Martí', 'Para Greta', 'Para Nora', 'Greta la dejó allí para él. ¿Por qué sigue cerrada?']] },
 
-{ id: 'h-koffer', u: 'u29', t: 'Der falsche Koffer', d: 'Llegas al hotel, abres la maleta y no es la tuya.', intro: 'Tobias ha viajado a Viena para un concurso de cocina. Escribe a su hermana desde el hotel.',
+{ id: 'h-koffer', u: 'u30', t: 'Der falsche Koffer', d: 'Llegas al hotel, abres la maleta y no es la tuya.', intro: 'Tobias ha viajado a Viena para un concurso de cocina. Escribe a su hermana desde el hotel.',
 text: `
 |Hallo Mia, ich bin gut in Wien angekommen. Aber dann ist etwas passiert.|Hola, Mia: he llegado bien a Viena. Pero luego ha pasado una cosa.
 |Ich habe im Hotel meinen Koffer aufgemacht, und er war voll mit Clownschuhen.|He abierto la maleta en el hotel y estaba llena de zapatos de payaso.
@@ -510,8 +511,8 @@ qs: [
 text: `
 |Du hast gestern zwei Stunden gelernt, und heute weißt du fast nichts mehr. Bist du dumm?|Ayer estudiaste dos horas y hoy ya no sabes casi nada. ¿Eres tonto?
 |Nein. Das ist normal, und seit 1885 wissen wir auch, dass es normal ist.|No. Es normal, y desde 1885 sabemos también que es normal.
-|Damals hat Hermann Ebbinghaus ein Buch über das Vergessen geschrieben.|Entonces Hermann Ebbinghaus escribió un libro sobre el olvido.
-|Er hatte keine Studenten für seine Versuche. Deshalb hat er mit sich selbst gearbeitet.|No tenía estudiantes para sus experimentos. Por eso trabajó consigo mismo.
+|Damals hat Hermann Ebbinghaus ein Buch über das Gedächtnis geschrieben.|Entonces Hermann Ebbinghaus escribió un libro sobre la memoria.
+|Für seine Versuche hatte er nur eine Testperson: sich selbst.|Para sus experimentos tenía una sola persona de prueba: él mismo.
 |Er hat Silben ohne Bedeutung gelernt, zum Beispiel „wux“ oder „caz“.|Aprendió sílabas sin significado, por ejemplo «wux» o «caz».
 |Er hat keine echten Wörter genommen, weil man Wörter mit Bedeutung leichter lernt.|No usó palabras de verdad porque las palabras con significado se aprenden más fácilmente.
 |Dann hat er gewartet und geprüft, wie viel er noch weiß.|Después esperó y comprobó cuánto sabía todavía.
@@ -558,14 +559,15 @@ caz = sílaba inventada
 frag = pregunta (fragen)
 traurig = triste
 Anfang = el principio
-Studenten = estudiantes
+Testperson = persona de prueba, sujeto del experimento
+Gedächtnis = la memoria
 dich = te
 fast = casi
 langsamer = más despacio
 schwieriger = más difícil
 leichter = más fácil, más fácilmente`,
 qs: [
-['¿Con quién experimentó Ebbinghaus?', 'Consigo mismo', 'Con sus alumnos', 'Con niños', '«Er hat mit sich selbst gearbeitet».'],
+['¿Con quién experimentó Ebbinghaus?', 'Consigo mismo', 'Con sus alumnos', 'Con niños', '«Nur eine Testperson: sich selbst».'],
 ['Warum hat er Silben ohne Bedeutung gelernt?', 'Weil Wörter mit Bedeutung leichter sind', 'Weil er kein Deutsch konnte', 'Weil sie lustig sind', 'Con palabras reales habría recordado más, y el experimento no habría sido justo.'],
 ['¿Cuánto olvidó en una hora?', 'Más de la mitad', 'Casi nada', 'Todo', '«Nach einer Stunde war mehr als die Hälfte weg».'],
 ['Según el texto, ¿qué funciona mejor?', 'Cerrar el libro y preguntarte lo que sabes', 'Leer el texto tres veces', 'Estudiarlo todo en una noche', 'Es más difícil que releer, y precisamente por eso funciona.']] },
@@ -576,7 +578,7 @@ Opa|Nora! Isst du genug? Ist das Wetter schön?|¡Nora! ¿Comes bien? ¿Hace bue
 Nora|Ja, Opa. Ich möchte wissen, warum du 1961 aus Berlin weggegangen bist.|Sí, abuelo. Quiero saber por qué te fuiste de Berlín en 1961.
 |Am Telefon war es still.|Al teléfono no se oía nada.
 Opa|Am 12. August ist ein Telegramm gekommen. Mein Vater war sehr krank.|El 12 de agosto llegó un telegrama. Mi padre estaba muy enfermo.
-Opa|Ich bin noch am Abend gefahren, weil es nur einen Zug gab.|Me marché esa misma noche, porque solo había un tren.
+Opa|Ich bin noch am selben Abend gefahren, weil es nur einen Zug gab.|Me marché esa misma noche, porque solo había un tren.
 Opa|Ich habe gedacht, dass ich in zwei Wochen wieder in Berlin bin.|Pensé que en dos semanas estaría de vuelta en Berlín.
 Nora|Weißt du, dass Greta dir einen Brief geschrieben hat?|¿Sabes que Greta te escribió una carta?
 Opa|Welchen Brief?|¿Qué carta?
@@ -605,6 +607,7 @@ mehr = más; «nicht mehr»: ya no
 Noras = de Nora
 Hand = la mano
 kälter = más fría
+selben = mismo
 einziger = único, sola
 alte = mayores, viejas
 geweint = llorado (weinen)
@@ -613,7 +616,7 @@ lang = durante
 welchen = qué, cuál`,
 qs: [
 ['¿Por qué se fue Martí de Berlín?', 'Su padre estaba muy enfermo', 'Perdió el trabajo', 'Se había enfadado con Greta', '«Mein Vater war sehr krank»: recibió un telegrama.'],
-['¿Cuándo se fue?', 'El día antes de que se cerrara la frontera', 'Un año después', 'El 13 de agosto por la mañana', 'Se marchó la noche del 12 de agosto. Por horas, no se enteró de nada.'],
+['¿Cuándo se fue?', 'El día antes de que se cerrara la frontera', 'Un año después', 'El 13 de agosto por la mañana', 'Se marchó la noche del 12 de agosto. Por unas horas, no se enteró de nada.'],
 ['Was hat Martí geglaubt?', 'Dass Greta ihn nicht mehr liebt', 'Dass Greta krank ist', 'Dass Greta in Spanien ist', 'Después de «dass», el verbo va al final: «dass sie mich nicht mehr liebt».'],
 ['¿Cuántas cartas recibió Greta?', 'Ninguna', 'Treinta y seis', 'Tres', '«Kein einziger»: ni una sola. Ese es el nuevo misterio.']] },
 
@@ -634,7 +637,7 @@ Mann|Interessant. Und was würden Sie anders machen?|Interesante. ¿Y qué harí
 |Clara nahm ein Blatt Papier und zeichnete zehn Minuten lang.|Clara cogió una hoja de papel y estuvo diez minutos dibujando.
 |Um neun Uhr kam eine junge Frau in einem schwarzen Kleid.|A las nueve llegó una mujer joven con un vestido negro.
 Frau|Guten Morgen, Herr Winter! Haben Sie wieder selbst geputzt? Ihr Termin um neun …|¡Buenos días, señor Winter! ¿Otra vez ha fregado usted mismo? Su cita de las nueve…
-Mann|Der Termin ist schon fertig. Frau Santos, können Sie am ersten Mai anfangen?|La cita ya ha terminado. Señora Santos, ¿puede empezar el uno de mayo?
+Mann|Der Termin ist schon fertig. Frau Santos, können Sie am ersten Juni anfangen?|La cita ya ha terminado. Señora Santos, ¿puede empezar el uno de junio?
 |Clara wurde rot. „Sie sind der strenge Chef?“|Clara se puso roja. «¿Es usted el jefe estricto?».
 Mann|Nur im Internet.|Solo en internet.`,
 gloss: `
@@ -666,7 +669,7 @@ zeichnete = dibujó (zeichnen)
 kam = llegó (kommen)
 selbst = usted mismo
 fertig = terminado
-Mai = mayo
+Juni = junio
 ersten = primero, uno
 wurde = se puso (werden)
 Herr = señor
@@ -683,7 +686,7 @@ qs: [
 ['¿Quién es el hombre que friega?', 'El jefe de la empresa', 'Un candidato', 'El conserje', 'La mujer lo llama «Herr Winter» y él mismo le ofrece el puesto.'],
 ['Was findet Clara schrecklich?', 'Die neue Webseite', 'Ihr altes Fahrrad', 'Die Musik', '«Die neue Webseite ist schrecklich. Man findet nichts».'],
 ['¿Qué convence al jefe?', 'Que es sincera y propone una solución', 'Que llega tarde', 'Que tiene mucha experiencia', 'Critica la web, pero también dibuja cómo mejorarla.'],
-['¿Cuándo fue la entrevista de verdad?', 'Antes de las nueve, sin que Clara lo supiera', 'A las nueve en punto', 'El uno de mayo', '«Der Termin ist schon fertig»: ya la había hecho.']] },
+['¿Cuándo fue la entrevista de verdad?', 'Antes de las nueve, sin que Clara lo supiera', 'A las nueve en punto', 'El uno de junio', '«Der Termin ist schon fertig»: ya la había hecho.']] },
 
 { id: 'h-n8', u: 'u40', t: 'Greta 8: Das Archiv', d: 'Treinta y seis cartas que alguien guardó.', intro: 'En la Alemania del Este, la policía secreta (la Stasi) abría muchas cartas del extranjero. Hoy la gente puede pedir ver su expediente. Greta lo pidió hace meses.',
 text: `
@@ -749,7 +752,7 @@ qs: [
 ['¿Por qué guardó Martí la llave?', 'Creía que alguien preguntaría algún día', 'Quería venderla', 'Se le olvidó devolverla', '«Eines Tages wird jemand fragen»: es futuro, con «werden».'],
 ['¿Qué va a hacer Greta?', 'Contestar a todas las cartas', 'Quemar las cartas', 'Viajar esa misma noche', '«Ich werde antworten. Auf alle».']] },
 
-{ id: 'h-koepenick', u: 'u42', t: 'Der falsche Hauptmann', d: 'Una historia real: cómo robar un ayuntamiento con un disfraz.', intro: 'Esto pasó de verdad en 1906, en Köpenick, cerca de Berlín. En la Alemania de aquella época, un uniforme lo abría todo.',
+{ id: 'h-koepenick', u: 'u42', t: 'Der falsche Hauptmann', d: 'Una historia real: cómo robar un ayuntamiento con un disfraz.', intro: 'Esto pasó de verdad en 1906, en Köpenick, cerca de Berlín. En la Alemania de aquella época, un uniforme lo abría todo. Los hechos son reales; los diálogos son una versión libre.',
 text: `
 |Wilhelm Voigt war Schuhmacher und siebenundfünfzig Jahre alt.|Wilhelm Voigt era zapatero y tenía cincuenta y siete años.
 |Er hatte fast die Hälfte seines Lebens im Gefängnis verbracht und fand keine Arbeit.|Había pasado casi la mitad de su vida en la cárcel y no encontraba trabajo.
@@ -891,7 +894,7 @@ qs: [
 ['¿Qué pasó el 9 de noviembre de 1989?', 'Se abrió el Muro', 'Se casó Greta', 'Se construyó el Muro', 'Es un hecho histórico: esa noche cayó el Muro de Berlín.'],
 ['¿Qué quiere decir «Er ist nicht mehr leicht»?', 'La maleta ahora está llena de recuerdos', 'La maleta se ha roto', 'La carta es difícil', 'En 1961 apenas llevaba nada. Ahora «pesa» toda una vida.']] },
 
-{ id: 'h-strom', u: 'u49', t: 'Die Stromrebellen', d: 'Historia real: un pueblo que se compró su red eléctrica.', intro: 'Schönau es una pequeña localidad de la Selva Negra con unos 2500 habitantes. Esto ocurrió de verdad.',
+{ id: 'h-strom', u: 'u49', t: 'Die Stromrebellen', d: 'Historia real: un pueblo que se compró su red eléctrica.', intro: 'Schönau es una pequeña localidad de la Selva Negra con unos 2400 habitantes. Esto ocurrió de verdad.',
 text: `
 |Im April 1986 explodierte in Tschernobyl ein Reaktor. Auch in Deutschland hatten viele Menschen Angst.|En abril de 1986 explotó un reactor en Chernóbil. También en Alemania mucha gente tuvo miedo.
 |In Schönau trafen sich einige Eltern. Sie fragten sich: Was können wir selbst tun?|En Schönau se reunieron algunos padres. Se preguntaron: ¿qué podemos hacer nosotros?
@@ -903,7 +906,7 @@ text: `
 |Zweimal wurde in Schönau abgestimmt. Zweimal gewannen die Rebellen, aber nur knapp.|En Schönau se votó dos veces. Las dos ganaron los rebeldes, pero por poco.
 |Jetzt fehlte nur noch das Geld: mehrere Millionen Mark.|Ahora solo faltaba el dinero: varios millones de marcos.
 |In ganz Deutschland wurde gesammelt. Tausende Menschen spendeten, um dem kleinen Ort zu helfen.|Se recaudó en toda Alemania. Miles de personas donaron para ayudar a la pequeña localidad.
-|Am 1. Juli 1997 war es so weit: Das Netz gehörte den Bürgern.|El 1 de julio de 1997 llegó el momento: la red pertenecía a los ciudadanos.
+|Im Jahr 1997 war es endlich so weit: Das Netz gehörte den Bürgern.|En el año 1997 llegó por fin el momento: la red pertenecía a los ciudadanos.
 |Heute wird aus Schönau Ökostrom in das ganze Land verkauft.|Hoy, desde Schönau se vende electricidad verde a todo el país.
 |Wenn die Eltern damals auf die Politiker gewartet hätten, wäre vielleicht nichts passiert.|Si aquellos padres hubieran esperado a los políticos, quizá no habría pasado nada.
 |Und du? Was würdest du in deiner Stadt verändern, wenn du könntest?|¿Y tú? ¿Qué cambiarías en tu ciudad si pudieras?`,
@@ -913,7 +916,6 @@ Rebellen = rebeldes
 April = abril
 1986 = neunzehnhundertsechsundachtzig: mil novecientos ochenta y seis
 1997 = neunzehnhundertsiebenundneunzig: mil novecientos noventa y siete
-1 = ersten: (día) uno
 explodierte = explotó (explodieren)
 Tschernobyl = Chernóbil
 Reaktor = el reactor
@@ -961,7 +963,6 @@ gehörte = pertenecía (gehören)
 fragten = preguntaron (fragen)
 wollten = querían (wollen)
 sich = se
-Juli = julio
 wäre = sería; habría
 hätten = «gewartet hätten»: hubieran esperado
 könntest = pudieras
