@@ -202,7 +202,7 @@ etwas||algo / un poco|Brauchst du etwas?|¿Necesitas algo?
 nichts||nada|Ich kaufe heute nichts.|Hoy no compro nada.
 die Bäckerei|Bäckereien|la panadería|Die Bäckerei ist klein.|La panadería es pequeña.
 der Laden|Läden|la tienda|Der Laden ist neu.|La tienda es nueva.
-verkaufen||vender|Sie verkaufen Obst und Gemüse.|[Ellos/Ellas] venden fruta y {verdura/verduras}. // Vende usted fruta y {verdura/verduras}.
+verkaufen||vender|Sie verkaufen Obst und Gemüse.|{Ellos/Ellas/} venden fruta y {verdura/verduras}. // Vende usted fruta y {verdura/verduras}.
 der Preis|Preise|el precio|Der Preis ist gut.|El precio es bueno. // El precio está bien.
 die Dose|Dosen|la lata|Ich brauche eine Dose Tomaten.|Necesito una lata de {tomate/tomates}.
 die Packung|Packungen|el paquete / el envase|Eine Packung Reis, bitte.|Un paquete de arroz, por favor.
