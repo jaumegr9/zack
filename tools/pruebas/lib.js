@@ -1,0 +1,17 @@
+const {chromium}=require('/opt/node22/lib/node_modules/playwright');const http=require('http'),fs=require('fs'),path=require('path');
+const T={html:'text/html',js:'text/javascript',css:'text/css',png:'image/png',woff2:'font/woff2',webmanifest:'application/manifest+json'};
+exports.serve=(root='/home/user/zack',port=0)=>new Promise(r=>{const s=http.createServer((q,a)=>{let f=decodeURIComponent(q.url.split('?')[0]).replace(/^\/zack/,'');if(f==='/'||f==='')f='/index.html';const p=path.join(root,f);if(!p.startsWith(root)||!fs.existsSync(p)){a.writeHead(404);return a.end()}a.writeHead(200,{'content-type':T[p.split('.').pop()]||'text/plain','cache-control':'no-cache'});a.end(fs.readFileSync(p))}).listen(port,()=>r({url:'http://localhost:'+s.address().port+'/zack/',close:()=>s.close(),port:s.address().port}))});
+// voz alemana simulada
+exports.voice=`(()=>{const v=[{name:'Anna',lang:'de-DE',voiceURI:'anna',localService:true},{name:'Mónica',lang:'es-ES',voiceURI:'monica'}];window.__said=[];const s={speaking:false,pending:false,getVoices:()=>v,speak(u){window.__said.push([u.text,u.rate]);setTimeout(()=>u.onend&&u.onend(),20)},cancel(){},addEventListener(){}};Object.defineProperty(window,'speechSynthesis',{value:s});window.SpeechSynthesisUtterance=function(t){this.text=t}})()`;
+exports.ctx=async(b,o={})=>{const c=await b.newContext(Object.assign({viewport:{width:430,height:932},deviceScaleFactor:o.dsf||1,hasTouch:true,isMobile:true,locale:'es-ES',timezoneId:'Europe/Madrid',serviceWorkers:o.sw||'block'},o.c||{}));if(o.voice!==false)await c.addInitScript(exports.voice);return c};
+exports.launch=()=>chromium.launch();
+// resuelve el ejercicio actual desde la interfaz. good=false falla a propósito
+exports.solve=`window.__solve=(good)=>{const Z=window.Z,{s,x,state}=Z.dbg();if(!x||!s)return 'end';const q=k=>document.querySelector(k),qa=k=>[...document.querySelectorAll(k)];
+ if(state===1||x.k==='new'||x.k==='card'||(x.k==='dlg'&&!x.o)){q('[data-a=next]').click();return 'next'}
+ const o=Z.items[x.id];let r;
+ if(x.k==='pairs'){for(const i of x.ids){qa('.pairs .opt').find(b=>b.dataset.v===i&&b.dataset.d==='de').click();qa('.pairs .opt').find(b=>b.dataset.v===i&&b.dataset.d==='es').click()}return 'pairs'}
+ if(x.o){r=x.k==='art'?o.art:x.k==='gap'?o.a[0]:x.k==='dlg'?Z.units[x.u].dlg.lines[x.i].gap:x.k==='q'?Z.units[x.u].dlg.qs[x.i].a:x.k==='conj'?Z.conjAns(x):x.k==='case'?x.a:x.id;const B=qa('.opts .opt');const b=B.find(b=>(b.dataset.v===r)===!!good);if(!b)throw Error('sin opcion '+JSON.stringify(x));b.click();return x.k}
+ if(x.k==='art'){qa('.opts .opt').find(b=>(b.dataset.v===o.art)===!!good).click();return 'art'}
+ if(x.b){const de=x.k==='lis'||x.d==='es-de';let t=Z.words(Z.show(de?(o.k==='w'?o.xde:o.de):(o.k==='w'?o.xes:o.es)));if(!good)t=t.slice(0,-1).reverse().concat(t.length<2?t:[]);const used=[];for(const w of t){const i=x.b.findIndex((b,k)=>!used.includes(k)&&b.toLowerCase()===w.toLowerCase());if(i<0)throw Error('falta ficha '+w+' '+JSON.stringify(x));used.push(i);q('.bank [data-v="'+i+'"]').click()}q('#chk').click();return x.k}
+ const i=q('#inp');const sen=o&&(o.k==='s'||x.x);r=x.k==='conj'?Z.conjAns(x):x.k==='case'?x.a:x.k==='gapt'?o.a[0]:x.k==='lis'?Z.show(o.k==='w'?o.xde:o.de):x.d==='de-es'?(sen?Z.show(o.k==='w'?o.xes:o.es):o.es.split('/')[0]):(sen?Z.show(o.k==='w'?o.xde:o.de):o.de);
+ i.value=good?r:'xx qq';i.dispatchEvent(new Event('input'));q('#chk').click();return x.k}`;
