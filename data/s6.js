@@ -32,7 +32,7 @@ noch nicht||todavía no / aún no|Ich habe noch nicht gepackt.|{Todavía/Aún} n
 zeichnen||dibujar|Ich habe einen Hund gezeichnet.|{He dibujado/Dibujé} un perro.
 das Feuer|Feuer|el fuego / la hoguera|Wir haben ein Feuer gemacht.|{Hemos hecho/Hicimos/Hemos encendido/Encendimos} {un fuego/una hoguera/fuego}.
 der Grill|Grills|la barbacoa (el aparato) / la barbacoa / la parrilla|Der Grill steht im Garten.|La {barbacoa/parrilla} está en el jardín.
-vorgestern||anteayer / antes de ayer|Vorgestern habe ich getanzt.|{Anteayer/Antes de ayer} {bailé/estuve bailando}.
+vorgestern||anteayer / antes de ayer|Vorgestern habe ich getanzt.|{Anteayer/Antes de ayer} {bailé/estuve bailando/he bailado}.
 die Reise|Reisen|el viaje|Die Reise ist lang.|El viaje es largo.
 der Koffer|Koffer|la maleta|Mein Koffer ist voll.|Mi maleta está llena.
 packen||hacer (la maleta) / hacer la maleta / empaquetar|Hast du den Koffer gepackt?|¿{Has hecho/Hiciste} la maleta?
@@ -40,12 +40,12 @@ buchen||reservar (un viaje o un hotel) / reservar|Ich habe das Hotel gebucht.|{H
 das Hotel|Hotels|el hotel|Das Hotel ist im Zentrum.|El hotel está en el centro.
 planen||planear / planificar|Wir planen eine Reise.|{Planeamos/Planificamos} un viaje.
 die Kamera|Kameras|la cámara|Ich habe eine Kamera gekauft.|{He comprado/Compré/Me he comprado/Me compré} una cámara.
-letzte Woche||la semana pasada|Letzte Woche habe ich viel gelernt.|La semana pasada {estudié/aprendí} mucho.
+letzte Woche||la semana pasada|Letzte Woche habe ich viel gelernt.|La semana pasada {estudié/aprendí/he estudiado/he aprendido} mucho.
 das Festival|Festivals|el festival|Das Festival ist im Sommer.|El festival es en verano.
 die Band|Bands|el grupo (de música) / la banda|Die Band spielt heute.|{El grupo/La banda} toca hoy. // Hoy toca {el grupo/la banda}.
 das Publikum|-|el público|Das Publikum hat getanzt.|El público {ha bailado/bailó/bailaba}.
 die Bühne|Bühnen|el escenario|Paul steht auf der Bühne.|Paul está {en el/sobre el/encima del} escenario.
-letztes Jahr||el año pasado|Letztes Jahr habe ich viel gearbeitet.|El año pasado trabajé mucho.
+letztes Jahr||el año pasado|Letztes Jahr habe ich viel gearbeitet.|El año pasado {trabajé/he trabajado} mucho.
 mieten||alquilar|Sie haben ein Auto gemietet.|[Ellos/Ellas/Ustedes] {han alquilado/alquilaron} un coche. // {Ha alquilado/Alquiló} [usted] un coche.
 das Zelt|Zelte|la tienda de campaña / la tienda (de campaña)|Das Zelt ist für drei Personen.|La tienda [de campaña] es para tres personas.
 baden||bañarse / darse un baño|Wir haben im Fluss gebadet.|{Nos hemos bañado/Nos bañamos} en el río.
@@ -57,18 +57,18 @@ Wir haben den Geburtstag von Anna gefeiert.|{Hemos celebrado/Celebramos} el cump
 Hast du schon das Hotel gebucht?|¿{Has reservado ya/Ya has reservado/Has reservado/Reservaste ya/Ya reservaste} el hotel? // ¿Has reservado el hotel ya?
 Nein, ich habe noch nicht gebucht.|No, {todavía/aún} no he reservado.
 Marie hat viel getanzt.|Marie {ha bailado/bailó} mucho.
-Letzte Woche haben wir einen Ausflug gemacht.|La semana pasada {hicimos una excursión/fuimos de excursión}.
+Letzte Woche haben wir einen Ausflug gemacht.|La semana pasada {hicimos una excursión/fuimos de excursión/hemos hecho una excursión/hemos ido de excursión}.
 Habt ihr gestern gearbeitet?|¿{Trabajasteis/Habéis trabajado} ayer?
 Er hat nichts gesagt.|[Él] no {ha dicho/dijo} nada.|«nichts» es «nada» y no lleva otra negación: nada de «nicht nichts».
 Die Leute haben laut gelacht.|La gente {se ha reído/se rio/se reía/ha reído/rio} {a carcajadas/fuerte/en voz alta/muy fuerte}.
 Ich habe den Koffer noch nicht gepackt.|{Todavía/Aún} no he hecho la maleta.
-Letztes Jahr haben wir ein Haus gemietet.|El año pasado alquilamos una casa.`,
+Letztes Jahr haben wir ein Haus gemietet.|El año pasado {alquilamos/hemos alquilado} una casa.`,
 drills: `
 Ich ___ gestern gelernt.|habe|bin/hat|Ayer estudié.|El Perfekt de «lernen» se forma con «haben»: ich habe … gelernt.
 Anna ___ viel getanzt.|hat|habt/hast|Anna ha bailado mucho.|Solo cambia «haben»: con ella, «hat».
 Was ___ ihr gemacht?|habt|haben/hat|¿Qué habéis hecho?|Con «ihr»: ihr habt … gemacht.
 Ich habe ___.|Brot gekauft|gekauft Brot/Brot kaufen|He comprado pan.|El participio va al final de la frase.
-Gestern ___ gearbeitet.|haben wir|wir haben/habt ihr|Ayer trabajamos.|La frase empieza por «gestern», así que el verbo va segundo y el sujeto detrás.
+Gestern ___ gearbeitet.|haben wir|wir haben/sind wir|Ayer trabajamos.|La frase empieza por «gestern», así que el verbo va segundo y el sujeto detrás.
 Wir haben Musik ___. (hören)|gehört|gehören/hört|Hemos escuchado música.|Participio regular: ge + hör + t.
 Er hat viel ___. (arbeiten)|gearbeitet|gearbeit/gearbeiten|Ha trabajado mucho.|La raíz acaba en -t y necesita una e: gearbeitet.
 Hast du Fußball ___? (spielen)|gespielt|spielt/gespielen|¿Has jugado al fútbol?|Participio regular: ge + spiel + t.
@@ -226,7 +226,7 @@ Wir sind mit dem Zug nach Berlin gefahren.|{Hemos ido/Fuimos} en tren a Berlín.
 Was ist passiert?|¿Qué {ha pasado/pasó/ha ocurrido/ocurrió/ha sucedido/sucedió}?
 Ich bin zu Fuß zum Strand gegangen.|{He ido/Fui} {a pie/andando/caminando} a la playa. // {He ido/Fui} a la playa {a pie/andando/caminando}.
 Seid ihr zu Hause geblieben?|¿{Os habéis quedado/Os quedasteis} en casa?
-Paul ist gestern nach Wien geflogen.|Paul {voló/fue en avión} a Viena ayer. // Ayer Paul {voló/fue en avión} a Viena. // Paul {voló/fue en avión} ayer a Viena.
+Paul ist gestern nach Wien geflogen.|Paul {voló/fue en avión/ha volado/ha ido en avión} a Viena ayer. // Ayer Paul {voló/fue en avión/ha volado/ha ido en avión} a Viena. // Paul {voló/fue en avión/ha volado/ha ido en avión} ayer a Viena.
 Wir haben am See ein Haus gemietet.|{Hemos alquilado/Alquilamos} una casa {junto al/en el/al lado del} lago.|Hay objeto directo (ein Haus), así que va con «haben».
 Bist du im Meer geschwommen?|¿{Has nadado/Nadaste} en el mar?|«schwimmen» es movimiento: va con «sein».
 In den Ferien bin ich viel gereist.|En las vacaciones {he viajado/viajé} mucho. // Durante las vacaciones {he viajado/viajé} mucho.
@@ -272,7 +272,7 @@ Los de movimiento siguen con **sein**: ankommen, abfahren, einsteigen, aussteige
 ! No pongas «ge-» delante de todo: **angekommen**, nunca «geankommen».` },
 { t: 'Participios sin ge-', b: `
 Hay dos grupos que **no** llevan «ge-»:
-**1.** Los que empiezan por **be-, er-, ge-, ver-**:
+**1.** Los que empiezan por **be-, ent-, er-, ge-, ver-**:
 = besuchen (visitar) | **besucht**
 = erzählen (contar) | **erzählt**
 = vergessen (olvidar) | **vergessen**
@@ -313,7 +313,7 @@ Ich habe leider den Zug verpasst.|{Por desgracia/Desgraciadamente/Lamentablement
 Hast du den Pass vergessen?|¿{Has olvidado/Olvidaste/Te has olvidado/Te olvidaste/Te has dejado/Te dejaste} el pasaporte? // ¿{Te has olvidado/Te olvidaste} del pasaporte? // ¿Se te {ha olvidado/olvidó} el pasaporte?
 Der Zug ist pünktlich angekommen.|El tren {ha llegado/llegó} {puntual/puntualmente/a la hora/a tiempo}.
 Wir haben Anna vom Bahnhof abgeholt.|{Hemos recogido/Recogimos/Hemos ido a buscar/Fuimos a buscar} a Anna {en/a/de} la estación.
-Letztes Jahr haben wir Berlin besucht.|El año pasado visitamos Berlín.
+Letztes Jahr haben wir Berlin besucht.|El año pasado {visitamos/hemos visitado} Berlín.
 Wo hast du ihn kennengelernt?|¿Dónde lo {conociste/has conocido}? // ¿Dónde le {conociste/has conocido}?
 Mein Vater hat viel fotografiert.|Mi padre {ha hecho/hizo/ha sacado/sacó} muchas fotos. // Mi padre {ha fotografiado/fotografió} mucho.|Los verbos en -ieren no llevan «ge-».
 Sie hat ihren Rucksack verloren.|[Ella] {ha perdido/perdió} su mochila.
@@ -347,7 +347,7 @@ Anna|Oh nein! Dann nehmen wir ein Taxi.|¡Oh, no! Pues cogemos un taxi.`, qs: `
 Z.unit({ id: 'u30', t: '¿Cómo era?', goal: 'Di cómo era, dónde estabas y qué tenías',
 cards: [
 { t: 'war y hatte', b: `
-Con **sein** y **haben** casi nadie usa el Perfekt. Se prefiere una forma corta, el **Präteritum**:
+Con **sein** y **haben** el Perfekt se usa menos. Se prefiere una forma corta, el **Präteritum**:
 = Persona | sein | haben
 = ich, er, sie, es | **war** | **hatte**
 = du | **warst** | **hattest**
