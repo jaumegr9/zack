@@ -131,7 +131,7 @@
 
   /* ---------- alemán: órdenes válidos con el verbo en 2.ª posición ---------- */
   const subj = new Set(['ich', 'du', 'er', 'sie', 'es', 'wir', 'ihr', 'man']);
-  const seps = new Set('ab an auf aus ein mit vor zu zurueck los weg fern statt teil her hin nach'.split(' '));
+  const seps = new Set('ab an auf aus ein mit vor zu zurueck los weg fern statt teil her hin nach weiter herunter runter raus weh kennen leid'.split(' '));
   function v2ok(u, tRaw) {
     if (/,/.test(tRaw) || /\?/.test(tRaw)) return false;
     const t = nDe(tRaw).split(' ');
@@ -245,7 +245,7 @@
     const q = x => '«' + x + '»';
     if (a.length === b.length && [...a].sort().join() === [...b].sort().join()) {
       if (lang === 'es') return 'Las palabras están bien, pero el orden no.';
-      const m = best.match(/\b(weil|dass|wenn|ob|damit)\b/i);
+      const m = best.match(/\b(weil|dass|wenn|ob|damit|als|obwohl|nachdem|bevor|während)\b/i);
       if (m && (/,/.test(best))) return 'Las palabras están bien, pero el orden no: detrás de ' + q(m[1].toLowerCase()) + ' el verbo conjugado va al final de su frase.';
       if (/\?$/.test(best) && Z.vforms[b[0]]) return 'Las palabras están bien, pero el orden no: en las preguntas de sí o no, el verbo va en primer lugar.';
       const last = b[b.length - 1];

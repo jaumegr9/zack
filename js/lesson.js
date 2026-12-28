@@ -11,7 +11,7 @@
   Z.canHear = () => false; // lo decide la interfaz
 
   const EST = { new: 5, card: 32, mc: 5, art: 4, pairs: 15, tiles: 13, gap: 8, gapt: 11, gapw: 8, lis: 8, dlg: 8, q: 7, conj: 8, case: 8 };
-  const est = x => x.k === 'type' ? (I(x.id).k === 'w' ? 9 : 19) : x.k === 'lis' && x.m === 'type' ? 17 : x.k === 'lis' && x.m === 'tiles' ? 14 : x.ty ? 11 : EST[x.k] || 8;
+  const est = x => x.k === 'type' ? (I(x.id).k === 'w' ? 9 : 19) : x.k === 'lis' && x.m === 'type' ? 17 : x.k === 'lis' && x.m === 'tiles' ? 14 : x.k === 'lis' && x.m === 'es' ? 10 : x.ty ? 11 : EST[x.k] || 8;
   const total = q => q.reduce((a, x) => a + est(x), 0) * st.S.pace;
   /* ajusta al ritmo de la persona: quita primero lo opcional */
   function fit(q, len) {
@@ -215,7 +215,24 @@
   function trArt(len) {
     const m = reach(), ids = Z.wordIds.filter(i => I(i).noun && !I(i).plOnly && I(i).u <= m && (st.S.srs[i] || I(i).u < m));
     const pool = ids.length >= 12 ? ids : Z.wordIds.filter(i => I(i).noun && !I(i).plOnly).slice(0, 30);
-    return { type: 'art', len, title: 'der, die, das', q: fit(weighted(pool, i => 'a:' + i, len === 2 ? 16 : 40).map((id, i) => Object.assign({ k: 'art', id }, i > 9 ? { op: 1 } : {})), len) };
+    return { type: 'art', len, title: 'Género', q: fit(weighted(pool, i => 'a:' + i, len === 2 ? 16 : 40).map((id, i) => Object.assign({ k: 'art', id }, i > 9 ? { op: 1 } : {})), len) };
+  }
+  /* orden de la frase: solo frases de estaciones ya vistas, con más peso a lo que falla */
+  const vistas = () => { const m = reach(); const a = Z.units.slice(0, m + 1).flatMap(u => u.sents.map(i => [i, u.n])).filter(([i, n]) => st.S.srs[i] || n < m); return (a.length >= 14 ? a : Z.units.slice(0, 3).flatMap(u => u.sents.map(i => [i, u.n]))).slice(-240).map(x => x[0]); };
+  function trOrden(len) {
+    const ids = vistas().filter(i => { const n = Z.words(Z.show(I(i).de)).length; return n >= 4 && n <= 11; });
+    return { type: 'orden', len, title: 'Orden', q: fit(weighted(ids, i => 'o:' + i, len === 2 ? 9 : 18).map((id, i) => Object.assign(tiles(id, 'es-de'), i > 6 ? { op: 1 } : {})), len) };
+  }
+  /* oído: entender una frase sin leerla, distinguir palabras y reconstruir lo que suena */
+  function lisEs(id) {
+    const it = I(id), e = Z.show(it.es), L = e.length, pool = vistas().filter(i => i !== id && Z.show(I(i).es) !== e), w = new Set(Z.nDe(Z.show(it.de)).split(' '));
+    const near = pool.map(i => [Z.nDe(Z.show(I(i).de)).split(' ').filter(x => w.has(x)).length * 1.5 - Math.abs(Z.show(I(i).es).length - L) / 14 + R(), i]).sort((a, b) => b[0] - a[0]).slice(0, 3).map(x => x[1]);
+    return { k: 'lis', id, m: 'es', o: shuf([id, ...near]) };
+  }
+  function trOido(len) {
+    const S = weighted(vistas().filter(i => Z.show(I(i).de).length < 60), i => 'l:' + i, len === 2 ? 8 : 18), m = reach();
+    const W = shuf(Z.wordIds.filter(i => I(i).u <= Math.max(m, 2) && I(i).de.length < 20)).slice(0, 8);
+    return { type: 'oido', len, title: 'Oído', q: fit(S.map((id, i) => Object.assign(i % 4 === 2 ? lisWord(W[i % W.length]) : i % 4 === 3 ? lisSent(id) : lisEs(id), i > 5 ? { op: 1 } : {})), len) };
   }
   function trConj(len, mode) {
     const m = Math.max(reach(), 3), vs = Object.values(Z.verbs), all = [];
@@ -296,11 +313,11 @@
   /* personas y animales: en español piden «a» como complemento directo y no encajan en «busco…, necesito…» */
   const person = /(vater|mutter|eltern|bruder|schwester|sohn|tochter|kind|baby|mädchen|junge|frau|mann|oma|opa|tante|onkel|cousin|cousine|freund|freundin|gast|chef|koch|arzt|hund|katze|tier|vogel|fisch|pferd|maus|lehrer|schüler|nachbar|student|kellner|verkäufer|fahrer|partner|besitzer|besucher|sportler|künstler|musiker|politiker|zuschauer|leser|einwohner|vermieter|mieter|präsident|typ|person|mensch|gruppe|klasse|mannschaft|familie|publikum|polizei|polizist|kunde|kollege|bewerber|mitarbeiter|arbeiter|handwerker|ingenieur|autor|direktor|trainer|spieler|forscher|bäcker|friseur|bürger|erwachsene)$/i;
   const isPer = it => (person.test(it.sg) && it.sg !== "Sekunde") || (/in$/.test(it.sg) && /a$/.test(it.es.split('/')[0].trim()) && !/^(Medizin|Benzin|Bein)$/.test(it.sg));
-  const weak = /^(Student|Kollege|Junge|Herr|Name|Nachbar|Polizist|Tourist|Mensch|Kunde|Patient|Neffe|Bär)$/;
+  const weak = /^(Student|Kollege|Junge|Herr|Name|Nachbar|Polizist|Tourist|Mensch|Kunde|Patient|Neffe|Bär|Held|Prinz|Journalist|Herz|Präsident|Nachbar|Student|Affe|Löwe|Elefant|Gedanke|Zeuge|Experte|Fotograf|Pilot|Soldat|Christ|Glaube|Buchstabe|Wille)$/;
   Z.ready = () => {
     Z.finish(); for (const i in Z.items) { const it = Z.items[i]; if (it.sg) it.per = isPer(it); } Z.wordIds = Z.units.flatMap(u => u.words);
     Z.caseNouns = Z.wordIds.filter(i => { const it = I(i), e = it.es.split('/')[0]; return it.noun && !it.plOnly && !weak.test(it.sg) && /^(el|la) [a-záéíóúñü]+$/.test(e.trim()) && !/^el (agua|aula|hambre|arte|alma)/.test(e) && !/(tag|abend|morgen|nacht|woche|monat|jahr|uhr|minute|stunde|januar|zeit|hunger|durst|angst|glueck|wetter|sommer|winter|herbst|fruehling|sonntag|spaß|hilfe|lust|recht|geburtstag|norden|sueden|osten|westen)$/i.test(Z.nDe(it.sg)); });
   };
-  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, est, total, part }, shuf, pick, one });
+  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, trOrden, trOido, lisEs, est, total, part }, shuf, pick, one });
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

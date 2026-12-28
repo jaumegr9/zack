@@ -1,7 +1,7 @@
 /* Línea U9 · mismo formato que s1.js */
-Z.section({ line: 'U9', t: 'Historias', d: 'Cuentos, recuerdos, sentimientos y gente que importa', c: '#c2551e' });
+Z.section({ id: 's9', line: 'U9', t: 'Historias', d: 'Cuentos, recuerdos, sentimientos y gente que importa', c: '#c2551e' });
 
-Z.unit({ t: 'Érase una vez', goal: 'Cuenta historias en Präteritum',
+Z.unit({ id: 'u41', t: 'Érase una vez', goal: 'Cuenta historias en Präteritum',
 cards: [
 { t: 'El pasado de los cuentos', b: `
 Al hablar se usa el Perfekt (ich habe gemacht). En cuentos, novelas y noticias se usa el **Präteritum**, en una sola palabra: raíz + **-te**.
@@ -86,7 +86,7 @@ Oma|Sie *kochte* eine Suppe, und sie wurden Freunde.|Hizo una sopa y se hicieron
 ¿Dónde vivía la princesa?|En el bosque|En un castillo|En la ciudad
 ¿Qué quería el lobo?|Comer|Oro|Luchar` } });
 
-Z.unit({ t: 'Cuando era pequeño', goal: 'Tu biografía: als, wenn y los modales',
+Z.unit({ id: 'u42', t: 'Cuando era pequeño', goal: 'Tu biografía: als, wenn y los modales',
 cards: [
 { t: 'als o wenn', b: `
 Los dos significan «cuando» y los dos mandan el verbo al final.
@@ -170,7 +170,7 @@ Opa|Nein! Trotzdem *heirateten* wir ein Jahr später.|¡No! Aun así, nos casamo
 ¿Qué edad tenía el abuelo cuando llegó a Berlín?|Diez años|Veinte años|Doce años
 ¿Cómo bailaba el abuelo?|Mal|Muy bien|No le gustaba la música` } });
 
-Z.unit({ t: 'Emociones', goal: 'Di cómo te sientes, con mich o con mir',
+Z.unit({ id: 'u43', t: 'Emociones', goal: 'Di cómo te sientes, con mich o con mir',
 cards: [
 { t: 'El sitio de mich, dich, sich', b: `
 El pronombre se pega al verbo conjugado, por detrás:
@@ -253,7 +253,7 @@ Lukas|Paul? Marie? Und ein Kuchen? Danke!|¿Paul? ¿Marie? ¿Y una tarta? ¡Grac
 ¿Por qué está enfadado Lukas?|Cree que Paul olvidó su cumpleaños|Ha suspendido un examen|Paul le ha gritado
 ¿Qué pasa al final?|Hay una fiesta sorpresa|Paul se va|Anna se enfada` } });
 
-Z.unit({ t: 'Amigos de verdad', goal: 'Describe a gente con frases de relativo',
+Z.unit({ id: 'u44', t: 'Amigos de verdad', goal: 'Describe a gente con frases de relativo',
 cards: [
 { t: 'Un amigo que…', b: `
 Para «que» detrás de un nombre se usa **der, die** o **das**, según el género de ese nombre. Coma delante y verbo al final.
@@ -332,7 +332,7 @@ Paul|Ich weiß. Sie ist die Lustige.|Lo sé. La graciosa es ella.`, qs: `
 ¿Quién es Jonas?|La pareja de Anna|El hermano de Paul|Un profesor
 ¿Quién se está riendo?|La hermana de Paul|Anna|Marie` } });
 
-Z.unit({ t: 'Lo que veo y leo', goal: 'Medios, series y relativos con den',
+Z.unit({ id: 'u45', t: 'Lo que veo y leo', goal: 'Medios, series y relativos con den',
 cards: [
 { t: 'El libro que leo: den', b: `
 Si el «que» es el complemento directo de su frase, va en acusativo. Solo cambia el masculino: **der** pasa a **den**.

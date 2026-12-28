@@ -27,6 +27,6 @@
       seq.forEach(([f, at, d, type]) => { const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + at; o.type = type || 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.16, t + .015); g.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + d + .02); });
     } catch (e) { /* sin sonido */ }
   }
-  Z.audio = { voices, voice, say, stop, has: () => !!voice(), ok: () => tone([[587, 0, .12], [880, .09, .2]]), ko: () => tone([[220, 0, .16, 'sine'], [165, .12, .24, 'sine']]), tap: () => tone([[440, 0, .05, 'sine']]), win: () => tone([[523, 0, .14], [659, .11, .14], [784, .22, .14], [1047, .33, .4]]) };
+  Z.audio = { voices, voice, say, stop, has: () => !!voice(), ok: n => { const k = Math.pow(1.0595, Math.min(12, (n || 1) - 1)); tone([[587 * k, 0, .1, 'sine'], [880 * k, .08, .22, 'sine']]); }, ko: () => tone([[220, 0, .16, 'sine'], [165, .12, .24, 'sine']]), tap: () => tone([[440, 0, .05, 'sine']]), win: () => tone([[523, 0, .14], [659, .11, .14], [784, .22, .14], [1047, .33, .4]]) };
   Z.canHear = () => { const s = Z.store.S.set; return !!(s.audio && Date.now() > (s.mute || 0) && voice()); };
 })(window);

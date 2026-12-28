@@ -4,6 +4,8 @@
   const Z = G.Z, st = Z.store, U = Z.ui, $ = U.$, esc = U.esc, I = U.I, app = $('#app');
   const it = id => Z.items[id];
   let s = null, x = null, state = 0, t0 = 0, sel = null, picked = [], tick = 0, tries = 0;
+  const F = Z.fx, secOf = () => { const u = s.u !== undefined && s.type === 'lesson' ? s.u : s.type === 'test' ? -1 : (it((s.q.find(e => e.id && it(e.id)) || {}).id) || {}).u; const c = st.current(); return s.type === 'test' ? s.s : s.type === 'lesson' ? Z.units[u].sec : c ? (c.test !== undefined ? c.test : Z.units[c.u].sec) : 0; };
+  const humor = m => { const c = $('.bar .cara'); if (c) c.outerHTML = F.perro(m, 0, 'cara').replace('class="perro', 'class="cara perro'); };
   const LIM = { 2: 180, 5: 300 };
   const isTest = () => s.type === 'test' || s.type === 'level';
 
@@ -33,14 +35,15 @@
     if (!x) return finish();
     persist(); state = 0; sel = null; picked = []; tries = 0; t0 = Date.now(); hid = 0; hidAt = 0;
     const p = s.i / s.q.length * 100, first = !$('.ph');
-    if (first || !$('.ex')) app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar"><i></i></div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`;
+    if (first || !$('.ex')) { app.className = 'play'; U.hue(U.tono(secOf())); app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar" aria-label="Zack crece según avanzas">${F.perro('feliz', 0, 'tras').replace('class="perro', 'class="tras perro')}<i></i>${F.perro('feliz', 0, 'cara').replace('class="perro', 'class="cara perro')}</div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`; U.tint(); }
+    app.classList.remove('r-ok', 'r-ko'); humor('feliz');
     const fb = $('.fb'); if (fb) fb.outerHTML = '<div class="foot"></div>';
-    $('.bar i').style.width = Math.max(4, p) + '%';
-    if (s.lv) $('.bar i').style.width = Math.max(4, s.i / 18 * 100) + '%';
+    $('.bar').style.setProperty('--p', (s.lv ? Math.min(1, s.i / 18) : p / 100).toFixed(3));
     if (!isTest()) $('.cnt').textContent = (s.i + 1) + '/' + s.q.length; else $('.cnt').textContent = mmss(LIM[5] - s.ms / 1000);
     const ex = $('.ex'), n = ex.cloneNode(false); ex.replaceWith(n); n.scrollTop = 0;
-    n.innerHTML = (x.rep ? '<span class="tag">Otra vez</span>' : x.rv ? '<span class="tag">Repaso</span>' : '') + V[x.k]();
-    foot(); if (A[x.k]) A[x.k]();
+    const tg = x.rep ? '<span class="tag">Otra vez</span>' : x.rv ? '<span class="tag">Repaso</span>' : '';
+    n.className = 'ex ent' + (x.k === 'new' ? ' solo' : ''); n.innerHTML = V[x.k]().replace(/<div class="(stage|pad full)">/, m => m + tg);
+    foot(); $('.foot').classList.toggle('lim', x.k === 'new' || (x.k === 'dlg' && !x.o)); if (A[x.k]) A[x.k]();
   }
   function foot() {
     const f = $('.foot'); if (!f) return;
@@ -57,61 +60,72 @@
   const lang = () => x.d === 'de-es' ? 'es' : 'de';
 
   /* ---------- vistas ---------- */
+  const stage = (ask, in_, mid) => `<div class="stage"><p class="ask">${ask}</p>${mid === 0 ? in_ : `<div class="mid">${in_}</div>`}</div>`, pad = h => `<div class="pad">${h}</div>`;
+  const big = (h, t) => `<span class="big ${t.length > 15 ? 'l' : ''}">${h}</span>`;
   const V = {
-    card: () => `<div class="card">${U.cardHtml(x.u, x.c)}</div>`,
-    new() { const o = it(x.id), pl = U.plural(o); return `<p class="ask">${o.noun || o.plOnly ? 'Palabra nueva' : /\s/.test(o.de) ? 'Expresión nueva' : 'Palabra nueva'}</p><div class="nw">${o.noun ? `<span class="gend g${o.art}">${Z.G_ES[o.art]}</span>` : ''}<div class="big" lang="de">${U.gen(o)}</div>${pl ? `<div class="pl">${pl}</div>` : ''}<div class="es">${esc(o.es.split('/').map(v => Z.show(v.trim())).join(' / '))}</div><div class="row" style="justify-content:center">${U.spk(o.de)}${U.spk(o.de, true)}</div><div class="exa"><b lang="de">${gloss(Z.show(o.xde))}</b><span class="mute">${esc(Z.show(o.xes))}</span></div></div>`; },
-    mc() { const o = it(x.id); return x.d === 'de-es' ? `<p class="ask">¿Qué significa?</p><div class="fill"></div><div class="prompt mid">${U.spk(o.de)}<span class="big" lang="de">${U.gen(o)}</span></div><div class="fill"></div>` + opts(x.o.map(i => [i, esc(shortEs(it(i)))])) : `<p class="ask">¿Cómo se dice en alemán?</p><div class="fill"></div><div class="prompt mid"><span class="big">${esc(shortEs(o))}</span></div><div class="fill"></div>` + opts(x.o.map(i => [i, U.gen(it(i))])); },
-    art() { const o = it(x.id); return `<p class="ask">¿der, die o das?</p><div class="nw"><div class="big" lang="de"><span class="mute">___</span> ${esc(o.sg)}</div><div class="es">${esc(shortEs(o).replace(/^(el|la|los|las) /, ''))}</div></div>` + opts(['der', 'die', 'das'].map(a => [a, a]), 'three').replace(/class="opt" data-a="opt" data-v="(der|die|das)"/g, 'class="opt g$1" data-a="opt" data-v="$1"'); },
-    pairs() { const L = x.ids, R = x.r, b = (i, d) => `<button class="opt" data-a="pair" data-v="${esc(i)}" data-d="${d}" lang="${d}">${d === 'de' ? U.gen(it(i)) : esc(shortEs(it(i)))}</button>`; return `<p class="ask">Une las parejas</p><div class="fill"></div><div class="pairs">${L.map((_, k) => b(L[k], 'de') + b(R[k], 'es')).join('')}</div><div class="fill"></div>`; },
-    tiles() { const o = it(x.id), de = x.d === 'de-es'; const src = de ? Z.show(o.k === 'w' ? o.xde : o.de) : Z.show(o.k === 'w' ? o.xes : o.es); return `<p class="ask">${de ? 'Tradúcela al español' : 'Dilo en alemán'}</p><div class="prompt">${de ? U.spk(src) : ''}<span class="sent">${de ? gloss(src) : esc(src)}</span></div>` + tileBox(); },
+    card: () => `<div class="pad full"><div class="card">${U.cardHtml(x.u, x.c)}</div></div>`,
+    new() { const o = it(x.id), pl = U.plural(o); return `<div class="stage"><div class="fic">${o.noun ? `<span class="gend g${o.art}">${Z.G_ES[o.art]}</span>` : ''}<div lang="de">${big(U.gen(o), o.de)}</div>${pl ? `<div class="pl">${pl}</div>` : ''}<div class="es">${esc(o.es.split('/').map(v => Z.show(v.trim())).join(' / '))}</div>${U.compu(o)}<div class="row" style="justify-content:center">${U.spk(o.de)}${U.spk(o.de, true)}</div><div class="exa"><b lang="de" class="fr">${glossRol(Z.show(o.xde))}</b><span class="mute">${esc(Z.show(o.xes))}</span></div></div></div>`; },
+    mc() { const o = it(x.id), sh = shortEs(o); return x.d === 'de-es' ? stage('¿Qué significa?', `<div class="prompt c">${big(U.gen(o), o.de).replace('<span', '<span lang="de"')}${U.spk(o.de)}</div>`) + pad(opts(x.o.map(i => [i, esc(shortEs(it(i)))]))) : stage('¿Cómo se dice en alemán?', `<div class="prompt c">${big(esc(sh), sh)}</div>`) + pad(opts(x.o.map(i => [i, U.gen(it(i))]))); },
+    art() { const o = it(x.id); return stage('¿der, die o das?', `<div class="fic art"><div lang="de">${big(`<span class="gapbox" style="background:var(--soft)">&nbsp;</span> ${esc(o.sg)}`, o.sg + 'xxxx')}</div><div class="es">${esc(shortEs(o).replace(/^(el|la|los|las) /, ''))}</div></div>`) + pad(opts(['der', 'die', 'das'].map(a => [a, a]), 'three').replace(/class="opt" data-a="opt" data-v="(der|die|das)"/g, 'class="opt g$1" data-a="opt" data-v="$1"')); },
+    pairs() { const L = x.ids, R = x.r, b = (i, d) => `<button class="opt" data-a="pair" data-v="${esc(i)}" data-d="${d}" lang="${d}">${d === 'de' ? U.gen(it(i)) : esc(shortEs(it(i)))}</button>`; return stage('Une las parejas', '') + pad(`<div class="pairs">${L.map((_, k) => b(L[k], 'de') + b(R[k], 'es')).join('')}</div>`); },
+    tiles() { const o = it(x.id), de = x.d === 'de-es'; const src = de ? Z.show(o.k === 'w' ? o.xde : o.de) : Z.show(o.k === 'w' ? o.xes : o.es); return stage(de ? 'Tradúcela al español' : 'Dilo en alemán. Toca o arrastra', `<div class="prompt">${de ? U.spk(src) : ''}<span class="sent">${de ? gloss(src) : esc(src)}</span></div>`) + pad(tileBox()); },
     lis() {
       const t = x.m === 'mc' ? it(x.id).de : deOf(Object.assign({}, x, { x: 1 }));
-      return `<p class="ask">${x.m === 'mc' ? '¿Qué palabra oyes?' : x.m === 'type' ? 'Escribe lo que oyes' : 'Ordena lo que oyes'}</p>${spks(t, true)}` + (x.m === 'mc' ? '<div class="fill"></div>' + opts(x.o.map(i => [i, U.gen(it(i))])) : x.m === 'type' ? input('Escribe en alemán') : tileBox());
+      return stage(x.m === 'mc' ? '¿Qué palabra oyes?' : x.m === 'es' ? '¿Qué quiere decir?' : x.m === 'type' ? 'Escribe lo que oyes' : 'Ordena lo que oyes', spks(t, true)) + pad(x.m === 'mc' ? opts(x.o.map(i => [i, U.gen(it(i))])) : x.m === 'es' ? opts(x.o.map(i => [i, esc(oraEs(it(i)))])) : x.m === 'type' ? input('Escribe en alemán') : tileBox());
     },
-    type() { const o = it(x.id), de = x.d === 'de-es', w = o.k === 'w' && !x.x, src = de ? (w ? o.de : deOf(x)) : Z.show(w ? shortEs(o) : o.k === 'w' ? o.xes : o.es); return `<p class="ask">${de ? 'Escríbelo en español' : w && o.noun ? 'Escríbelo en alemán, con artículo' : 'Escríbelo en alemán'}</p><div class="prompt">${de ? U.spk(src) : ''}<span class="${w ? 'big' : 'sent'}">${de && !w ? gloss(src) : esc(src)}</span></div>` + input(de ? 'Escribe en español' : 'Escribe en alemán'); },
-    gap() { const o = it(x.id); return `<p class="ask">Completa la frase</p><div class="nw" style="align-items:flex-start;text-align:left"><div class="sent" lang="de">${gapHtml(o.de)}</div><div class="mute">${esc(Z.show(o.es))}</div></div>` + opts(x.o.map(v => [v, esc(v === '-' ? '(nada)' : v)]), 'two'); },
-    gapt() { const o = it(x.id); return `<p class="ask">Escribe lo que falta</p><div class="sent" lang="de">${gapHtml(o.de)}</div><p class="mute" style="margin:6px 0 16px">${esc(Z.show(o.es))}</p>` + input('Solo la parte que falta'); },
-    gapw() { const o = it(x.id), k = Z.gapPos(o), w = o.xde.split(' '), pt = (w[k].match(/[.,!?]+$/) || [''])[0]; w[k] = '___' + pt; return `<p class="ask">Completa la frase</p><div class="nw" style="align-items:flex-start;text-align:left"><div class="sent" lang="de">${gapHtml(w.join(' '))}</div><div class="mute">${esc(Z.show(o.xes))}</div></div>` + opts(x.o.map(i => [i, esc(it(i).sg || it(i).de)]), 'two'); },
+    type() { const o = it(x.id), de = x.d === 'de-es', w = o.k === 'w' && !x.x, src = de ? (w ? o.de : deOf(x)) : Z.show(w ? shortEs(o) : o.k === 'w' ? o.xes : o.es); return stage(de ? 'Escríbelo en español' : w && o.noun ? 'Escríbelo en alemán, con artículo' : 'Escríbelo en alemán', `<div class="prompt">${de ? U.spk(src) : ''}${w ? big(esc(src), src) : `<span class="sent">${de ? gloss(src) : esc(src)}</span>`}</div>`) + pad(input(de ? 'Escribe en español' : 'Escribe en alemán')); },
+    gap() { const o = it(x.id); return stage('Completa la frase', `<div class="sent" lang="de">${gapHtml(o.de)}</div><div>${esc(Z.show(o.es))}</div>`) + pad(opts(x.o.map(v => [v, esc(v === '-' ? '(nada)' : v)]), 'two')); },
+    gapt() { const o = it(x.id); return stage('Escribe lo que falta', `<div class="sent" lang="de">${gapHtml(o.de)}</div><div>${esc(Z.show(o.es))}</div>`) + pad(input('Solo la parte que falta')); },
+    gapw() { const o = it(x.id), k = Z.gapPos(o), w = o.xde.split(' '), pt = (w[k].match(/[.,!?]+$/) || [''])[0]; w[k] = '___' + pt; return stage('Completa la frase', `<div class="sent" lang="de">${gapHtml(w.join(' '))}</div><div>${esc(Z.show(o.xes))}</div>`) + pad(opts(x.o.map(i => [i, esc(it(i).sg || it(i).de)]), 'two')); },
     dlg() {
       const D = Z.units[x.u].dlg, me = D.lines[0].who, from = Math.max(0, x.a - 2);
       const m = (l, k) => { const last = k === x.i && x.o, d = last ? gapHtml(l.gd, 1) : gloss(l.de); return `<div class="msg ${l.who === me ? '' : 'r'}"><small>${esc(l.who)}</small><b lang="de">${d}</b><em>${esc(l.es)}</em></div>`; };
-      return `<p class="ask">${esc(D.title)}</p><div class="chat">${D.lines.slice(from, x.i + 1).map((l, k) => m(l, from + k)).join('')}</div><div class="fill"></div>` + (x.o ? opts(x.o.map(v => [v, esc(v)])) : '');
+      return stage(esc(D.title), `<div class="chat">${D.lines.slice(from, x.i + 1).map((l, k) => m(l, from + k)).join('')}</div>`, 0) + (x.o ? pad(opts(x.o.map(v => [v, esc(v)]))) : '');
     },
-    q() { const D = Z.units[x.u].dlg, q = D.qs[x.i]; return `<p class="ask">${esc(D.title)}</p><div class="nw"><div class="sent">${esc(q.q)}</div><p class="mute">Según el diálogo</p></div>` + opts(x.o.map(v => [v, esc(v)])); },
+    q() { const D = Z.units[x.u].dlg, q = D.qs[x.i]; return stage('Según el diálogo', `<div class="sent">${esc(q.q)}</div>`) + pad(opts(x.o.map(v => [v, esc(v)]))); },
     conj() {
       const v = Z.verbs[x.v], P = Z.persons[x.p], t = { pres: 'presente', past: 'Präteritum', perf: 'Perfekt con er/sie/es' }[x.t];
-      return `<p class="ask">Conjuga en ${t}</p>${x.ty ? '' : '<div class="nw">'}<div class="${x.ty ? '' : 'center'}"><div class="sent" lang="de">${x.t === 'perf' ? 'er/sie/es' : esc(P)} <span class="gapbox">&nbsp;</span></div><p style="margin-top:8px"><b class="d">${esc(v.inf)}</b> <span class="mute">${esc(v.es)}</span></p></div>${x.ty ? '<div style="height:16px"></div>' + input(x.t === 'perf' ? 'hat o ist + participio' : 'Escribe la forma') : '</div>' + opts(x.o.map(a => [a, esc(a)]), 'two')}`;
+      return stage(`Conjuga en ${t}`, `<div><b class="d" style="font-size:22px">${esc(v.inf)}</b>, ${esc(v.es)}</div><div class="big l" lang="de">${x.t === 'perf' ? 'er/sie/es' : esc(P)} <span class="gapbox">&nbsp;</span></div>`) + pad(x.ty ? input(x.t === 'perf' ? 'hat o ist + participio' : 'Escribe la forma') : opts(x.o.map(a => [a, esc(a)]), 'two'));
     },
-    case() { return `<p class="ask">¿Qué forma va aquí?</p>${x.ty ? '' : '<div class="nw" style="align-items:flex-start;text-align:left">'}<div class="sent" lang="de">${gapHtml(x.de)}</div><div class="mute" style="margin:4px 0 14px">${esc(x.es)}</div>${x.ty ? input('Escribe la palabra que falta') : '</div>' + opts(x.o.map(a => [a, esc(a)]), 'two')}`; }
+    case() { return stage('¿Qué forma va aquí?', `<div class="sent" lang="de">${gapHtml(x.de)}</div><div>${esc(x.es)}</div>`) + pad(x.ty ? input('Escribe la palabra que falta') : opts(x.o.map(a => [a, esc(a)]), 'two')); }
   };
+  const oraEs = o => Z.show(o.k === 'w' ? o.xes : o.es);
+  /* texto alemán con colores y, además, tocable */
+  const glossRol = t => U.rol(t).replace(/(<[^>]+>)|([A-Za-zÄÖÜäöüß]+)/g, (m, tag, w) => tag || (Z.gloss[Z.nDe(w)] ? `<span class="gl" style="text-decoration:none" data-a="gl" data-t="${w}">${w}</span>` : w));
   const gapHtml = (t, dia) => t.split('___').map(p => dia ? esc(p) : gloss(p)).join('<span class="gapbox">&nbsp;</span>');
-  const tileBox = () => `<div class="ans" id="ans" aria-label="Tu respuesta"></div><div class="fill"></div><div class="bank">${x.b.map((w, i) => `<button class="tile" data-a="tile" data-v="${i}">${esc(w)}</button>`).join('')}</div>`;
+  const tileBox = () => `<div class="ans" id="ans" aria-label="Tu respuesta"></div><div class="bank">${x.b.map((w, i) => `<button class="tile" data-a="tile" data-v="${i}">${esc(w)}</button>`).join('')}</div>`;
   /* ---------- al aparecer ---------- */
   const auto = () => setTimeout(() => { if (s && x && state === 0) say(x.k === 'new' || x.k === 'mc' || (x.k === 'type' && it(x.id).k === 'w' && !x.x) || x.m === 'mc' ? it(x.id).de : deOf(x.k === 'lis' ? Object.assign({}, x, { x: 1 }) : x)); }, 180);
   const focus = () => { const i = $('#inp'); if (i) { i.addEventListener('input', () => { $('#chk').disabled = !i.value.trim(); }); i.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (state === 1) U.act.next(); else if (i.value.trim()) U.act.check(); } }); i.focus({ preventScroll: true }); } };
-  const A = { new: auto, mc: () => x.d === 'de-es' && auto(), lis: () => { auto(); focus(); }, tiles: () => x.d === 'de-es' && auto(), type: () => { if (x.d === 'de-es') auto(); focus(); }, gapt: focus, conj: focus, case: focus, dlg: () => setTimeout(() => { if (s && x && x.k === 'dlg' && !x.o && state === 0) say(Z.units[x.u].dlg.lines[x.i].de); }, 200) };
+  const drag = () => F.tiles({ locked: () => state !== 0, put: pon, sync: lee });
+  const A = { new: () => { auto(); F.lanza($('.fic'), { locked: () => state !== 0, go: () => { if (s && x.k === 'new') U.act.next(); } }); }, art: () => F.lanza($('.fic'), { art: 1, locked: () => state !== 0, go: v => { const b = $(`.opt.g${v}`); if (b) b.click(); } }), mc: () => x.d === 'de-es' && auto(), lis: () => { auto(); focus(); if (x.b) drag(); }, tiles: () => { if (x.d === 'de-es') auto(); drag(); }, type: () => { if (x.d === 'de-es') auto(); focus(); }, gapt: focus, conj: focus, case: focus, dlg: () => setTimeout(() => { if (s && x && x.k === 'dlg' && !x.o && state === 0) say(Z.units[x.u].dlg.lines[x.i].de); }, 200) };
 
   /* ---------- interacción ---------- */
+  const pon = i => { Z.audio.tap(); if ((x.k === 'lis' || x.d === 'es-de') && Z.canHear()) Z.audio.say(x.b[i]); }, lee = () => { picked = [...document.querySelectorAll('#ans .tile')].map(t => +t.dataset.v); const c = $('#chk'); if (c) c.disabled = !picked.length; };
+  const llena = (v, right) => { // el hueco enseña lo que has puesto y, si no es eso, cambia a la forma buena
+    const g = $('.ex .gapbox'); if (!g || v === '-' || right === '-') return; const ok = v === right; g.textContent = v || ' '; g.classList.add('ya', ok ? 'ok' : 'ko');
+    if (!ok) setTimeout(() => { if (!g.isConnected) return; g.classList.remove('ya', 'ko'); void g.offsetWidth; g.textContent = right; g.classList.add('ya', 'ok'); }, v ? 650 : 0);
+  };
   Object.assign(U.act, {
     key(e) { const i = $('#inp'); if (!i || state) return; const a = i.selectionStart, b = i.selectionEnd; i.value = i.value.slice(0, a) + e.v + i.value.slice(b); i.focus({ preventScroll: true }); i.setSelectionRange(a + 1, a + 1); i.dispatchEvent(new Event('input')); },
     tile(e, b) {
       if (state) return; const i = +e.v;
-      if (b.closest('#ans')) { picked = picked.filter(k => k !== i); b.remove(); $(`.bank [data-v="${i}"]`).classList.remove('used'); }
-      else { picked.push(i); const c = b.cloneNode(true); $('#ans').append(c); b.classList.add('used'); Z.audio.tap(); if ((x.k === 'lis' || x.d === 'es-de') && Z.canHear()) Z.audio.say(x.b[i]); }
-      $('#chk').disabled = !picked.length;
+      if (b.closest('#ans')) { const o = F.rects($('#ans').children), k = $(`.bank [data-v="${i}"]`), r = b.getBoundingClientRect(); b.remove(); k.classList.remove('used'); F.flip(o, 200); F.flip(new Map([[k, r]]), 260); }
+      else { const c = b.cloneNode(true); $('#ans').append(c); F.flip(new Map([[c, b.getBoundingClientRect()]]), 260); b.classList.add('used'); pon(i); }
+      F.toc(); lee();
     },
     pair(e, b) {
       if (state || b.classList.contains('gone')) return;
       if (e.d === 'de') say(it(e.v).de);
       if (!sel || sel.dataset.d === e.d) { if (sel) sel.classList.remove('sel'); sel = sel === b ? null : b; if (sel) b.classList.add('sel'); return; }
       const a = sel; sel = null; a.classList.remove('sel');
-      if (a.dataset.v === e.v) { [a, b].forEach(k => k.classList.add('gone')); Z.audio.tap(); if (!document.querySelector('.pairs .opt:not(.gone)')) { x.bad = x.bad || []; const okk = !x.bad.length; x.ids.forEach(i => { if (!x.bad.includes(i) && st.level(i) >= 0) st.grade(i, true); }); done(okk, { pairs: 1 }); } }
+      F.toc(); if (a.dataset.v === e.v) { [a, b].forEach(k => k.classList.add('gone')); Z.audio.tap(); if (!document.querySelector('.pairs .opt:not(.gone)')) { x.bad = x.bad || []; const okk = !x.bad.length; x.ids.forEach(i => { if (!x.bad.includes(i) && st.level(i) >= 0) st.grade(i, true); }); done(okk, { pairs: 1 }); } }
       else { x.bad = [...new Set([...(x.bad || []), a.dataset.d === 'de' ? a.dataset.v : e.v])]; st.grade(a.dataset.d === 'de' ? a.dataset.v : e.v, false); Z.audio.ko(); [a, b].forEach(k => { k.classList.add('ko', 'shake'); setTimeout(() => k.classList.remove('ko', 'shake'), 420); }); }
     },
     opt(e, b) {
       if (state) return; const v = e.v; let right, why = '', sol = '', es = '', tts = '';
       const o = it(x.id), mark = r => document.querySelectorAll('.opts .opt').forEach(k => { if (k.dataset.v === String(r)) k.classList.add('ok'); else if (k === b) k.classList.add('ko'); else k.classList.add('dim'); });
-      if (x.k === 'mc' || x.k === 'lis') { right = x.id; const w = it(v); sol = U.gen(o); es = shortEs(o); tts = o.de; if (v !== right) why = `«${esc(w.de)}» significa «${esc(shortEs(w))}».`; }
+      if (x.k === 'lis' && x.m === 'es') { right = x.id; sol = deOf(Object.assign({}, x, { x: 1 })); es = oraEs(o); tts = sol; } else if (x.k === 'mc' || x.k === 'lis') { right = x.id; const w = it(v); sol = U.gen(o); es = shortEs(o); tts = o.de; if (v !== right) why = `«${esc(w.de)}» significa «${esc(shortEs(w))}».`; }
       if (x.k === 'art') { right = o.art; sol = `<span class="${o.art}">${o.art}</span> ${esc(o.sg)}`; es = shortEs(o) + (o.pl !== '-' ? ' · plural: die ' + o.pl : ''); tts = o.de; if (v !== right) why = artWhy(o, v); }
       if (x.k === 'gapw') { right = x.id; const w = it(v); sol = esc(o.xde); es = Z.show(o.xes); tts = Z.show(o.xde); if (v !== right) why = `«${esc(w.sg || w.de)}» significa «${esc(shortEs(w))}».`; }
       if (x.k === 'gap') { right = o.a[0]; sol = esc(o.de.replace('___', o.a[0]).replace(' -', '')); es = Z.show(o.es); tts = o.de.replace('___', o.a[0]); why = esc(o.why || ''); }
@@ -119,14 +133,15 @@
       if (x.k === 'q') { right = Z.units[x.u].dlg.qs[x.i].a; sol = esc(right); }
       if (x.k === 'conj') { right = Z.conjAns(x); ({ sol, es, why, tts } = conjInfo()); }
       if (x.k === 'case') { right = x.a; sol = esc(x.de.replace('___', x.a)); es = x.es; why = esc(x.why); tts = x.de.replace('___', x.a); }
-      const ok = v === String(right); mark(right);
+      const ok = v === String(right); mark(right); F.toc();
+      if (x.k === 'gapw') llena(it(v).sg || it(v).de, it(right).sg || it(right).de); else if (['gap', 'case', 'conj', 'dlg', 'art'].includes(x.k)) llena(v, String(right));
       done(ok, { sol, es, why, tts, mine: v });
     },
     check() {
       if (state) return; const o = it(x.id); let r, target, l = lang(), mine, ctx = {}, best = '', es = '', tts = '', extra = '';
       if (x.k === 'tiles' || x.m === 'tiles') mine = picked.map(i => x.b[i]).join(' '); else mine = $('#inp').value;
-      if (x.k === 'conj' || x.k === 'case') { target = [x.k === 'conj' ? Z.conjAns(x) : x.a]; const u = Z.nDe(mine), a = Z.nDe(target[0]); r = { ok: u === a, typo: [], best: target[0] }; const c = x.k === 'conj' ? conjInfo() : { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; return done(r.ok, Object.assign(c, { mine })); }
-      if (x.k === 'gapt') { const u = Z.nDe(mine), full = Z.nDe(o.de.replace('___', o.a[0])); const ok = o.a.some(a => Z.nDe(a) === u) || u === full; return done(ok, { sol: esc(o.de.replace('___', o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', o.a[0]), mine }); }
+      if (x.k === 'conj' || x.k === 'case') { target = [x.k === 'conj' ? Z.conjAns(x) : x.a]; const u = Z.nDe(mine), a = Z.nDe(target[0]); r = { ok: u === a, typo: [], best: target[0] }; const c = x.k === 'conj' ? conjInfo() : { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; llena(mine.trim(), r.ok ? mine.trim() : target[0]); return done(r.ok, Object.assign(c, { mine })); }
+      if (x.k === 'gapt') { const u = Z.nDe(mine), full = Z.nDe(o.de.replace('___', o.a[0])); const ok = o.a.some(a => Z.nDe(a) === u) || u === full; if (u !== full) llena(mine.trim(), ok ? mine.trim() : o.a[0]); return done(ok, { sol: esc(o.de.replace('___', o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', o.a[0]), mine }); }
       const sen = o.k === 's' || x.k === 'tiles' || x.x || x.k === 'lis', dStr = o.k === 'w' ? o.xde : o.de, eStr = o.k === 'w' ? o.xes : o.es;
       if (sen) { target = Z.expand(l === 'de' ? dStr : eStr); if (x.k === 'lis') target = [Z.show(dStr)]; ctx.de = Z.show(dStr); if (l === 'de') target = [Z.show(dStr), ...target]; }
       else { target = l === 'de' ? Z.deForms(o) : Z.esForms(o); ctx.word = true; ctx.de = o.de; }
@@ -147,9 +162,10 @@
         if (o.tip) why += (why ? ' ' : '') + esc(o.tip);
         if (o.k === 's' || o.k === 'w') extra = x.k === 'tiles' || x.k === 'lis' || isTest() ? '' : '<button class="link" data-a="accept" style="width:100%">Mi respuesta también es correcta</button>';
       }
-      done(r.ok, { sol, es, why, tts, mine, typo: r.typo.length, extra, ak });
+      if (x.b) { const W = Z.words(cap(best)); setTimeout(() => { if (s && state === 1 && $('#ans')) F.reorder(W, w => Z.norm(w, l), l === 'de' ? w => /class="vb"/.test(U.rol('x ' + w)) : null); }, r.ok ? 0 : 480); }
+      done(r.ok, { sol, es, why, tts, mine, typo: r.typo.length, extra, ak, best: x.b ? '' : cap(best) });
     },
-    dunno() { if (state) return; const i = $('#inp'); if (i) i.value = ''; const o = it(x.id); let r = {}; if (x.k === 'conj') r = conjInfo(); else if (x.k === 'case') r = { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; else if (x.k === 'gapt') r = { sol: esc(o.de.replace('___', o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', o.a[0]) }; else { const sen = o.k === 's' || x.x, d = Z.show(sen && o.k === 'w' ? o.xde : o.de), e = sen ? Z.show(o.k === 'w' ? o.xes : o.es) : shortEs(o), toEs = x.d === 'de-es'; r = { sol: esc(toEs ? e : d), es: toEs ? d : e, tts: d, why: '' }; } done(false, Object.assign(r, { skip: 1 })); },
+    dunno() { if (state) return; const i = $('#inp'); if (i) i.value = ''; const o = it(x.id); let r = {}; if (x.k === 'conj' || x.k === 'case') llena('', x.k === 'conj' ? Z.conjAns(x) : x.a); if (x.k === 'conj') r = conjInfo(); else if (x.k === 'case') r = { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; else if (x.k === 'gapt') { llena('', o.a[0]); r = { sol: esc(o.de.replace('___', o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', o.a[0]) }; } else { const sen = o.k === 's' || x.x, d = Z.show(sen && o.k === 'w' ? o.xde : o.de), e = sen ? Z.show(o.k === 'w' ? o.xes : o.es) : shortEs(o), toEs = x.d === 'de-es'; r = { sol: esc(toEs ? e : d), es: toEs ? d : e, tts: d, why: '' }; } done(false, Object.assign(r, { skip: 1 })); },
     accept() { // la persona sabe que su traducción vale
       const i = s.last; if (!i) return; const L = st.S.acc[i.ak] = st.S.acc[i.ak] || []; L.push(i.norm);
       if (i.srs) st.S.srs[i.id] = i.srs; else delete st.S.srs[i.id]; if (i.err) st.S.err[i.id] = i.err; else delete st.S.err[i.id];
@@ -192,14 +208,14 @@
   }
 
   /* ---------- resultado ---------- */
-  const YES = ['¡Eso es!', '¡Muy bien!', '¡Perfecto!', '¡Bien visto!', '¡Zack!', '¡Exacto!'], NO = ['No es eso', 'Todavía no', 'Esta se resiste'];
+  const YES = ['¡Eso es!', '¡Muy bien!', '¡Perfecto!', '¡Bien visto!', 'Genau!', 'Richtig!'], NO = ['No es eso', 'Todavía no', 'Esta se resiste'];
   function done(ok, r) {
     state = 1; const sp = el(); s.ms += sp; const e = Z.make.est(x);
     if (!isTest() && sp > 700) st.S.pace = Math.max(.7, Math.min(1.8, st.S.pace * .97 + Math.min(3, sp / 1000 / e) * .03));
     const inp = $('#inp'); if (inp) { inp.readOnly = true; inp.blur(); }
     const key = x.id, o = it(key), before = o && st.S.srs[key] ? st.S.srs[key].slice() : null, eb = o && st.S.err[key] ? Object.assign({}, st.S.err[key]) : null;
     if (o && x.k !== 'pairs') { if (!(isTest() && s.skip && ok)) st.grade(key, ok, !!r.typo || x.k === 'art', s.type === 'err'); if (s.lv && ok && st.S.srs[key] && st.S.srs[key][0] < 7) { st.S.srs[key][0] = 7; st.S.srs[key][2] = Z.todayN() + 7; } }
-    const tr = x.k === 'art' ? 'a:' + x.id : x.k === 'conj' ? 'v:' + x.v + ':' + x.t + ':' + x.p : x.k === 'case' ? x.key : '';
+    const tr = x.k === 'art' ? 'a:' + x.id : x.k === 'conj' ? 'v:' + x.v + ':' + x.t + ':' + x.p : x.k === 'case' ? x.key : s.type === 'orden' ? 'o:' + x.id : s.type === 'oido' ? 'l:' + x.id : '';
     if (tr) st.S.tr[tr] = ok ? Math.max(0, (st.S.tr[tr] || 0) - 1) : Math.min(5, (st.S.tr[tr] || 0) + 2);
     if (ok) { s.ok++; if (!x.rep) s.xp++; } else {
       s.bad++; if (!r.pairs) s.miss.push({ sol: r.sol, es: r.es, why: r.why });
@@ -210,16 +226,20 @@
     t0 = Date.now(); hid = 0; // leer la corrección también cuenta
     st.save();
     persist();
-    ok ? Z.audio.ok() : Z.audio.ko();
+    s.run = ok ? (s.run || 0) + 1 : 0; app.classList.add(ok ? 'r-ok' : 'r-ko'); humor(ok ? 'guau' : 'uy'); ok ? Z.audio.ok(s.run) : Z.audio.ko(); if (ok && s.run % 10 === 0) F.zas(s.run); if (ok) F.toc();
     if (r.tts && Z.canHear()) setTimeout(() => state === 1 && Z.audio.say(r.tts), ok ? 260 : 420);
     const n = x.rep || 0;
     const head = r.pairs ? (ok ? U_(YES) : '¡Hecho!') : ok ? (r.typo ? '¡Bien! Ojo con una letra' : n ? '¡Ahora sí!' : U_(YES)) : r.skip ? 'Apréndela ahora' : U_(NO);
-    const sol = r.sol && (!ok || r.typo || r.es) ? `<div class="row">${r.tts ? U.spk(r.tts) : ''}<div class="grow"><p class="sol">${r.sol}</p>${r.es ? `<p class="mute">${esc(r.es)}</p>` : ''}</div></div>` : '';
+    const deSol = r.sol && (['gap', 'gapt', 'gapw', 'case', 'dlg'].includes(x.k) || (x.k === 'lis' && x.m !== 'mc') || ((x.k === 'type' || x.k === 'tiles') && (it(x.id).k === 's' || x.x || x.k === 'tiles'))), toDe = x.d !== 'de-es';
+    if (deSol && toDe && !/<mark/.test(r.sol)) r.sol = `<span class="fr">${U.rol(plain(r.sol))}</span>`; else if (deSol && !toDe && r.es) r.es2 = `<span class="fr">${U.rol(r.es)}</span>`;
+    let tu = ''; if (!ok && r.mine && r.best && !r.skip) { const l = lang(), B = Z.words(r.best).map(w => Z.norm(w, l)); tu = `<p class="tu">Tú: ${Z.words(r.mine).map(w => { const k = B.indexOf(Z.norm(w, l)); if (k >= 0) { B[k] = null; return esc(w); } return `<s>${esc(w)}</s>`; }).join(' ')}</p>`; }
+    const sol = r.sol && (!ok || r.typo || r.es) ? `<div class="row">${r.tts ? U.spk(r.tts) : ''}<div class="grow"><p class="sol">${r.sol}</p>${r.es ? `<p class="mute">${r.es2 || esc(r.es)}</p>` : ''}</div></div>` : '';
     const why = r.why && (!ok || r.typo || (x.k !== 'gap' && x.k !== 'gapt' && x.k !== 'case' && x.k !== 'conj') || x.rep) ? `<p class="why">${r.why}</p>` : '';
     const pr = r.pairs && !ok ? `<p class="why">${x.bad.map(i => `${U.gen(it(i))}: ${esc(shortEs(it(i)))}`).join('<br>')}</p>` : '';
-    $('.foot').outerHTML = `<div class="fb ${ok || r.pairs ? 'g' : 'b'}"><h3>${head}</h3>${sol}${why}${pr}<button class="btn ${ok || r.pairs ? 'ok' : 'ko'}" data-a="next">Continuar</button>${r.extra || ''}</div>`;
+    $('.foot').outerHTML = `<div class="fb ${ok || r.pairs ? 'g' : 'b'}"><h3>${head}</h3>${tu}${sol}${why}${pr}<button class="btn ${ok || r.pairs ? 'ok' : 'ko'}" data-a="next">Continuar</button>${r.extra || ''}</div>`;
     const c = $('.opt.ok'); if (c) c.scrollIntoView({ block: 'nearest' });
   }
+  const plain = h => h.replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
   const U_ = a => a[Math.floor(Math.random() * a.length)];
 
   /* ---------- final ---------- */
@@ -244,24 +264,25 @@
       if (timeUp) sub += ' Se acabó el tiempo: lo que faltaba pasa a tus repasos.';
     }
     const r = st.addSession(f.xp, secs, f.ok, f.bad), S = st.S; st.save(); Z.ses.save(null);
-    const up = r.up ? `<div class="pan" style="width:100%;margin:0;background:var(--warnbg);border-color:transparent"><div class="row"><span style="width:44px">${I.fire.replace('<svg', '<svg width="44"')}</span><div class="grow" style="text-align:left"><b class="d" style="font-size:20px">${S.streak === 1 ? '¡Empieza tu racha!' : 'Racha de ' + U.pl(S.streak, 'día', 'días')}</b><p class="sm">Vuelve mañana para que siga creciendo.</p></div></div></div>` : '';
     const seen = new Set(), ms = f.miss.filter(m => m.sol && !seen.has(m.sol) && seen.add(m.sol)).slice(0, 8);
-    app.innerHTML = `<div class="end">${U.brezo(mood)}<h1>${head}</h1>${sub ? `<p>${sub}</p>` : ''}${r.goal ? '<p class="tag" style="align-self:center;margin:0;font-size:16px">Objetivo diario cumplido</p>' : ''}
-<div class="nums"><div><b>+${f.xp}</b><span>XP</span></div><div><b>${ans ? Math.round(f.ok / ans * 100) : 100} %</b><span>aciertos</span></div><div><b>${mmss(secs)}</b><span>minutos</span></div></div>${up}
-${ms.length ? `<div class="miss"><h3>Quédate con esto</h3><ul>${ms.map(m => `<li><b>${m.sol}</b><span class="mute">${esc(m.es || '')}</span>${m.why ? `<p class="sm" style="margin-top:4px">${m.why}</p>` : ''}</li>`).join('')}</ul></div>` : ''}</div>
+    const nw = [...new Set(f.q.filter(e => e.k === 'new').map(e => e.id))], done1 = f.type === 'lesson' && st.unitDone(f.u);
+    app.className = 'play'; app.innerHTML = `<div class="end"><section class="hero">${done1 ? '' : ''}<h1>${head}</h1>${sub ? `<p>${sub}</p>` : ''}<div class="can">${F.perro(mood, 120 + Math.round((ans ? f.ok / ans : 1) * 110))}</div></section><div class="lista">
+${done1 ? `<div><h3>Ahora ya puedes</h3><p style="font-size:18px">${esc(Z.units[f.u].goal)}.</p></div>` : ''}
+${ms.length ? `<div class="miss"><h3>Míralo otra vez</h3><ul>${ms.map(m => `<li><span class="grow"><b>${m.sol}</b><span class="mute">${esc(m.es || '')}</span>${m.why ? `<p class="sm" style="margin-top:4px">${m.why}</p>` : ''}</span></li>`).join('')}</ul></div>` : ''}
+${nw.length ? `<div><h3>Te llevas ${U.pl(nw.length, 'palabra', 'palabras')}</h3><ul class="wl">${nw.map(i => `<li>${U.spk(it(i).de)}<span class="grow"><b>${U.gen(it(i))}</b><span class="mute">${esc(shortEs(it(i)))}</span></span></li>`).join('')}</ul></div>` : ''}
+<div class="dato" style="flex-wrap:wrap"><span><b>${ans ? Math.round(f.ok / ans * 100) : 100} %</b> de aciertos</span><span><b>${mmss(secs)}</b> min</span><span><b>+<span id="xp">${f.xp}</span></b> XP${r.goal ? ', objetivo hecho' : ''}</span></div>${r.up ? `<div class="row d" style="font-size:19px"><span style="width:30px">${I.fire.replace('<svg', '<svg width="30"')}</span>${S.streak === 1 ? 'Primer día seguido' : S.streak + ' días seguidos'}</div>` : ''}</div></div>
 <div class="foot" style="display:grid;gap:9px"><button class="btn" data-a="home">Terminar</button><button class="btn alt" data-a="again" data-v="${S.set.len}">Otra de ${S.set.len} min</button></div>`;
+    F.sube($('#xp'), f.xp); U.tint();
     s = null; Z.playing = false; Z.lastEnd = { type: f.type, secs, n: f.q.length, n0: f.n0, timeUp: !!timeUp, pass };
-    Z.audio.win(); if (mood === 'guau') confetti();
+    Z.audio.win();
   }
   function levelEnd(f, secs) {
-    const u = Math.min(f.lv.lo + 1, Z.units.length - 1), U = Z.units[u], S = st.S; st.startAt(u); st.addSession(f.xp, secs, f.ok, f.bad); st.save(); Z.ses.save(null);
-    app.innerHTML = `<div class="end">${U_BREZO()}<h1>${u ? 'Empiezas en «' + esc(U.t) + '»' : 'Empezamos por el principio'}</h1><p>${u ? `Línea ${Z.sections[U.sec].line}, estación ${u + 1} de ${Z.units.length}. Te saltas ${U_pl(u)}, pero siguen abiertas por si quieres hacerlas.` : 'Irá rápido: lo que ya te suena te costará muy poco.'}</p>
-<div class="nums"><div><b>${f.ok}/${f.ok + f.bad}</b><span>aciertos</span></div><div><b>${mmss(secs)}</b><span>minutos</span></div><div><b>+${f.xp}</b><span>XP</span></div></div>
-${u ? '<p class="pan" style="margin:0;text-align:left">Las palabras de lo que te saltas irán saliendo en los repasos, unas pocas cada día. Así salen a la luz los huecos, sobre todo de artículos y terminaciones.</p>' : ''}</div>
+    const u = Math.min(f.lv.lo + 1, Z.units.length - 1), U1 = Z.units[u], S = st.S; st.startAt(u); st.addSession(f.xp, secs, f.ok, f.bad); st.save(); Z.ses.save(null);
+    app.className = 'play'; U.hue(U.tono(U1.sec)); app.innerHTML = `<div class="end"><section class="hero"><h1>${u ? 'Empiezas en «' + esc(U1.t) + '»' : 'Empezamos por el principio'}</h1><p>${u ? `Línea ${Z.sections[U1.sec].line}, estación ${u + 1} de ${Z.units.length}. Te saltas ${U.pl(u, 'estación', 'estaciones')}, pero siguen abiertas por si quieres hacerlas.` : 'Irá rápido: lo que ya te suena te costará muy poco.'}</p><div class="can">${F.perro('guau', 90 + u * 5)}</div></section><div class="lista">
+<div class="dato"><span><b>${f.ok} de ${f.ok + f.bad}</b> aciertos</span><span><b>${mmss(secs)}</b> min</span></div>
+${u ? '<p>Las palabras de lo que te saltas irán saliendo en los repasos, unas pocas cada día. Así aparece lo que falte, sobre todo artículos y terminaciones.</p>' : ''}</div></div>
 <div class="foot" style="display:grid;gap:9px"><button class="btn" data-a="home">Ver mi ruta</button>${u ? `<button class="btn alt" data-a="startat" data-v="${u - 1}">Mejor una estación antes</button>` : ''}</div>`;
-    void S; s = null; Z.playing = false; Z.lastEnd = { type: 'level', secs, u, n0: f.ok + f.bad }; Z.audio.win(); confetti();
+    void S; s = null; Z.playing = false; Z.lastEnd = { type: 'level', secs, u, n0: f.ok + f.bad }; Z.audio.win(); U.tint();
   }
-  const U_BREZO = () => U.brezo('guau'), U_pl = n => U.pl(n, 'estación', 'estaciones');
-  function confetti() { const d = document.createElement('div'); d.className = 'confe'; const c = ['#ffcf1f', '#2464e8', '#d92d63', '#0d8a55', '#ff6b1a', '#7b4fd6']; d.innerHTML = [...Array(46)].map(() => `<i style="left:${Math.random() * 100}%;background:${U_(c)};--r:${Math.random() * 900 - 450}deg;animation-delay:${Math.random() * .7}s"></i>`).join(''); document.body.append(d); const bye = () => { d.remove(); removeEventListener('click', bye, true); }; addEventListener('click', bye, true); setTimeout(bye, 3400); }
   Z.dbg = () => ({ s, x, state }); // para las pruebas automáticas
 })(window);

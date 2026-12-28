@@ -27,5 +27,5 @@ Z.addPast(`
 sein|war,warst,war,waren,wart,waren|30
 haben|hatte,hattest,hatte,hatten,hattet,hatten|30
 `);
-['Anna', 'Paul', 'Lukas', 'Marie', 'Berlin', 'Madrid', 'Barcelona', 'Spanien', 'Deutschland', 'Österreich', 'Wien', 'Weber', 'Deutsch', 'Spanisch', 'Katalanisch', 'Brezo', 'Euro', 'Berlín', 'España', 'Alemania', 'Austria', 'Suiza', 'Viena'].forEach(n => Z.proper.add(n));
+['Anna', 'Paul', 'Lukas', 'Marie', 'Berlin', 'Madrid', 'Barcelona', 'Spanien', 'Deutschland', 'Österreich', 'Wien', 'Weber', 'Deutsch', 'Spanisch', 'Katalanisch', 'Zack', 'Euro', 'Berlín', 'España', 'Alemania', 'Austria', 'Suiza', 'Viena'].forEach(n => Z.proper.add(n));
 Z.extraGloss = Object.assign(Z.extraGloss || {}, { einundzwanzig: 'veintiuno', fuenfzig: 'cincuenta', vierundzwanzig: 'veinticuatro', dreissig: 'treinta', sechsundfuenfzig: 'cincuenta y seis', achtzig: 'ochenta', ist: 'es, está (sein)', sind: 'somos, son, están (sein)', seid: 'sois, estáis (sein)', bin: 'soy, estoy (sein)', bist: 'eres, estás (sein)', es: 'ello, eso (neutro)', der: 'el (masculino)', die: 'la, los, las (femenino o plural)', das: 'el, eso (neutro)', ein: 'un', eine: 'una', am: 'en el (día)', geht: 'va (gehen)', dir: 'a ti', mir: 'a mí', uhr: 'hora, en punto', mein: 'mi', null: 'cero', super: 'genial', doch: 'que sí', von: 'de', mich: 'me, a mí', sie: 'ella, ellos' });

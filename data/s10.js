@@ -1,7 +1,7 @@
 /* Línea U10 · Konjunktiv II, infinitivos con zu, verbos con preposición y pasiva; consejos, estudios, sociedad y medio ambiente (estaciones 46 a 50) */
-Z.section({ line: 'U10', t: 'Cambiar el mundo', d: 'Deseos, consejos, planes y grandes temas', c: '#2a63b8' });
+Z.section({ id: 's10', line: 'U10', t: 'Cambiar el mundo', d: 'Deseos, consejos, planes y grandes temas', c: '#2a63b8' });
 
-Z.unit({ t: 'Yo en tu lugar', goal: 'Da consejos e imagina otras situaciones',
+Z.unit({ id: 'u46', t: 'Yo en tu lugar', goal: 'Da consejos e imagina otras situaciones',
 cards: [
 { t: 'wäre, hätte, würde', b: `
 Para lo irreal o los deseos se usa el **Konjunktiv II**, nuestro «sería, tendría, haría»:
@@ -86,7 +86,7 @@ Lukas|Du *solltest* zuerst mit Paul sprechen.|Primero deberías hablar con Paul.
 ¿Qué aconseja Lukas?|No contar el secreto|Contárselo a Anna|Mentir a Paul
 ¿Con quién debería hablar Marie primero?|Con Paul|Con Anna|Con nadie` } });
 
-Z.unit({ t: '¿Para qué estudias?', goal: 'Habla de tus planes de estudio y trabajo',
+Z.unit({ id: 'u47', t: '¿Para qué estudias?', goal: 'Habla de tus planes de estudio y trabajo',
 cards: [
 { t: 'Infinitivo con zu', b: `
 Cuando un verbo, un nombre o un adjetivo lleva detrás un infinitivo, este va al final con **zu**:
@@ -165,7 +165,7 @@ Paul|Auch gut! Und später gründen wir eine Firma.|¡También está bien! Y má
 ¿Para qué aprende alemán Paul?|Para entender al profesor|Para trabajar en una empresa|Para viajar
 ¿Cuándo termina el plazo?|Mañana|Hoy|El viernes` } });
 
-Z.unit({ t: '¿De qué depende?', goal: 'Opina sobre política y sociedad',
+Z.unit({ id: 'u48', t: '¿De qué depende?', goal: 'Opina sobre política y sociedad',
 cards: [
 { t: 'Verbos con preposición', b: `
 Muchos verbos van con una preposición fija que casi nunca coincide con la española:
@@ -251,7 +251,7 @@ Marie|Gegen das neue Gesetz.|Contra la nueva ley.`, qs: `
 ¿De qué depende el voto de Lukas?|Del programa|De Marie|Del tiempo
 ¿Contra qué protesta Marie?|Contra una ley|Contra un partido|Contra una guerra` } });
 
-Z.unit({ t: 'El planeta', goal: 'Explica qué se hace por el medio ambiente',
+Z.unit({ id: 'u49', t: 'El planeta', goal: 'Explica qué se hace por el medio ambiente',
 cards: [
 { t: 'La pasiva', b: `
 Cuando importa la acción y no quién la hace, usa la pasiva: **werden** + participio al final.
@@ -334,7 +334,7 @@ Paul|Klar! Und morgen pflanzen wir einen Baum.|¡Claro! Y mañana plantamos un �
 ¿Quién está limpiando el río?|Unos alumnos|El ayuntamiento|La fábrica
 ¿Qué harán Anna y Paul mañana?|Plantar un árbol|Recoger plástico|Ir a la fábrica` } });
 
-Z.unit({ t: 'Tu propuesta', goal: 'Propón soluciones y defiende tu idea',
+Z.unit({ id: 'u50', t: 'Tu propuesta', goal: 'Propón soluciones y defiende tu idea',
 cards: [
 { t: 'Proponer con educación', b: `
 Junta lo aprendido para hacer propuestas:

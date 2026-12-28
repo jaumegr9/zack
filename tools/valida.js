@@ -2,7 +2,7 @@
 global.localStorage={getItem(){return null},setItem(){},removeItem(){}};
 const fs=require('fs'),R=require('path').join(__dirname,'..')+'/';
 const Z=global.Z={};global.window=global;
-for(const f of ['js/core.js','D','js/store.js','js/lesson.js']){ if(f==='D'){Z.dupes=[];for(const g of [...Array(12).keys()].map(i=>'s'+(i+1)).filter(g=>fs.existsSync(R+'data/'+g+'.js')).concat('verbs'))(0,eval)(fs.readFileSync(R+'data/'+g+'.js','utf8'));}else (0,eval)(fs.readFileSync(R+f,'utf8'));}
+for(const f of ['js/core.js','D','js/store.js','js/lesson.js']){ if(f==='D'){Z.dupes=[];for(const g of ['verbs',...[...Array(12).keys()].map(i=>'s'+(i+1))].filter(g=>fs.existsSync(R+'data/'+g+'.js')))(0,eval)(fs.readFileSync(R+'data/'+g+'.js','utf8'));}else (0,eval)(fs.readFileSync(R+f,'utf8'));}
 Z.ready();module.exports=Z;
 if(require.main===module){
  const E=(...a)=>console.log(...a); let n=0;

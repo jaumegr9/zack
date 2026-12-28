@@ -1,14 +1,14 @@
 {
   "name": "Zack · Alemán",
   "short_name": "Zack",
-  "description": "Aprende alemán desde cero en ratos de 2 a 5 minutos.",
+  "description": "Aprende alemán en ratos de 2 a 5 minutos.",
   "lang": "es",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffcf1f",
-  "theme_color": "#ffcf1f",
+  "background_color": "#a5d8ff",
+  "theme_color": "#a5d8ff",
   "icons": [
     { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
