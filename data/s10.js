@@ -192,7 +192,7 @@ Para preguntar por **cosas**, une **wo-** y la preposición; para decir «en eso
 words: `
 die Gesellschaft|Gesellschaften|la sociedad|Die Gesellschaft verändert sich.|La sociedad {cambia/está cambiando}.
 teilnehmen||participar|Ich nehme an dem Kurs teil.|Participo en el curso. // Hago el curso.
-die Politik|-|la política|Sie interessiert sich für Politik.|{A ella/} le interesa la política. // [Ella] se interesa por la política.
+die Politik|-|la política|Sie interessiert sich für Politik.|[A ella] le interesa la política. // [Ella] se interesa por la política.
 der Politiker|Politiker|el político|Der Politiker spricht zu lange.|El político habla demasiado [tiempo].
 die Politikerin|Politikerinnen|la política (persona) / la política|Die Politikerin antwortet auf alle Fragen.|La política {responde/contesta} a todas las preguntas. // La política {responde/contesta} todas las preguntas.
 kümmern||ocuparse (de) / ocuparse / cuidar / encargarse|Ich kümmere mich um die Kinder.|{Me ocupo/Me encargo} de los niños. // Cuido {de los/a los} niños.
@@ -225,7 +225,7 @@ Darf ich dich um etwas bitten?|¿{Te puedo pedir/Puedo pedirte} {algo/una cosa/u
 Woran denkst du gerade?|¿En qué piensas [ahora/ahora mismo]? // ¿En qué estás pensando [ahora/ahora mismo]?|Preguntas por una cosa: «woran». Por una persona sería «an wen».
 An wen hast du gedacht?|¿En quién {has pensado/pensaste/pensabas}?
 Wir sprechen in der Klasse über Politik.|En clase hablamos {de/sobre} política. // Hablamos {de/sobre} política en clase.
-Er interessiert sich nicht dafür.|{A él/} {eso no le interesa/no le interesa eso/no le interesa}. // [Él] no se interesa por eso.
+Er interessiert sich nicht dafür.|[A él] {eso no le interesa/no le interesa eso/no le interesa}. // [Él] no se interesa por eso.
 Sie freuen sich auf die Ferien.|{Ellos/Ellas/} {tienen ganas de que lleguen las/esperan con ilusión las/tienen ganas de} vacaciones. // Les {hacen ilusión/hacen mucha ilusión} las vacaciones.|«sich freuen auf» mira al futuro; «sich freuen über», a algo que ya ha pasado.
 Frauen haben lange für dieses Recht gekämpft.|Las mujeres {han luchado/lucharon} {mucho tiempo/durante mucho tiempo} por este derecho.`,
 drills: `
@@ -376,7 +376,7 @@ der Vorteil|Vorteile|la ventaja|Das hat viele Vorteile.|{Eso/Esto} tiene muchas 
 der Nachteil|Nachteile|la desventaja / el inconveniente|Der Plan hat auch Nachteile.|El plan también tiene {desventajas/inconvenientes}.
 die Herausforderung|Herausforderungen|el desafío / el reto|Das ist eine große Herausforderung.|{Es/Eso es/Esto es/Este es/Ese es} un gran {desafío/reto}.
 lösen||resolver / solucionar|Wie können wir das Problem lösen?|¿Cómo podemos {resolver/solucionar} el problema?
-entwickeln||desarrollar|Sie entwickeln eine neue App.|[Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una nueva {aplicación/app}. // [Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una {aplicación/app} nueva.
+entwickeln||desarrollar|Sie entwickeln eine neue App.|{Ellos/Ellas/Ustedes/} {desarrollan/están desarrollando} una nueva {aplicación/app}. // [Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una {aplicación/app} nueva.
 die Entwicklung|Entwicklungen|el desarrollo / la evolución|Die Entwicklung geht sehr schnell.|El desarrollo {va/avanza/es} muy {rápido/deprisa}. // La evolución {va/avanza/es} muy {rápido/rápida/deprisa}.
 die Forschung|Forschungen|la investigación (científica) / la investigación|Die Forschung braucht mehr Geld.|La investigación necesita más dinero.
 überzeugen||convencer|Du hast mich überzeugt.|Me {has convencido/convenciste}.

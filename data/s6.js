@@ -46,7 +46,7 @@ die Band|Bands|el grupo (de música) / la banda|Die Band spielt heute.|{El grupo
 das Publikum|-|el público|Das Publikum hat getanzt.|El público {ha bailado/bailó/bailaba}.
 die Bühne|Bühnen|el escenario|Paul steht auf der Bühne.|Paul está {en el/sobre el/encima del} escenario.
 letztes Jahr||el año pasado|Letztes Jahr habe ich viel gearbeitet.|El año pasado {trabajé/he trabajado} mucho.
-mieten||alquilar|Sie haben ein Auto gemietet.|[Ellos/Ellas/Ustedes] {han alquilado/alquilaron} un coche. // {Ha alquilado/Alquiló} [usted] un coche.
+mieten||alquilar|Sie haben ein Auto gemietet.|{Ellos/Ellas/Ustedes/} {han alquilado/alquilaron} un coche. // {Ha alquilado/Alquiló} [usted] un coche.
 das Zelt|Zelte|la tienda de campaña / la tienda (de campaña)|Das Zelt ist für drei Personen.|La tienda [de campaña] es para tres personas.
 baden||bañarse / darse un baño|Wir haben im Fluss gebadet.|{Nos hemos bañado/Nos bañamos} en el río.
 träumen||soñar|Ich habe von dir geträumt.|{He soñado/Soñé} contigo.`,
@@ -202,7 +202,7 @@ reisen||viajar|Ich bin nach Berlin gereist.|{He viajado/Viajé} a Berlín.
 fliegen||volar / ir en avión|Wir fliegen nach Madrid.|{Volamos/Vamos en avión} a Madrid.
 der Berg|Berge|la montaña / el monte|Der Berg ist sehr schön.|La montaña es muy bonita. // El monte es muy bonito.
 springen||saltar|Er springt ins Wasser.|{Él/} salta al agua. // [Él] se tira al agua.
-tauchen||bucear|Er taucht gern im Meer.|{A él/} le gusta bucear en el mar.
+tauchen||bucear|Er taucht gern im Meer.|[A él] le gusta bucear en el mar.
 passieren||pasar (ocurrir) / ocurrir / suceder / pasar|Das ist mir auch passiert.|{Eso/Esto} también me {ha pasado/pasó} [a mí]. // A mí también me {ha pasado/pasó} [eso/esto]. // A mí me {ha pasado/pasó} también.
 der See|Seen|el lago|Wir haben im See gebadet.|{Nos hemos bañado/Nos bañamos} en el lago.
 die Insel|Inseln|la isla|Die Insel ist klein, aber schön.|La isla es pequeña, pero bonita.
@@ -230,7 +230,7 @@ Paul ist gestern nach Wien geflogen.|Paul {voló/fue en avión/ha volado/ha ido 
 Wir haben am See ein Haus gemietet.|{Hemos alquilado/Alquilamos} una casa {junto al/en el/al lado del} lago.|Hay objeto directo (ein Haus), así que va con «haben».
 Bist du im Meer geschwommen?|¿{Has nadado/Nadaste} en el mar?|«schwimmen» es movimiento: va con «sein».
 In den Ferien bin ich viel gereist.|En las vacaciones {he viajado/viajé} mucho. // Durante las vacaciones {he viajado/viajé} mucho.
-Sie sind im Wald gewandert.|[Ellos/Ellas/Ustedes] {han hecho/hicieron} senderismo {en/por} el bosque. // [Ellos/Ellas/Ustedes] {han caminado/caminaron} por el bosque. // {Ha hecho/Hizo} [usted] senderismo {en/por} el bosque.
+Sie sind im Wald gewandert.|{Ellos/Ellas/Ustedes/} {han hecho/hicieron} senderismo {en/por} el bosque. // [Ellos/Ellas/Ustedes] {han caminado/caminaron} por el bosque. // {Ha hecho/Hizo} [usted] senderismo {en/por} el bosque.
 Marie ist noch nicht gekommen.|Marie {todavía/aún} no {ha venido/ha llegado}. // Marie no {ha venido/ha llegado} {todavía/aún}.
 Wir sind eine Woche auf der Insel geblieben.|{Nos hemos quedado/Nos quedamos/Estuvimos/Hemos estado} una semana en la isla.
 Das Kind ist in den Fluss gefallen.|{El niño/La niña} {se ha caído/se cayó/ha caído/cayó} al río.`,

@@ -399,7 +399,7 @@ ___ Sie mir sagen, wie spät es ist?|Könnten|Möchten/Wissen|¿Podría decirme 
 Ich ___ gern wissen, was das kostet.|würde|werde/wäre|Me gustaría saber cuánto cuesta eso.|«Me gustaría» es ich würde gern + infinitivo.
 Können Sie mir sagen, wer der Chef ___?|ist|er ist/sein|¿Puede decirme quién es el jefe?|El verbo cierra la pregunta indirecta.
 Ich möchte wissen, wie viel ___.|das kostet|kostet das/kosten das|Quisiera saber cuánto cuesta eso.|Sujeto y verbo al final: das kostet.
-Wissen Sie, ___ es hier einen Parkplatz gibt?|ob|wenn/wo|¿Sabe si hay aquí un aparcamiento?|Pregunta de sí o no: ob.`,
+Wissen Sie, ___ es hier einen Parkplatz gibt?|ob|wenn/was|¿Sabe si hay aquí un aparcamiento?|Pregunta de sí o no: ob.`,
 dlg: { title: 'La entrevista de Anna', lines: `
 Chef|Guten Tag, Anna. Was sind Ihre *Stärken*?|Buenos días, Anna. ¿Cuáles son sus puntos fuertes?
 Anna|Ich bin zuverlässig und arbeite gern im *Team*.|Soy responsable y me gusta trabajar en equipo.

@@ -152,7 +152,7 @@ Früher ___ viele Briefe geschrieben.|wurden|wurde/hatten|Antes se escribían mu
 Das Auto ist repariert ___.|worden|geworden/wurde|El coche ha sido reparado.|En la pasiva se dice worden, sin ge-.
 Paul ist Arzt ___.|geworden|worden/wurde|Paul se ha hecho médico.|No es pasiva, sino «hacerse»: geworden.
 Mein Fahrrad ___ gestohlen worden.|ist|hat/wird|Me han robado la bicicleta.|El Perfekt de la pasiva va siempre con sein: ist… worden.
-Das muss sofort gemacht ___.|werden|worden/sein|Eso hay que hacerlo enseguida.|Con un verbo modal: participio + werden al final.
+Das muss sofort gemacht ___.|werden|worden/wird|Eso hay que hacerlo enseguida.|Con un verbo modal: participio + werden al final.
 Der Akku kann hier aufgeladen ___.|werden|worden/wird|La batería se puede cargar aquí.|Con können, la pasiva acaba en el infinitivo werden.`,
 dlg: { title: 'En el museo de la técnica', lines: `
 Anna|Schau mal! Wann wurde dieses *Gerät* gebaut?|¡Mira! ¿Cuándo se construyó este aparato?
@@ -258,7 +258,7 @@ Para opinar sin repetir siempre «ich finde»:
 = **Einerseits** … **andererseits** … | Por un lado… por otro…
 = Ich bin **dafür** / **dagegen** | Estoy a favor / en contra
 > Meiner Meinung nach ist das falsch. | En mi opinión, eso está mal.
-! Tras estas expresiones el verbo va **enseguida**: Meiner Meinung nach **ist** das gut, no «meiner Meinung nach, das ist gut». Tampoco se pone coma.` },
+! Tras «meiner Meinung nach» y «einerseits» el verbo va **enseguida**: Meiner Meinung nach **ist** das gut, no «meiner Meinung nach, das ist gut». Tampoco se pone coma.` },
 { t: 'La declinación en -n', b: `
 Unos pocos masculinos, casi todos personas y animales, añaden **-n** o **-en** en todo menos en el sujeto singular:
 = Caso | der Student | der Kollege
@@ -317,7 +317,7 @@ Ich sehe den ___. (Student, uno)|Studenten|Student/Studentin|Veo al estudiante.|
 Der ___ bezahlt die Rechnung. (Kunde, uno)|Kunde|Kunden/Kundes|El cliente paga la cuenta.|Es el sujeto en singular, el único caso sin -n: der Kunde.
 Ich helfe dem ___. (Junge)|Jungen|Junge/Junger|Ayudo al chico.|Los masculinos en -e añaden -n: dem Jungen.
 Kennen Sie ___ Weber?|Herrn|Herr/Herren|¿Conoce al señor Weber?|Herr añade -n en acusativo y dativo: Herrn Weber.
-Das ist das Auto meines ___. (Nachbar)|Nachbarn|Nachbar/Nachbars|Ese es el coche de mi vecino.|En la declinación en -n el genitivo tampoco lleva -s: meines Nachbarn.`,
+Das ist das Auto meines ___. (Nachbar)|Nachbarn|Nachbar/Nachbarin|Ese es el coche de mi vecino.|En la declinación en -n el genitivo tampoco lleva -s: meines Nachbarn.`,
 dlg: { title: '¿Coches en el centro?', lines: `
 Marie|Die Stadt will Autos im Zentrum *verbieten*.|La ciudad quiere prohibir los coches en el centro.
 Lukas|Meiner *Meinung* nach ist das falsch.|En mi opinión, eso está mal.
