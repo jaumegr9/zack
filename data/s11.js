@@ -22,11 +22,11 @@ Con **nachdem**, esa parte va un tiempo por detrás:
 = Perfekt | presente
 ! Nosotros decimos «después de comer». El alemán necesita la frase entera, con sujeto: nachdem **ich** gegessen **hatte**.` }],
 words: `
-passieren||pasar (suceder) / ocurrir / suceder|Was ist passiert?|¿Qué ha pasado? // ¿Qué pasó? // ¿Qué {ha ocurrido/ha sucedido/ocurrió/sucedió}?
-der Unfall|Unfälle|el accidente|Der Unfall war nicht schlimm.|El accidente no fue grave.
-verpassen||perder (un tren, una ocasión) / perderse|Wir haben den Zug verpasst.|{Hemos perdido/Perdimos} el tren.
-die Verspätung|Verspätungen|el retraso|Der Zug hat zehn Minuten Verspätung.|El tren {tiene/lleva} diez minutos de retraso. // El tren {tiene/lleva} un retraso de diez minutos.
-plötzlich||de repente / de pronto|Plötzlich war das Licht aus.|De {repente/pronto} {la luz estaba apagada/se apagó la luz/se fue la luz}.
+schlimm||grave / malo / mala|Der Unfall war nicht schlimm.|El accidente no fue grave.
+der Unfall|Unfälle|el accidente|Gestern gab es einen Unfall.|Ayer hubo un accidente. // Hubo un accidente ayer.
+jemand||alguien|Jemand ruft dich an.|Alguien te {llama/está llamando}. // Te llama alguien.
+rechtzeitig||a tiempo|Wir sind rechtzeitig hier.|{Estamos/Llegamos} aquí a tiempo.
+der Reifen|Reifen|el neumático / la rueda|Der Reifen ist kaputt.|{El neumático está roto/La rueda está rota/La rueda está pinchada/El neumático está pinchado}.
 die Panne|Pannen|la avería|Wir hatten eine Panne.|Tuvimos una avería. // Teníamos una avería.
 die Polizei|-|la policía|Er ruft die Polizei an.|[Él] llama a la policía.
 stehlen||robar|Jemand hat mein Handy gestohlen.|Alguien me ha robado el móvil. // Me han robado el móvil. // Alguien me robó el móvil. // Alguien ha robado mi móvil.
@@ -38,11 +38,11 @@ bemerken||darse cuenta de / notar|Ich habe den Fehler nicht bemerkt.|No {me he d
 nachdem||después de que / cuando ya|Nachdem er gegessen hatte, schlief er ein.|Después de {comer/cenar/haber comido}, se {durmió/quedó dormido}. // Cuando ya había comido, se {durmió/quedó dormido}.
 losfahren||salir (en vehículo) / ponerse en marcha / arrancar|Wir müssen sofort losfahren.|{Tenemos que/Debemos} {salir/irnos/ponernos en marcha} {enseguida/ahora mismo/inmediatamente/ya}.
 der Schaden|Schäden|el daño / los daños|Der Schaden ist groß.|{El daño es grande/Los daños son grandes}.
-reparieren||reparar / arreglar|Kann man das noch reparieren?|¿{Eso/Esto} {todavía/aún} se puede {reparar/arreglar}? // ¿Se puede {reparar/arreglar} {todavía/aún}? // ¿{Eso/Esto} se puede {reparar/arreglar} {todavía/aún}?
+bremsen||frenar|Paul konnte nicht mehr bremsen.|Paul ya no {pudo/podía} frenar.
 bevor||antes de que / antes de|Bevor ich gehe, trinke ich Kaffee.|Antes de {irme/salir/ir}, {bebo/tomo} café.
 die Werkstatt|Werkstätten|el taller|Das Auto ist in der Werkstatt.|El coche está en el taller.
 der Zeuge|Zeugen|el testigo|Der Zeuge hat alles gesehen.|El testigo {lo ha visto/lo vio/lo había visto} todo.
-erreichen||alcanzar / localizar / llegar a / conseguir|Ich kann ihn nicht erreichen.|No {consigo/puedo} {localizarlo/localizarle/contactar con él/dar con él}. // No lo {puedo/consigo} localizar.
+die Feuerwehr|-|los bomberos|Die Feuerwehr kommt sofort.|Los bomberos vienen {enseguida/ahora mismo/inmediatamente}.
 die Versicherung|Versicherungen|el seguro|Die Versicherung bezahlt den Schaden.|El seguro {paga/cubre} {el daño/los daños}.
 vorher||antes / previamente|Ich war vorher noch nie hier.|{Nunca había estado aquí antes/Nunca antes había estado aquí/No había estado nunca aquí/No había estado aquí antes/Nunca había estado aquí}.
 retten||salvar / rescatar|Der Arzt hat ihn gerettet.|El médico {lo/le} {ha salvado/salvó}.
@@ -56,7 +56,7 @@ Bevor du gehst, ruf mich bitte an. // Ruf mich bitte an, bevor du gehst.|Antes d
 Der Dieb hatte das Fenster aufgemacht. // Der Dieb hatte das Fenster geöffnet.|El ladrón había abierto la ventana.
 Was war passiert?|¿Qué había {pasado/ocurrido/sucedido}?
 Nachdem der Unfall passiert war, kam die Polizei. // Die Polizei kam, nachdem der Unfall passiert war.|Después del accidente, {vino/llegó} la policía. // Después de {ocurrir/pasar/suceder} el accidente, {vino/llegó} la policía. // Después de que {ocurriera/pasara/sucediera} el accidente, {vino/llegó} la policía. // La policía {vino/llegó} después del accidente.|passieren va con sein: passiert war.
-Wir haben wegen der Panne zwei Stunden verloren.|{Hemos perdido/Perdimos} dos horas por [culpa de] la avería. // Por [culpa de] la avería {hemos perdido/perdimos} dos horas.
+Wir hatten zwei Stunden auf die Polizei gewartet.|Habíamos esperado dos horas a la policía. // Habíamos esperado a la policía [durante] dos horas. // Habíamos estado dos horas esperando a la policía.
 Bevor wir losfahren, müssen wir das Auto reparieren. // Wir müssen das Auto reparieren, bevor wir losfahren.|Antes de {salir/irnos}, {tenemos que/debemos} {reparar/arreglar} el coche. // {Tenemos que/Debemos} {reparar/arreglar} el coche antes de {salir/irnos}.
 Anna hatte den Dieb nicht bemerkt.|Anna no {se había dado cuenta del/había notado al/había visto al/se había fijado en el} ladrón.
 Der Film hatte schon angefangen. // Der Film hatte schon begonnen.|La película ya había {empezado/comenzado}. // Ya había {empezado/comenzado} la película.`,
@@ -104,7 +104,7 @@ Lo contrario es **weil**, que da la causa:
 ! Tras «aunque» usamos a veces subjuntivo («aunque llueva»). En alemán, siempre el verbo normal: obwohl es **regnet**. Y no lo unas con «aber» en la misma frase.` }],
 words: `
 während||mientras / durante|Während ich koche, höre ich Musik.|Mientras cocino, {escucho/oigo} música. // {Escucho/Oigo} música mientras cocino.
-der Stau|Staus|el atasco|Wir standen zwei Stunden im Stau.|Estuvimos dos horas en un atasco. // Estuvimos dos horas {parados en un atasco/en el atasco}. // Estábamos dos horas en un atasco.
+der Umweg|Umwege|el rodeo (camino más largo)|Wir mussten einen Umweg machen.|{Tuvimos/Hemos tenido} que dar {un rodeo/una vuelta}.
 der Streik|Streiks|la huelga|Heute gibt es einen Streik.|Hoy hay [una] huelga.
 ausfallen||cancelarse / suspenderse (un tren, una clase)|Der Zug fällt heute aus.|{El tren se cancela hoy/Hoy se cancela el tren/Hoy el tren está cancelado/Hoy no hay tren/El tren hoy está cancelado}.
 obwohl||aunque / a pesar de que|Obwohl es regnet, gehen wir raus.|Aunque {llueve/llueva/está lloviendo}, salimos. // Salimos aunque {llueve/llueva/esté lloviendo}. // A pesar de que llueve, salimos.
@@ -114,24 +114,24 @@ die Verbindung|Verbindungen|la conexión / la combinación (de trenes)|Gibt es e
 der Schalter|Schalter|la ventanilla / la taquilla / el interruptor|Fragen Sie bitte am Schalter.|Pregunte en la {ventanilla/taquilla}, por favor. // Por favor, pregunte en la {ventanilla/taquilla}.
 stornieren||cancelar (una reserva) / anular / cancelar|Ich möchte mein Zimmer stornieren.|{Quisiera/Quiero/Me gustaría/Querría} {cancelar/anular} [la reserva de] mi habitación.
 umbuchen||cambiar la reserva / cambiar (una reserva)|Kann ich den Flug umbuchen?|¿Puedo cambiar {el vuelo/la reserva del vuelo/el billete/la reserva}?
-gefährlich||peligroso / peligrosa|Die Straße ist sehr gefährlich.|La {calle/carretera} es muy peligrosa.
-die Unterkunft|Unterkünfte|el alojamiento|Wir suchen noch eine Unterkunft.|{Todavía/Aún} buscamos [un] alojamiento. // Seguimos buscando alojamiento.
+vorsichtig||prudente / con cuidado / cuidadoso / cuidadosa|Fahr bitte vorsichtig!|¡Conduce con {cuidado/prudencia}, por favor!
+die Reservierung|Reservierungen|la reserva|Ich habe keine Reservierung.|No tengo {reserva/ninguna reserva}.
 beschweren||quejarse / reclamar|Ich möchte mich beschweren.|{Quisiera/Quiero/Me gustaría/Querría} {quejarme/poner una queja/poner una reclamación/presentar una queja/presentar una reclamación/reclamar}. // Me {quiero/quisiera/querría} quejar.
 die Beschwerde|Beschwerden|la queja / la reclamación|Wir schreiben eine Beschwerde.|Escribimos una {queja/reclamación}.
 die Entschädigung|Entschädigungen|la indemnización / la compensación|Bekommen wir eine Entschädigung?|¿{Recibimos/Nos dan/Recibiremos/Nos darán} {una/alguna} {indemnización/compensación}?
 die Baustelle|Baustellen|la obra (en construcción) / las obras|Hier ist eine große Baustelle.|Aquí hay {una gran obra/una obra grande/unas obras grandes/unas grandes obras}.
 die Umleitung|Umleitungen|el desvío|Wir müssen die Umleitung nehmen.|{Tenemos que/Debemos} {tomar/coger} el desvío.
-anstrengend||cansado (que cansa) / agotador / agotadora / duro|Die Reise war sehr anstrengend.|El viaje {fue/ha sido} muy {cansado/agotador/duro/pesado}.
+erschöpft||agotado / agotada|Nach der Reise waren wir erschöpft.|Después del viaje estábamos {agotados/agotadas}. // Tras el viaje estábamos {agotados/agotadas}.
 enttäuscht||decepcionado / decepcionada|Marie ist ein bisschen enttäuscht.|Marie está un poco decepcionada.
 wütend||furioso / furiosa / enfadado / enfadada|Die Gäste sind wütend.|Los {clientes/huéspedes/invitados} están {furiosos/enfadados}.
-die Grenze|Grenzen|la frontera / el límite|Der Zug hält an der Grenze.|El tren {para/se detiene} en la frontera.
+der Zoll|-|la aduana|Der Zoll hat meinen Koffer geöffnet.|La aduana {ha abierto/abrió} mi maleta. // En la aduana {han abierto/abrieron} mi maleta.
 unterwegs||de camino / en camino / por el camino|Wir sind schon unterwegs.|Ya {estamos de camino/estamos en camino/vamos de camino/vamos para allá}.
 landen||aterrizar|Das Flugzeug landet um acht.|El avión aterriza a las ocho.
 das Personal|-|el personal|Das Personal ist sehr freundlich.|El personal es muy {amable/simpático}.`,
 sents: `
 Während wir warteten, regnete es. // Es regnete, während wir warteten. // Es hat geregnet, während wir gewartet haben. // Während wir gewartet haben, hat es geregnet.|Mientras esperábamos, llovía. // Llovía mientras esperábamos. // Mientras esperábamos, estaba lloviendo.
 Obwohl es kalt ist, essen sie Eis. // Sie essen Eis, obwohl es kalt ist.|Aunque hace frío, [ellos/ellas] comen helado. // [Ellos/Ellas] comen helado aunque hace frío. // Aunque haga frío, comen helado. // [Ellos/Ellas] comen helado a pesar del frío.|Tras «obwohl», el verbo al final; y tras la coma, el otro verbo.
-Wegen des Streiks fahren heute keine Züge. // Heute fahren wegen des Streiks keine Züge.|Por [culpa de] la huelga hoy no {hay trenes/circulan trenes/circula ningún tren}. // Hoy no {hay/circulan} trenes por [culpa de] la huelga. // Debido a la huelga hoy no {hay/circulan} trenes.
+Während des Streiks fahren keine Züge. // Keine Züge fahren während des Streiks.|Durante la huelga no {hay trenes/circulan trenes/circula ningún tren}. // No {hay/circulan} trenes durante la huelga.|Delante de un nombre, «während» es «durante» y pide genitivo: des Streiks.
 Der Flug ist leider ausgefallen.|{Por desgracia/Desgraciadamente/Lamentablemente}, {se ha cancelado el vuelo/el vuelo se ha cancelado/han cancelado el vuelo/el vuelo ha sido cancelado}. // El vuelo, {por desgracia/desgraciadamente/lamentablemente}, {se ha cancelado/ha sido cancelado}.
 Während du schläfst, räume ich auf. // Ich räume auf, während du schläfst.|Mientras [tú] duermes, [yo] {ordeno/recojo}. // [Yo] {Ordeno/Recojo} mientras [tú] duermes.
 Obwohl wir pünktlich waren, haben wir den Anschluss verpasst. // Wir haben den Anschluss verpasst, obwohl wir pünktlich waren.|Aunque {fuimos/llegamos/éramos} puntuales, {hemos perdido/perdimos} {el enlace/la conexión}. // {Hemos perdido/Perdimos} {el enlace/la conexión}, aunque {fuimos/llegamos} puntuales.
@@ -154,7 +154,7 @@ Wir bleiben zu Hause, ___ es regnet.|weil|obwohl/während|Nos quedamos en casa p
 Sie ist enttäuscht, obwohl sie ___.|gewonnen hat|hat gewonnen/gewonnen|Está decepcionada aunque ha ganado.|En Perfekt, el auxiliar cierra la frase: gewonnen hat.`,
 dlg: { title: 'En la ventanilla', lines: `
 Anna|Guten Tag, mein Zug ist *ausgefallen*.|Buenos días, han cancelado mi tren.
-Mann|Ja, wegen des *Streiks*. Wohin möchten Sie?|Sí, por la huelga. ¿Adónde quiere ir?
+Mann|Ja, heute ist *Streik*. Wohin möchten Sie?|Sí, hoy hay huelga. ¿Adónde quiere ir?
 Anna|Nach Wien. Gibt es noch eine *Verbindung*?|A Viena. ¿Queda alguna combinación?
 Mann|Ja, um acht. *Obwohl* heute Streik ist!|Sí, a las ocho. ¡Aunque hoy hay huelga!
 Anna|Super! Kann ich meine Karte *umbuchen*?|¡Genial! ¿Puedo cambiar mi billete?
@@ -185,28 +185,28 @@ Si los sujetos son **distintos**, se usa **damit** (para que), con el verbo al f
 > Er spart, damit sein Sohn studieren kann. | Ahorra para que su hijo pueda estudiar.
 ! «Para que» lleva subjuntivo en español, pero **damit** lleva el verbo normal: damit du mich **verstehst**.` }],
 words: `
-die Stelle|Stellen|el puesto (de trabajo) / el puesto / el lugar|Die Stelle ist noch frei.|El puesto {todavía/aún} está libre. // El puesto {está todavía/sigue} libre.
-bewerben||presentarse (a un puesto) / solicitar (un puesto)|Ich möchte mich um die Stelle bewerben.|{Quisiera/Quiero/Me gustaría} {presentarme al puesto/solicitar el puesto/optar al puesto/presentar mi candidatura al puesto}.
+das Stellenangebot|Stellenangebote|la oferta de empleo / la oferta de trabajo|Das Stellenangebot ist interessant.|La oferta de {empleo/trabajo} es interesante.
+der Bewerber|Bewerber|el candidato / el aspirante|Es gibt schon zehn Bewerber.|Ya hay diez {candidatos/aspirantes}.
 damit||para que|Ich helfe dir, damit du Zeit hast.|Te ayudo para que tengas tiempo.
-die Bewerbung|Bewerbungen|la solicitud (de empleo) / la candidatura|Haben Sie meine Bewerbung bekommen?|¿{Ha recibido usted/Ha recibido/Recibió/Han recibido} mi {solicitud/candidatura}?
+die Unterlagen|pl|los documentos / la documentación|Haben Sie meine Unterlagen bekommen?|¿{Ha recibido usted/Ha recibido/Recibió/Han recibido} {mis documentos/mi documentación}?
 der Lebenslauf|Lebensläufe|el currículum / el currículo|Schicken Sie uns bitte Ihren Lebenslauf.|{Envíenos/Mándenos} su {currículum/currículo}, por favor.
-das Praktikum|Praktika|las prácticas (en una empresa)|Ich mache im Sommer ein Praktikum.|En verano {hago/haré} [unas] prácticas. // {Hago/Haré} [unas] prácticas en verano.
-sammeln||reunir / coleccionar / recoger / acumular|Ich möchte Erfahrung sammeln.|{Quisiera/Quiero/Me gustaría} {adquirir/acumular/ganar/coger/reunir} experiencia.
-die Erfahrung|Erfahrungen|la experiencia|Haben Sie schon Erfahrung?|¿{Tiene usted/Tiene/Tienen} ya experiencia? // ¿Ya tiene [usted] experiencia?
+der Praktikant|Praktikanten|el becario / el alumno en prácticas|Der Praktikant ist sehr fleißig.|El {becario/alumno en prácticas} es muy {trabajador/aplicado}.
+sammeln||reunir / coleccionar / recoger / acumular|Mein Opa möchte Briefmarken sammeln.|Mi abuelo {quiere/quisiera} coleccionar sellos. // A mi abuelo le gustaría coleccionar sellos.
+der Lohn|Löhne|el salario / el sueldo|Der Lohn ist leider niedrig.|{Por desgracia/Desgraciadamente/Lamentablemente}, el {salario/sueldo} es bajo. // El {salario/sueldo}, {por desgracia/desgraciadamente/lamentablemente}, es bajo.
 die Ausbildung|Ausbildungen|la formación (profesional) / la formación|Er macht eine Ausbildung als Koch.|[Él] {hace/estudia} una formación de cocinero. // [Él] se forma como cocinero.
 das Zeugnis|Zeugnisse|el certificado / las notas / el boletín de notas|Mein Zeugnis ist sehr gut.|{Mis notas son/Mi certificado es/Mi boletín es} muy {buenas/bueno}.
-das Ziel|Ziele|el objetivo / la meta / el destino|Mein Ziel ist eine gute Note.|Mi {objetivo/meta} es {una buena nota/sacar buena nota/sacar una buena nota}.
-verbessern||mejorar|Ich möchte mein Deutsch verbessern.|{Quisiera/Quiero/Me gustaría/Querría} mejorar mi alemán.
+der Zweck|Zwecke|el fin (objetivo) / el propósito / la finalidad|Was ist der Zweck der Reise?|¿Cuál es el {propósito/fin/objetivo/motivo} del viaje? // ¿Cuál es la finalidad del viaje?
+erhöhen||aumentar / subir (algo)|Sie wollen die Preise erhöhen.|[Ellos/Ellas] quieren {subir/aumentar} los precios. // Quiere [usted] {subir/aumentar} los precios.
 die Kenntnisse|pl|los conocimientos|Meine Kenntnisse sind gut.|Mis conocimientos son buenos.
-der Vertrag|Verträge|el contrato|Lesen Sie zuerst den Vertrag!|¡Lea primero el contrato! // ¡Primero lea el contrato! // ¡Lean primero el contrato!
-unterschreiben||firmar|Wo muss ich unterschreiben?|¿Dónde {tengo que/debo} firmar?
+die Unterschrift|Unterschriften|la firma|Hier fehlt Ihre Unterschrift.|Aquí falta su firma.
+der Arbeitsplatz|Arbeitsplätze|el puesto de trabajo / el lugar de trabajo|Mein Arbeitsplatz ist sehr ruhig.|Mi {lugar/puesto} de trabajo es muy tranquilo.
 sparen||ahorrar|Wir sparen für eine Reise.|{Ahorramos/Estamos ahorrando} para un viaje.
 die Fähigkeit|Fähigkeiten|la capacidad / la habilidad|Das ist eine wichtige Fähigkeit.|{Esa/Esta} es una {capacidad/habilidad} importante. // Es una {capacidad/habilidad} importante.
-die Anzeige|Anzeigen|el anuncio|Ich habe Ihre Anzeige gelesen.|{He leído/Leí} su anuncio.
-kündigen||dejar (un trabajo) / renunciar / rescindir / despedir|Sie will ihre Stelle kündigen.|[Ella] quiere {dejar su/dejar el/renunciar a su} {puesto/trabajo}.
+die Frist|Fristen|el plazo|Die Frist endet am Freitag.|El plazo {termina/acaba/finaliza} el viernes.
+entlassen||despedir (del trabajo) / despedir|Die Firma will niemanden entlassen.|La empresa no quiere despedir a nadie.
 die Karriere|Karrieren|la carrera (profesional)|Die Karriere ist nicht alles.|La carrera [profesional] no lo es todo.
 zuverlässig||de confianza / fiable / responsable|Unsere Praktikantin ist sehr zuverlässig.|Nuestra {becaria/alumna en prácticas} es muy {fiable/responsable/de confianza}.
-selbstständig||autónomo / autónoma / independiente / por cuenta propia|Können Sie selbstständig arbeiten?|¿Sabe [usted] trabajar {de forma autónoma/de manera autónoma/solo/sola/por su cuenta/de forma independiente/de manera independiente}? // ¿Puede [usted] trabajar {de forma autónoma/de manera autónoma/solo/sola/por su cuenta}?
+beruflich||profesional / profesionalmente / por trabajo|Ich bin beruflich oft in Berlin.|{Por trabajo/Por motivos de trabajo/Por motivos profesionales} estoy {a menudo/muchas veces} en Berlín. // Estoy {a menudo/muchas veces} en Berlín por {trabajo/motivos de trabajo/motivos profesionales}. // Voy mucho a Berlín por trabajo.
 das Formular|Formulare|el formulario / el impreso|Das Formular ist zu lang.|El {formulario/impreso} es demasiado largo.
 ausfüllen||rellenar / cumplimentar|Können Sie das bitte ausfüllen?|¿Puede [usted] {rellenar esto/rellenarlo/cumplimentar esto}, por favor? // ¿Lo puede rellenar, por favor?
 die Voraussetzung|Voraussetzungen|el requisito / la condición|Deutsch ist hier eine Voraussetzung.|{El alemán/Saber alemán} es un requisito aquí. // Aquí el alemán es {un requisito/una condición}.`,
@@ -359,8 +359,8 @@ genau||exactamente / exacto / exacta / preciso / precisa|Was machen Sie genau?|�
 die Abteilung|Abteilungen|el departamento (de una empresa) / la sección|Die Abteilung hat eine neue Chefin.|El departamento tiene {una jefa nueva/una nueva jefa/nueva jefa}. // La sección tiene una jefa nueva.
 der Mitarbeiter|Mitarbeiter|el empleado / el trabajador|Wie viele Mitarbeiter haben Sie?|¿Cuántos {empleados/trabajadores} {tiene usted/tienen ustedes/tiene/tienen}?
 der Arbeitgeber|Arbeitgeber|el empleador / la empresa (que contrata) / el patrón|Mein Arbeitgeber bezahlt den Kurs.|Mi {empresa/empleador/patrón/jefe} {paga/me paga} el curso.
-entscheiden||decidir / decidirse|Wir entscheiden das morgen.|{Eso lo decidimos mañana/Lo decidimos mañana/Mañana lo decidimos/Lo decidiremos mañana/Mañana lo decidiremos}.
-die Entscheidung|Entscheidungen|la decisión|Das ist eine schwere Entscheidung.|{Esa/Esta} es una decisión difícil. // Es una decisión difícil.
+auswählen||seleccionar / elegir / escoger|Wir müssen einen Bewerber auswählen.|{Tenemos que/Debemos} {seleccionar/elegir/escoger} {a un candidato/un candidato}.
+die Auswahl|-|la selección / la variedad (para elegir)|Die Auswahl war nicht leicht.|La {selección/elección} no {fue/ha sido} fácil.
 die Verantwortung|-|la responsabilidad|Sie hat viel Verantwortung.|[Ella] tiene mucha responsabilidad.
 überlegen||pensar(se) / reflexionar / pensarse|Ich muss noch überlegen.|{Todavía/Aún} {tengo que/debo} {pensar/pensármelo/pensarlo/reflexionar}. // {Todavía/Aún} me lo tengo que pensar. // Me lo tengo que pensar {todavía/aún}.
 die Auskunft|Auskünfte|la información (que se pide)|Können Sie mir eine Auskunft geben?|¿Puede [usted] darme [una] información? // ¿Me puede [usted] {dar/facilitar} [una] información? // ¿Puede informarme?
@@ -413,26 +413,21 @@ Anna|Super! Wann geben Sie mir Bescheid?|¡Genial! ¿Cuándo me avisarán?`, qs:
 ¿Hay que hacer horas extra?|Rara vez|Cada semana|Nunca` } });
 
 Z.addVerbs(`
-passieren|pasar, suceder|passiere,passierst,passiert,passieren,passiert,passieren|ist passiert|51
-verpassen|perder (un tren)||hat verpasst|51
 stehlen|robar|stiehl|hat gestohlen|51
 melden|avisar de||hat gemeldet|51
 bemerken|darse cuenta de||hat bemerkt|51
 los·fahren|salir (en vehículo)|fähr|ist losgefahren|51
-reparieren|reparar||hat repariert|51
-erreichen|alcanzar||hat erreicht|51
 retten|salvar||hat gerettet|51
+bremsen|frenar||hat gebremst|51
 aus·fallen|cancelarse|fäll|ist ausgefallen|52
 stornieren|cancelar||hat storniert|52
 um·buchen|cambiar la reserva||hat umgebucht|52
 beschweren|quejarse||hat beschwert|52
 landen|aterrizar||ist gelandet|52
-bewerben|presentarse a un puesto|bewirb|hat beworben|53
 sammeln|reunir, coleccionar||hat gesammelt|53
-verbessern|mejorar||hat verbessert|53
-unterschreiben|firmar||hat unterschrieben|53
 sparen|ahorrar||hat gespart|53
-kündigen|dejar un trabajo||hat gekündigt|53
+erhöhen|aumentar||hat erhöht|53
+entlassen|despedir|entläss|hat entlassen|53
 aus·füllen|rellenar||hat ausgefüllt|53
 wählen|votar, elegir||hat gewählt|54
 steigen|subir||ist gestiegen|54
@@ -440,9 +435,9 @@ sinken|bajar||ist gesunken|54
 berichten|informar||hat berichtet|54
 veröffentlichen|publicar||hat veröffentlicht|54
 vor·stellen|presentar||hat vorgestellt|55
-entscheiden|decidir||hat entschieden|55
 überlegen|pensarse||hat überlegt|55
 erkundigen|informarse||hat erkundigt|55
 ein·stellen|contratar||hat eingestellt|55
+aus·wählen|seleccionar||hat ausgewählt|55
 `);
-Z.extraGloss = Object.assign(Z.extraGloss || {}, { verdiene: 'gano (verdienen)', schreib: 'escribe (schreiben)', deckst: 'pones (la mesa)' });
+Z.extraGloss = Object.assign(Z.extraGloss || {}, { fahr: 'conduce, ve (fahren)', mussten: 'tuvimos que (müssen)', des: 'del, de los (genitivo)', regens: 'lluvia (genitivo)', streiks: 'huelga (genitivo)', artikels: 'artículo (genitivo)', jahres: 'año (genitivo)', wetters: 'tiempo (genitivo)', films: 'película (genitivo)', politikers: 'político (genitivo)', politikern: 'políticos (dativo)', pauls: 'de Paul', schnees: 'nieve (genitivo)', krieges: 'guerra (genitivo)', autos: 'coche (genitivo)', titel: 'título', zahl: 'número, cifra', aendern: 'cambiar', information: 'información', journalistin: 'periodista (mujer)', praktikantin: 'becaria', wichtige: 'importante', wichtiges: 'importante', anzurufen: 'llamar (anrufen + zu)', auszufuellen: 'rellenar (ausfüllen + zu)', losfahre: 'salgo (losfahren)', ausfaellt: 'se cancela (ausfallen)', anfaengt: 'empieza (anfangen)', arbeitszeiten: 'horarios de trabajo', bisschen: 'poco', flug: 'vuelo', los: 'en marcha (prefijo)', mach: 'haz (machen)', deinen: 'tu (acusativo)', achtzehn: 'dieciocho', endet: 'termina (enden)', niedrig: 'bajo', niemanden: 'a nadie', schlief: 'durmió, dormía (schlafen)', ging: 'fue, iba (gehen)', gingen: 'fuimos, fueron (gehen)', kam: 'vino, llegó (kommen)', warteten: 'esperábamos (warten)', regnete: 'llovía (regnen)', hoerte: 'escuchaba (hören)', kochte: 'cocinaba (kochen)', gab: 'dio; hubo (geben)', konnte: 'podía, pudo (können)', gewesen: 'sido, estado (sein)', geflogen: 'volado (fliegen)', wuerde: 'verbo auxiliar: -ría', koennten: 'podría (können)', hatte: 'había; tenía (haben)',  verdiene: 'gano (verdienen)', schreib: 'escribe (schreiben)', deckst: 'pones (la mesa)' });
