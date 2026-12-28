@@ -453,5 +453,5 @@ Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   zum: 'al (zu + dem)', zur: 'a la (zu + der)', vom: 'del (von + dem)', beim: 'en casa del, junto al (bei + dem)',
   im: 'en el (in + dem)', ins: 'al, dentro del (in + das)', ans: 'al (an + das)',
   uns: 'nos, a nosotros', euch: 'os, a vosotros', dich: 'te, a ti (acusativo)', leid: 'pena («es tut mir leid»: lo siento)',
-  nachricht: 'mensaje', herzlichen: 'cordial, de corazón', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
+  nachricht: 'mensaje', dank: 'agradecimiento («vielen Dank»: muchas gracias)', fuenfhundert: 'quinientos', herzlichen: 'cordial, de corazón', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
 });

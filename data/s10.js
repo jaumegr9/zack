@@ -28,7 +28,7 @@ words: `
 der Rat|Ratschläge|el consejo|Danke für den Rat!|¡Gracias por el consejo!
 raten||aconsejar / adivinar|Was rätst du mir?|¿Qué me aconsejas?
 an deiner Stelle||en tu lugar / yo que tú / yo en tu lugar|An deiner Stelle würde ich warten.|{En tu lugar/Yo en tu lugar/Yo que tú} esperaría. // Si fuera tú, esperaría. // Si yo fuera tú, esperaría.
-der Streit|Streite|la pelea / la discusión|Der Streit war schrecklich.|La {pelea/discusión} fue {horrible/terrible}.
+der Streit|-|la pelea / la discusión|Der Streit war schrecklich.|La {pelea/discusión} fue {horrible/terrible}.
 streiten||discutir / pelearse / pelear|Sie streiten zu oft.|[Ellos/Ellas] {discuten/se pelean} demasiado [a menudo]. // [Ellos/Ellas] {discuten/se pelean} {con demasiada frecuencia/demasiadas veces}.
 vertrauen||confiar (en alguien) / confiar / fiarse|Du kannst mir vertrauen.|Puedes confiar en mí. // {Te puedes/Puedes} fiar de mí. // Puedes fiarte de mí.
 das Vertrauen|-|la confianza|Vertrauen ist wichtig.|La confianza es importante.
@@ -61,7 +61,7 @@ Wenn du ehrlich wärst, würde ich dir vertrauen. // Ich würde dir vertrauen, w
 Hättest du morgen Zeit für mich?|¿Tendrías tiempo para mí mañana? // ¿Mañana tendrías tiempo para mí?
 An deiner Stelle würde ich nicht lügen. // Ich würde an deiner Stelle nicht lügen.|{En tu lugar/Yo en tu lugar/Yo que tú} no mentiría. // Si [yo] fuera tú, no mentiría.
 Ihr solltet nicht so viel streiten.|No deberíais {discutir/pelearos} tanto. // No os deberíais pelear tanto.
-Es wäre besser, wenn du mit ihm sprichst. // Es wäre besser, wenn du mit ihm sprechen würdest.|Sería mejor que {hablaras/hablases} con él. // Sería mejor si {hablaras/hablases} con él. // Sería mejor que hables con él.
+Es wäre besser, wenn du mit ihm sprechen würdest. // Es wäre besser, wenn du mit ihm sprichst.|Sería mejor que {hablaras/hablases} con él. // Sería mejor si {hablaras/hablases} con él. // Sería mejor que hables con él.
 Ich hätte gern mehr Freizeit.|Me gustaría tener más tiempo libre. // {Quisiera/Querría} [tener] más tiempo libre.`,
 drills: `
 Das ___ toll! (sein)|wäre|war/ist|¡Eso sería genial!|«sería» es «wäre», con diéresis. «war» es «era».
@@ -232,7 +232,7 @@ drills: `
 Ich warte ___ den Zug.|auf|an/für|Espero el tren.|«esperar» lleva preposición en alemán: warten auf.
 Ich denke oft ___ dich.|an|in/auf|Pienso a menudo en ti.|«pensar en» es «denken an» + acusativo.
 Er kümmert sich ___ die Katze.|um|von/für|Se ocupa del gato.|«ocuparse de» es «sich kümmern um».
-Wir nehmen ___ dem Projekt teil.|an|in/auf|Participamos en el proyecto.|«participar en» es «teilnehmen an» + dativo.
+Wir nehmen ___ dem Spiel teil.|an|in/auf|Participamos en el juego.|«participar en» es «teilnehmen an» + dativo.
 Es hängt ___ dir ab.|von|an/auf|Depende de ti.|«depender de» es «abhängen von» + dativo.
 ___ wartest du? Auf den Bus.|Worauf|Woran/Wovon|¿Qué esperas? El autobús.|El verbo es «warten auf»: wo + r + auf.
 ___ denkst du? An den Urlaub.|Woran|Worauf/An wen|¿En qué piensas? En las vacaciones.|Es una cosa y el verbo es «denken an»: woran.
@@ -244,7 +244,7 @@ Lukas|Am Sonntag darf ich zum ersten Mal *wählen*!|¡El domingo puedo votar por
 Marie|Super! *Welche* Partei wählst du?|¡Genial! ¿A qué partido votas?
 Lukas|Das weiß ich nicht. Es *hängt* vom Programm ab.|No lo sé. Depende del programa.
 Marie|*Wofür* interessierst du dich am meisten?|¿Qué es lo que más te interesa?
-Lukas|Für die *Umwelt* und die Bildung.|El medio ambiente y la educación.
+Lukas|Für die *Umwelt* und die Arbeit.|El medio ambiente y el trabajo.
 Marie|Ich gehe morgen zu einer *Demonstration*. Kommst du mit?|Mañana voy a una manifestación. ¿Vienes conmigo?
 Lukas|Gern! *Wogegen* protestiert ihr?|¡Encantado! ¿Contra qué protestáis?
 Marie|Gegen das neue Gesetz.|Contra la nueva ley.`, qs: `
@@ -362,7 +362,7 @@ vorschlagen||proponer / sugerir|Was schlägst du vor?|¿Qué {propones/sugieres}
 das Projekt|Projekte|el proyecto|Das Projekt beginnt im Mai.|El proyecto {empieza/comienza} en mayo.
 die Organisation|Organisationen|la organización|Die Organisation hilft armen Kindern.|La organización ayuda a niños pobres. // La organización ayuda a los niños pobres.
 unterstützen||apoyar / ayudar (apoyar) / respaldar|Wir unterstützen das Projekt.|Apoyamos el proyecto. // {Respaldamos/Ayudamos} el proyecto.
-die Unterstützung|Unterstützungen|el apoyo / la ayuda|Vielen Dank für Ihre Unterstützung!|¡Muchas gracias por su {apoyo/ayuda}!
+die Unterstützung|-|el apoyo / la ayuda|Vielen Dank für Ihre Unterstützung!|¡Muchas gracias por su {apoyo/ayuda}!
 spenden||donar / hacer un donativo|Viele Leute spenden Geld.|Mucha gente dona dinero. // Muchas personas donan dinero.
 die Spende|Spenden|la donación / el donativo|Jede Spende ist wichtig.|Cada {donación/donativo} es importante. // Toda donación es importante.
 arm||pobre|Er war arm, aber glücklich.|[Él] era pobre, pero feliz.
@@ -370,7 +370,7 @@ die Armut|-|la pobreza|Wir kämpfen gegen die Armut.|Luchamos contra la pobreza.
 gerecht||justo / justa|Das ist nicht gerecht!|¡{Eso/Esto} no es justo! // ¡No es justo!
 ungerecht||injusto / injusta|Ich finde das sehr ungerecht.|{Eso/Esto} me parece muy injusto. // Me parece muy injusto. // Lo encuentro muy injusto.
 die Bildung|-|la educación (formación) / la educación|Bildung ist ein Recht.|La educación es un derecho.
-die Verantwortung|Verantwortungen|la responsabilidad|Wir tragen die Verantwortung.|{Tenemos/Llevamos/Asumimos} la responsabilidad. // La responsabilidad es nuestra. // Somos los responsables.
+die Verantwortung|-|la responsabilidad|Wir tragen die Verantwortung.|{Tenemos/Llevamos/Asumimos} la responsabilidad. // La responsabilidad es nuestra. // Somos los responsables.
 verantwortlich||responsable|Wer ist dafür verantwortlich?|¿Quién es [el/la] responsable [de eso/de esto/de ello]?
 der Vorteil|Vorteile|la ventaja|Das hat viele Vorteile.|{Eso/Esto} tiene muchas ventajas. // Tiene muchas ventajas.
 der Nachteil|Nachteile|la desventaja / el inconveniente|Der Plan hat auch Nachteile.|El plan también tiene {desventajas/inconvenientes}.
@@ -471,5 +471,5 @@ Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   wen: 'a quién', um: 'para (um … zu); alrededor de', schlimm: 'grave', recht: 'derecho; razón («recht haben»)', rechtzeitig: 'a tiempo', etwas: 'algo', wirklich: 'de verdad', gleich: 'igual', gerade: 'ahora mismo',
   selbstverstaendlich: 'evidente, que se da por hecho', teilnahme: 'participación', gedauert: 'durado (dauern)', programm: 'programa', mal: 'vez', ersten: 'primera, primer', gedacht: 'pensado (denken)', dieses: 'este', diese: 'estos, esta',
   blaue: 'azul', tonne: 'cubo, contenedor', geschlossen: 'cerrado (schließen)', gereinigt: 'limpiado (reinigen)', schau: 'mira', produziert: 'produce', frisch: 'fresco', meisten: 'más',
-  einerseits: 'por un lado', andererseits: 'por otro lado', sondern: 'sino', entweder: 'o (entweder … oder)', weder: 'ni (weder … noch)', kleidung: 'ropa', teilen: 'compartir', armen: 'pobres', arme: 'pobres', sinnvolle: 'útil', gerechter: 'más justo', jede: 'cada', jeder: 'cada uno', mai: 'mayo', genau: 'exacto', freizeit: 'tiempo libre', gib: 'da (geben)', sei: 'sé (sein)', endet: 'termina', welche: 'qué, cuál', man: 'se, uno', neue: 'nueva', neues: 'nuevo'
+  einerseits: 'por un lado', andererseits: 'por otro lado', sondern: 'sino', entweder: 'o (entweder … oder)', weder: 'ni (weder … noch)', kleidung: 'ropa', teilen: 'compartir', armen: 'pobres', arme: 'pobres', sinnvolle: 'útil', gerechter: 'más justo', jede: 'cada', jeder: 'cada uno', mai: 'mayo', genau: 'exacto', freizeit: 'tiempo libre', gib: 'da (geben)', sei: 'sé (sein)', endet: 'termina', welche: 'qué, cuál', man: 'se, uno', neue: 'nueva', neues: 'nuevo', dank: 'agradecimiento («vielen Dank»: muchas gracias)', zuerst: 'primero', achtzehn: 'dieciocho', versuch: 'intenta (versuchen)', tun: 'hacer'
 });
