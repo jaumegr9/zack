@@ -127,7 +127,7 @@ Satz = la frase
 man = se (impersonal)`,
 qs: [
 ['¿Cuál es la tesis de Nora?', 'Aprender un idioma también muestra interés por el otro', 'Los traductores funcionan mal', 'Solo sirve para viajar', '«…damit der andere merkt, dass man sich Mühe gibt».'],
-['Warum hat Greta das Handy ausgeschaltet?', 'Weil sich beide nicht angesehen haben', 'Weil es falsch übersetzt hat', 'Weil sie müde war', 'Traducía bien, pero los dos miraban la pantalla y no a la otra persona.'],
+['Warum hat Greta das Handy ausgeschaltet?', 'Weil die beiden sich nicht angesehen haben', 'Weil es falsch übersetzt hat', 'Weil sie müde war', 'Traducía bien, pero los dos miraban la pantalla y no a la otra persona.'],
 ['¿Qué admite Nora a favor de los traductores?', 'Que bastan para una carta o un billete', 'Que son más divertidos', 'Que enseñan gramática', 'Es la parte que empieza con «einerseits»; la contraria empieza con «andererseits».'],
 ['¿Qué idiomas sabía Greta aquella noche?', 'Ni español ni catalán', 'Español, pero no catalán', 'Los dos', '«Weder … noch» significa «ni… ni».']] }
 );

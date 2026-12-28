@@ -46,6 +46,7 @@
 .zs-fb>b{font-size:21px;font-weight:800;display:block;margin-bottom:4px}.zs-fb.g>b{color:var(--ok)}.zs-fb.b>b{color:var(--ko)}.zs-fb p{font-size:16.5px;line-height:1.4}.zs-fb .zs-btn{margin-top:12px}
 .zs-big{font:800 32px/1.2 var(--disp);text-align:center;margin:18px 0 6px;overflow-wrap:break-word}
 .zs-c{text-align:center}
+.zs-ses .zs-top{background:var(--card)}.zs-st{flex:1 0 auto!important;display:flex;flex-direction:column;justify-content:center;background:var(--card);margin:-6px -20px 18px;padding:14px 20px 22px;border-radius:0 0 34px 34px}.zs-st h2{text-align:center;margin:0 0 10px}.zs-st .zs-play{margin:14px 0 6px}
 .zs-rec{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.zs-rec .zs-btn{font-size:16.5px;min-height:54px}.zs-rec .live{background:var(--ko);color:var(--bg)}
 .zs-nums{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0;text-align:center}.zs-nums b{display:block;font-size:28px;font-weight:800}.zs-nums span{font-size:14px;color:var(--mute)}`;
   const X = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>';
@@ -79,6 +80,7 @@
 
   /* ---------- lista ---------- */
   function paint(body, foot, top) {
+    root.classList.toggle('zs-ses', !!top);
     root.innerHTML = `<div class="zs-top"><button class="zs-x" data-z="${top ? 'quit' : 'close'}" aria-label="Cerrar">${X}</button>${top || ''}</div><div class="zs-body">${body}</div>${foot || ''}`;
   }
   const CREDIT = 'La voz es sintética. Sirve de guía, pero no siempre es perfecta: si puedes, escucha también a personas que hablen alemán.';
@@ -134,18 +136,18 @@ ${ex ? `${hear() ? '<p class="zs-mute">Toca cada palabra y compara.</p>' : ''}<d
     s.done = 0;
     const top = `<div class="zs-bar"><i style="width:${s.i / s.q.length * 100}%"></i></div><span class="zs-cnt">${s.i + 1}/${s.q.length}</span>`;
     if (e.k === 'pick') {
-      paint(`<h2>¿Qué palabra oyes?</h2><div class="zs-play">${speak(e.p[e.a].de)}${speak(e.p[e.a].de, 1)}</div><div class="zs-os two">${e.p.map((w, i) => `<button class="zs-o" data-z="ans" data-v="${i}"><span lang="de">${esc(w.de)}</span><small>${esc(w.es)}</small></button>`).join('')}</div>`, '', top);
+      paint(`<div class="zs-st"><h2>¿Qué palabra oyes?</h2><div class="zs-play">${speak(e.p[e.a].de)}${speak(e.p[e.a].de, 1)}</div></div><div class="zs-os two">${e.p.map((w, i) => `<button class="zs-o" data-z="ans" data-v="${i}"><span lang="de">${esc(w.de)}</span><small>${esc(w.es)}</small></button>`).join('')}</div>`, '', top);
       play([e.p[e.a].de], false, root.querySelector('.zs-spk'));
     } else if (e.k === 'same') {
       const w = e.p[0].de + '~' + e.p[1].de;
-      paint(`<h2>Oirás dos palabras. ¿Suenan igual o distinto?</h2><div class="zs-play">${speak(w)}${speak(w, 1)}</div><div class="zs-os two"><button class="zs-o" data-z="ans" data-v="1">Igual</button><button class="zs-o" data-z="ans" data-v="0">Distinto</button></div>`, '', top);
+      paint(`<div class="zs-st"><h2>Oirás dos palabras. ¿Suenan igual o distinto?</h2><div class="zs-play">${speak(w)}${speak(w, 1)}</div></div><div class="zs-os two"><button class="zs-o" data-z="ans" data-v="1">Igual</button><button class="zs-o" data-z="ans" data-v="0">Distinto</button></div>`, '', top);
       play(w.split('~'), false, root.querySelector('.zs-spk'));
     } else if (e.k === 'rule') {
       e.o = e.o || shuf([e.r.a, ...e.r.w]);
-      paint(`<h2>${esc(e.r.q)}</h2><div class="zs-os">${e.o.map((o, i) => `<button class="zs-o" data-z="ans" data-v="${i}">${esc(o)}</button>`).join('')}</div>`, '', top);
+      paint(`<div class="zs-st"><h2>${esc(e.r.q)}</h2></div><div class="zs-os">${e.o.map((o, i) => `<button class="zs-o" data-z="ans" data-v="${i}">${esc(o)}</button>`).join('')}</div>`, '', top);
     } else {
       const h = hear();
-      paint(`<h2>${h ? 'Escucha y repite en voz alta' : 'Léelo en voz alta'}</h2><p class="zs-big" lang="de">${esc(e.r.de)}</p><p class="zs-mute zs-c">${esc(e.r.es)}</p>${h ? `<div class="zs-play" style="margin:20px 0 8px">${speak(e.r.de)}${speak(e.r.de, 1)}</div>` : ''}<div class="zs-note"><b>Fíjate</b>${esc(e.r.tip)}</div><div id="zs-r">${recBox()}</div>`,
+      paint(`<div class="zs-st"><h2>${h ? 'Escucha y repite en voz alta' : 'Léelo en voz alta'}</h2><p class="zs-big" lang="de">${esc(e.r.de)}</p><p class="zs-mute zs-c">${esc(e.r.es)}</p>${h ? `<div class="zs-play" style="margin:20px 0 8px">${speak(e.r.de)}${speak(e.r.de, 1)}</div>` : ''}</div><div class="zs-note"><b>Fíjate</b>${esc(e.r.tip)}</div><div id="zs-r">${recBox()}</div>`,
         `<div class="zs-foot zs-two"><button class="zs-btn alt" data-z="said" data-v="0">Me cuesta</button><button class="zs-btn" data-z="said" data-v="1">Me sale</button></div>`, top);
       if (h) play([e.r.de], false, root.querySelector('.zs-spk'));
     }
@@ -168,7 +170,7 @@ ${ex ? `${hear() ? '<p class="zs-mute">Toca cada palabra y compara.</p>' : ''}<d
     st.save();
     const s = get(e.id);
     if (e.k === 'rule') fb(ok, ok ? '¡Bien!' : 'Era: ' + esc(e.r.a), esc(e.r.why));
-    else if (e.k === 'pick') fb(ok, ok ? '¡Buen oído!' : 'Era «' + esc(e.p[e.a].de) + '»', ok ? '' : esc(s.how[s.how.length - 1]), e.p);
+    else if (e.k === 'pick') fb(ok, ok ? '¡Buen oído!' : 'Era «' + esc(e.p[e.a].de) + '»', ok ? '' : esc(s.how[{ ue: 2, oe: 2, ch: 1 }[e.id] || 0]), e.p);
     else if (e.eq) fb(ok, ok ? '¡Bien!' : 'Suenan igual', e.hom ? `«${esc(e.p[0].de)}» y «${esc(e.p[1].de)}» se escriben distinto y se pronuncian igual.` : `Era dos veces «${esc(e.p[0].de)}».`);
     else fb(ok, ok ? '¡Buen oído!' : 'Suenan distinto', '', e.p);
   }

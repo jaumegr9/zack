@@ -160,7 +160,8 @@
     // F debe ser un bloque contiguo del centro
     let at = -1;
     for (let i = 0; i + F.length <= mid.length; i++) if (mid.slice(i, i + F.length).join(' ') === F.join(' ')) { at = i; break; }
-    if (at < 0) return false;
+    const cj = w => ['und', 'aber', 'oder', 'denn'].includes(w);
+    if (at < 0 || mid.slice(0, at).some(cj)) return false; // no se cruza de una frase a la otra
     const next = mid[at + F.length], prev = mid[at - 1];
     if (/^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|kein|keine|keinen|mein|meine|meinen|meinem|meiner|dein|deine|in|im|ins|am|um|mit|zu|zum|zur|auf|an|bei|beim|nach|von|vom|aus|fuer|ohne|sehr|zu|jeden|nicht)$/.test(prev || '')) return false;
     if (/^(der|die|das|den|dem|ein|eine|einen|einem|einer|sehr|in|im|ins|am|um|mit|zum|zur|auf|an|bei|nach|von|vom|aus|fuer)$/.test(F[F.length - 1])) return false;
@@ -168,6 +169,7 @@
     const rest = [...mid.slice(0, at), ...mid.slice(at + F.length)];
     if (subj.has(front[0]) && front.length === 1) return um.join(' ') === [front[0], ...rest].join(' ');
     for (let k = 0; k <= rest.length; k++) {
+      if (rest.slice(0, k).some(cj)) break;
       if (k && k === rest.length && (seps.has(rest[k - 1]) || (Z.vforms[rest[k - 1]] && !Z.nouns[rest[k - 1]]))) continue;
       if ([...rest.slice(0, k), ...front, ...rest.slice(k)].join(' ') === um.join(' ')) return true;
     }
@@ -177,8 +179,45 @@
   /* ---------- corrección ---------- */
   const artEs = /^(el|la|los|las|un|una|unos|unas) /;
   /* devuelve {ok, typo:[[escrito,correcto]], note, best, noArt} */
+  /* números con cifras: «21» vale igual que escrito con letras */
+  const DE1 = 'null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn'.split(' '), DE10 = ' zehn zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig'.split(' ');
+  const ES1 = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete veintiocho veintinueve'.split(' '), ES10 = ' diez veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split(' '), ES100 = ' ciento doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos'.split(' ');
+  function numDe(n) {
+    const u = k => k === 1 ? 'ein' : DE1[k];
+    if (n < 20) return DE1[n];
+    if (n < 100) return (n % 10 ? u(n % 10) + 'und' : '') + DE10[n / 10 | 0];
+    if (n > 1099 && n < 2000) return numDe(n / 100 | 0) + 'hundert' + (n % 100 ? numDe(n % 100) : ''); // años: neunzehnhundert…
+    if (n < 1000) return (n < 200 ? '' : u(n / 100 | 0)) + 'hundert' + (n % 100 ? numDe(n % 100) : '');
+    return (n < 2000 ? '' : numDe(n / 1000 | 0)) + 'tausend' + (n % 1000 ? numDe(n % 1000) : '');
+  }
+  function numEs(n) {
+    if (n < 30) return ES1[n];
+    if (n < 100) return ES10[n / 10 | 0] + (n % 10 ? ' y ' + ES1[n % 10] : '');
+    if (n === 100) return 'cien';
+    if (n < 1000) return ES100[n / 100 | 0] + (n % 100 ? ' ' + numEs(n % 100) : '');
+    return (n < 2000 ? '' : numEs(n / 1000 | 0) + ' ') + 'mil' + (n % 1000 ? ' ' + numEs(n % 1000) : '');
+  }
+  const cifras = (s, lang) => s.replace(/(^|[^\d.,:])(\d{1,4})(?![\d]|[.,:]\d)/g, (m, a, d) => a + (lang === 'de' ? numDe(+d) : numEs(+d))).replace(/ ?€/g, lang === 'de' ? ' Euro' : ' euros');
+  /* «A und B» y «B und A»: dos frases completas, o dos nombres, en el otro orden */
+  function gira(u, t, lang) {
+    const y = lang === 'de' ? 'und' : 'y', i = t.indexOf(y); if (i < 1 || t.lastIndexOf(y) !== i || u.length !== t.length) return false;
+    const A = t.slice(0, i), B = t.slice(i + 1), T = u.join(' '), fr = p => p.length > 2 && !Z.vforms[p[0]] && p.slice(1, 4).some(w => Z.vforms[w] && Z.vforms[w].some(f => f.p < 6));
+    if (lang === 'de' ? fr(A) && fr(B) : A.length > 2 && B.length > 2) if ([...B, y, ...A].join(' ') === T) return true;
+    for (let k = 1; k < 3; k++) for (let j = 1; j < 3; j++) {
+      if (A.length < k || B.length < j) continue;
+      const a = A.slice(-k), b = B.slice(0, j), nom = p => lang === 'de' ? !!Z.nouns[p[p.length - 1]] && (p.length === 1 || detRe.test(p[0])) : p[p.length - 1].length > 3 && (p.length === 1 || artEs.test(p[0] + ' '));
+      if (nom(a) && nom(b) && (k === j) && [...A.slice(0, -k), ...b, y, ...a, ...B.slice(j)].join(' ') === T) return true;
+    }
+    return false;
+  }
   function check(target, input, lang, ctx) {
     ctx = ctx || {};
+    if (/\d/.test(input)) {
+      const w = cifras(input, lang), r = check(target, w, lang, ctx); if (r.ok) return r;
+      const vs = lang === 'de' ? (/\beins\b/.test(w) ? ['ein', 'eine', 'einen'].map(v => w.replace(/\beins\b/g, v)) : /^hundert|\bhundert|^tausend|\btausend/.test(w) ? [w.replace(/\b(hundert|tausend)/g, 'ein$1')] : []) : /uno\b/.test(w) ? [w.replace(/veintiuno\b/g, 'veintiún').replace(/\buno\b/g, 'un'), w.replace(/uno\b/g, 'una')] : [];
+      for (const v of vs) { const q = check(target, v, lang, ctx); if (q.ok) return q; }
+      if (w !== input && !/\d/.test(w)) return r;
+    }
     const all = Array.isArray(target) ? target : expand(target);
     const raw = input.trim(), u = norm(raw, lang), best0 = all[0];
     if (!u) return { ok: false, best: best0, typo: [] };
@@ -213,6 +252,7 @@
             }
             if (!bad && df.length <= Math.max(1, Math.floor(b.length / 4))) { if (!bestT || df.length < bestT.typo.length) bestT = done(true, v, df); }
           }
+          if (gira(y.split(' '), t.split(' '), lang)) return done(true, v, []);
           if (lang === 'es' ? movedEs(y.split(' '), t.split(' ')) : v2ok(y.split(' '), v)) return done(true, v, []);
           const d = align(y.split(' '), t.split(' ')).cost;
           if (d < bestD) { bestD = d; if (!bestT) users.near = v; }
@@ -380,6 +420,6 @@
   Z.sameEs = it => { const s = new Set(); for (const e of esAlts(it)) for (const i of Z.byEs[e] || []) s.add(i); return s; };
   Z.deForms = it => { const r = expand(it.de); for (const i of Z.sameEs(it)) if (i !== it.id) r.push(...expand(Z.items[i].de)); return r; };
   Z.esForms = it => { const r = it.es.split('/').flatMap(x => expand(x.trim())); const c = r.map(x => x.replace(/\s*\([^)]*\)/g, '').trim()); return [...new Set([...c, ...r])]; };
-  Object.assign(Z, { expand, show, nDe, nEs, norm, words, dist, check, why, align, persons, G_ES, lines, esAlts, seps, isTypo, slip, v2ok });
+  Object.assign(Z, { expand, show, nDe, nEs, norm, words, dist, check, why, align, persons, G_ES, lines, esAlts, seps, isTypo, slip, cifras, v2ok });
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

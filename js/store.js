@@ -149,9 +149,30 @@
   function parseBackup(txt) { let o; try { o = migrate(JSON.parse(String(txt).trim())); } catch (e) { return null; } return o && typeof o.xp === 'number' ? o : null; }
   function replace(o) { try { localStorage.setItem(KEY + '.anterior', JSON.stringify(S)); } catch (e) { /* sin espacio */ } S = o; Z.S = S; save(); flush(); return S; }
 
+  /* sesión a medias: cada ejercicio lleva la huella de su contenido, para poder seguir aunque una actualización cambie otras cosas */
+  function huella(e) {
+    const it = i => { const o = Z.items[i]; return o ? [o.de, o.es, o.a, o.w, o.xde, o.xes, o.pl] : 0; }, U = e.u === undefined ? null : Z.units[e.u];
+    const t = JSON.stringify([e.id && it(e.id), e.ids && e.ids.map(it), e.v && Z.verbs[e.v], U && [U.id, e.k === 'card' ? U.cards[e.c] : e.k === 'q' ? U.dlg.qs[e.i] : e.k === 'dlg' ? U.dlg.lines : 0]]);
+    let h = 7; for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return h.toString(36);
+  }
+  const idDe = i => Z.units[i] && Z.units[i].id, uix = id => Z.units.findIndex(u => u.id === id);
+  function sella(x) {
+    x.sig = Z.sig; x.n = Z.units.length; if (x.u !== undefined) x.uid = idDe(x.u); if (x.s !== undefined) x.sid = Z.sections[x.s].id;
+    for (const e of x.q) if (!e.h) { if (e.u !== undefined) e.uid = idDe(e.u); e.h = huella(e); }
+  }
+  function recupera(x) {
+    if (!x.q.every(e => e.h)) return x.sig === Z.sig && x.q.every(Z.validEx) ? x : null; // guardada por una versión antigua
+    if (x.uid && (x.u = uix(x.uid)) < 0) return null;
+    if (x.sid && (x.s = Z.sections.findIndex(s => s.id === x.sid)) < 0) return null;
+    const vale = e => { if (e.uid && (e.u = uix(e.uid)) < 0) return false; return Z.validEx(e) && huella(e) === e.h; }, si = x.q.map(vale);
+    if (si.every(Boolean) && (x.type !== 'level' || x.n === Z.units.length)) return x;
+    if (x.type === 'test' || x.type === 'level') return null; // un control a medias tiene que estar completo
+    const antes = si.slice(0, x.i).filter(Boolean).length; x.q = x.q.filter((e, k) => si[k]); x.i = antes;
+    return x.i < x.q.length ? x : null;
+  }
   Object.assign(Z, { store: { load, save, flush, grade, level, due, streakNow, doneToday, addSession, P, lessonDone, unitDone, secDone, secOpen, unitOpen, tested, testOf, setTest, skipped, front, setPart, current, skipSection, startAt, exportText, parseBackup, replace, LES,
     get S() { return S; }, reset() { replace(blank()); }, blank },
     dayStr, dayNum, numToStr, today, todayN,
-    ses: { save(x) { try { if (x) x.sig = Z.sig; x ? localStorage.setItem(SKEY, JSON.stringify(x)) : localStorage.removeItem(SKEY); } catch (e) { /* sin espacio */ } },
-      load() { try { const x = JSON.parse(localStorage.getItem(SKEY)); return x && x.sig === Z.sig && Array.isArray(x.q) && x.i <= x.q.length && x.q.every(Z.validEx) ? x : null; } catch (e) { return null; } } } });
+    ses: { save(x) { try { if (x) sella(x); x ? localStorage.setItem(SKEY, JSON.stringify(x)) : localStorage.removeItem(SKEY); } catch (e) { /* sin espacio */ } },
+      load() { try { const x = JSON.parse(localStorage.getItem(SKEY)); return x && Array.isArray(x.q) && x.i <= x.q.length ? recupera(x) : null; } catch (e) { return null; } } } });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -33,7 +33,7 @@
     x = s.q[s.i];
     while (x && x.k === 'lis' && !Z.canHear()) x = s.q[s.i] = Z.mute(x);
     if (!x) return finish();
-    persist(); state = 0; sel = null; picked = []; tries = 0; t0 = Date.now(); hid = 0; hidAt = 0;
+    state = 0; persist(); sel = null; picked = []; tries = 0; t0 = Date.now(); hid = 0; hidAt = 0;
     const p = s.i / s.q.length * 100, first = !$('.ph');
     if (first || !$('.ex')) { app.className = 'play'; app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar" aria-label="Zack crece según avanzas">${F.perro('feliz', 0, 'tras').replace('class="perro', 'class="tras perro')}<i></i>${F.perro('feliz', 0, 'cara').replace('class="perro', 'class="cara perro')}</div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`; U.tint(); }
     app.classList.remove('r-ok', 'r-ko'); humor('feliz');
@@ -141,6 +141,9 @@
     check() {
       if (state) return; const o = it(x.id); let r, target, l = lang(), mine, ctx = {}, best = '', es = '', tts = '', extra = '';
       if (x.k === 'tiles' || x.m === 'tiles') mine = picked.map(i => x.b[i]).join(' '); else mine = $('#inp').value;
+      if (/^\s*\d+\s*$/.test(mine) && l === 'de' && !isTest() && (x.k === 'gapt' || (o && o.k === 'w' && x.k === 'type' && !x.x)) && tries < 2) { // aquí se practica cómo se escribe el número
+        tries++; const i = $('#inp'); i.classList.add('shake'); setTimeout(() => i.classList.remove('shake'), 400); U.toast('Escríbelo con letras, así lo practicas'); i.focus(); i.select(); return;
+      }
       if (x.k === 'conj' || x.k === 'case') { target = [x.k === 'conj' ? Z.conjAns(x) : x.a]; const u = Z.nDe(mine), a = Z.nDe(target[0]); r = { ok: u === a, typo: [], best: target[0] }; const c = x.k === 'conj' ? conjInfo() : { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; const sl = !r.ok && Z.slip(mine, target[0]); llena(sl ? target[0] : mine.trim(), r.ok ? mine.trim() : target[0]); return done(r.ok || !!sl, Object.assign(c, { mine }, sl ? slipped(sl, target[0]) : {})); }
       if (x.k === 'gapt') { const u = Z.nDe(mine), full = Z.nDe(o.de.replace('___', o.a[0])); const ok = o.a.some(a => Z.nDe(a) === u) || u === full, by = ok ? null : o.a.find(a => Z.slip(mine, a)), g = by || o.a[0]; if (u !== full) llena(by || mine.trim(), ok ? mine.trim() : g); return done(ok || !!by, Object.assign({ sol: esc(o.de.replace('___', g)), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', g), mine }, by ? slipped(Z.slip(mine, by), by) : {})); }
       const sen = o.k === 's' || x.k === 'tiles' || x.x || x.k === 'lis', dStr = o.k === 'w' ? o.xde : o.de, eStr = o.k === 'w' ? o.xes : o.es;
