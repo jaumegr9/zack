@@ -125,8 +125,8 @@
     check() {
       if (state) return; const o = it(x.id); let r, target, l = lang(), mine, ctx = {}, best = '', es = '', tts = '', extra = '';
       if (x.k === 'tiles' || x.m === 'tiles') mine = picked.map(i => x.b[i]).join(' '); else mine = $('#inp').value;
-      if (x.k === 'conj' || x.k === 'case') { target = [x.k === 'conj' ? Z.conjAns(x) : x.a]; const u = Z.nDe(mine), a = Z.nDe(target[0]); r = { ok: u === a, typo: [], best: target[0] }; const c = x.k === 'conj' ? conjInfo() : { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; return done(r.ok, Object.assign(c, { mine })); }
-      if (x.k === 'gapt') { const u = Z.nDe(mine), full = Z.nDe(o.de.replace('___', o.a[0])); const ok = o.a.some(a => Z.nDe(a) === u) || u === full; return done(ok, { sol: esc(o.de.replace('___', o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', o.a[0]), mine }); }
+      if (x.k === 'conj' || x.k === 'case') { target = [x.k === 'conj' ? Z.conjAns(x) : x.a]; const u = Z.nDe(mine), a = Z.nDe(target[0]); r = { ok: u === a, typo: [], best: target[0] }; const c = x.k === 'conj' ? conjInfo() : { sol: esc(x.de.replace('___', x.a)), es: x.es, why: esc(x.why), tts: x.de.replace('___', x.a) }; const sl = !r.ok && Z.slip(mine, target[0]); return done(r.ok || !!sl, Object.assign(c, { mine }, sl ? slipped(sl, target[0]) : {})); }
+      if (x.k === 'gapt') { const u = Z.nDe(mine), full = Z.nDe(o.de.replace('___', o.a[0])); const ok = o.a.some(a => Z.nDe(a) === u) || u === full, by = ok ? null : o.a.find(a => Z.slip(mine, a)); return done(ok || !!by, Object.assign({ sol: esc(o.de.replace('___', by || o.a[0])), es: Z.show(o.es), why: esc(o.why || ''), tts: o.de.replace('___', by || o.a[0]), mine }, by ? slipped(Z.slip(mine, by), by) : {})); }
       const sen = o.k === 's' || x.k === 'tiles' || x.x || x.k === 'lis', dStr = o.k === 'w' ? o.xde : o.de, eStr = o.k === 'w' ? o.xes : o.es;
       if (sen) { target = Z.expand(l === 'de' ? dStr : eStr); if (x.k === 'lis') target = [Z.show(dStr)]; ctx.de = Z.show(dStr); if (l === 'de') target = [Z.show(dStr), ...target]; }
       else { target = l === 'de' ? Z.deForms(o) : Z.esForms(o); ctx.word = true; ctx.de = o.de; }
@@ -170,6 +170,8 @@
       let left = s.q.slice(s.i).reduce((a, e) => a + Z.make.est(e), 0) * Math.max(.6, Math.min(2.5, f));
       for (let k = s.q.length - 1; k >= s.i && s.ms / 1000 + left > lim - 10; k--) if (s.q[k].op && !s.q[k].rep) { left -= Z.make.est(s.q[k]) * f; s.q.splice(k, 1); } }
     show(); }
+
+  const slipped = (df, best) => ({ typo: df.length, why: 'Se escribe <mark>' + esc(Z.words(best).find(w => Z.nDe(w) === df[0][1]) || best) + '</mark>.' });
 
   function artWhy(o, v) {
     const n = Z.nDe(o.sg), rules = [[/ung$/, 'die', 'Las palabras en -ung son siempre femeninas.'], [/(heit|keit)$/, 'die', 'Las palabras en -heit y -keit son siempre femeninas.'], [/schaft$/, 'die', 'Las palabras en -schaft son siempre femeninas.'], [/(tion|taet)$/, 'die', 'Las palabras en -tion y -tät son siempre femeninas.'], [/chen$/, 'das', 'Las palabras en -chen son siempre neutras.'], [/in$/, 'die', o.per ? 'Las mujeres con -in son siempre femeninas.' : ''], [/e$/, 'die', 'Casi todas las palabras acabadas en -e son femeninas.']];
@@ -243,7 +245,7 @@
         sub = d ? (st.unitDone(f.u) && !was ? `Has completado la estación «${esc(f.title)}».` : 'Lección completada.') : 'Media lección hecha. Otra sesión de 2 min y la completas.'; }
       if (timeUp) sub += ' Se acabó el tiempo: lo que faltaba pasa a tus repasos.';
     }
-    const r = st.addSession(f.xp, secs, f.ok, f.bad), S = st.S; st.save(); Z.ses.save(null);
+    const r = st.addSession(f.xp, secs, f.ok, f.bad, f.type), S = st.S; st.save(); Z.ses.save(null);
     const up = r.up ? `<div class="pan" style="width:100%;margin:0;background:var(--warnbg);border-color:transparent"><div class="row"><span style="width:44px">${I.fire.replace('<svg', '<svg width="44"')}</span><div class="grow" style="text-align:left"><b class="d" style="font-size:20px">${S.streak === 1 ? '¡Empieza tu racha!' : 'Racha de ' + U.pl(S.streak, 'día', 'días')}</b><p class="sm">Vuelve mañana para que siga creciendo.</p></div></div></div>` : '';
     const seen = new Set(), ms = f.miss.filter(m => m.sol && !seen.has(m.sol) && seen.add(m.sol)).slice(0, 8);
     app.innerHTML = `<div class="end">${U.brezo(mood)}<h1>${head}</h1>${sub ? `<p>${sub}</p>` : ''}${r.goal ? '<p class="tag" style="align-self:center;margin:0;font-size:16px">Objetivo diario cumplido</p>' : ''}

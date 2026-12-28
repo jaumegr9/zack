@@ -57,7 +57,7 @@
     const t = todayN(); let c = S.srs[id];
     if (!c) c = S.srs[id] = [0, 2.3, t, 0, 0];
     if (!ok) {
-      c[4]++; c[1] = Math.max(1.4, c[1] - 0.2); c[0] = 0; c[2] = t;
+      c[4]++; c[1] = Math.max(1.5, c[1] - 0.15); if (c[0] > 3) c[5] = c[0]; c[0] = 0; c[2] = t; // c[5]: intervalo que tenía antes de olvidarlo
       const e = S.err[id] = S.err[id] || { n: 0, ok: 0 }; e.n++; e.ok = 0; e.t = t;
     } else {
       const e = S.err[id];
@@ -65,7 +65,9 @@
       if (c[2] > t) return; // adelantado: no cuenta como repaso
       c[3]++;
       const i = c[0];
-      c[0] = i === 0 ? 1 : i === 1 ? 3 : i === 3 ? 7 : Math.min(180, Math.round(i * (soft ? 1.4 : c[1])));
+      const first = c[3] === 1 && !c[4], w = !!(Z.items[id] && Z.items[id].k === 'w');
+      if (i === 0) { c[0] = c[5] ? Math.max(2, Math.round(c[5] * .4)) : first ? (w ? 2 : 14) : 1; c.length = 5; } // una frase bien hecha a la primera no necesita volver pronto: sus palabras ya se repasan solas
+      else c[0] = i < 3 ? 5 : Math.min(240, Math.max(i + 2, Math.round(i * (soft ? 1.5 : c[1]))));
       if (!soft) c[1] = Math.min(2.8, c[1] + 0.03);
       const fz = c[0] >= 7 ? Math.round((Math.random() - 0.5) * c[0] * 0.2) : 0; // reparte los repasos
       c[2] = t + c[0] + fz;
@@ -84,7 +86,7 @@
     return todayN() - dayNum(S.last) <= 1 ? S.streak : 0;
   }
   const doneToday = () => S.last === today() || (S.last && dayNum(S.last) > todayN());
-  function addSession(xp, secs, ok, bad) {
+  function addSession(xp, secs, ok, bad, type) {
     const t = today(), d = S.days[t] = S.days[t] || { x: 0, n: 0, s: 0, c: 0, w: 0 };
     const before = d.x;
     d.x += xp; d.n++; d.s += Math.round(secs); d.c += ok; d.w += bad; S.xp += xp;
@@ -92,6 +94,7 @@
     const gap = S.last ? dayNum(t) - dayNum(S.last) : 99;
     if (gap > 0) { S.streak = gap === 1 ? S.streak + 1 : 1; S.last = t; up = true; }
     S.best = Math.max(S.best, S.streak);
+    if (type === 'review') S.rev = (S.rev || 0) + 1; else if (type === 'lesson' || type === 'test') S.rev = 0; // para alternar repaso y materia nueva
     return { up, goal: before < S.set.goal && d.x >= S.set.goal };
   }
 
@@ -133,7 +136,7 @@
   function startAt(u) {
     const t = todayN(); let k = 0;
     for (const { n } of Z.units) {
-      if (n < u && !unitDone(n)) { S.skip[uid(n)] = 1; markSkipped(n, 3, () => t + 1 + Math.floor(k++ / 8)); } // se comprueban poco a poco en los repasos
+      if (n < u && !unitDone(n)) { S.skip[uid(n)] = 1; markSkipped(n, 10, () => t + 1 + Math.floor(k++ / 6)); } // se comprueban poco a poco en los repasos
       if (n >= u && skipped(n)) { delete S.prog[uid(n)]; delete S.skip[uid(n)]; }
     }
     Z.sections.forEach((s, i) => { const l = lastOf(i); if (l < u && !tested(i)) setTest(i, { ok: 1, p: 100, d: today(), skip: 1 }); else if (l >= u && tested(i) && testOf(i).skip) delete S.tests[s.id]; });
@@ -143,7 +146,7 @@
   /* ---------- copia de seguridad ---------- */
   const exportText = () => JSON.stringify(Object.assign({}, S, { exported: new Date().toISOString() }));
   function parseBackup(txt) { let o; try { o = migrate(JSON.parse(String(txt).trim())); } catch (e) { return null; } return o && typeof o.xp === 'number' ? o : null; }
-  function replace(o) { try { localStorage.setItem(KEY + '.anterior', JSON.stringify(S)); } catch (e) { /* sin espacio */ } S = o; Z.S = S; save(); return S; }
+  function replace(o) { try { localStorage.setItem(KEY + '.anterior', JSON.stringify(S)); } catch (e) { /* sin espacio */ } S = o; Z.S = S; save(); flush(); return S; }
 
   Object.assign(Z, { store: { load, save, flush, grade, level, due, streakNow, doneToday, addSession, P, lessonDone, unitDone, secDone, secOpen, unitOpen, tested, testOf, setTest, skipped, front, setPart, current, skipSection, startAt, exportText, parseBackup, replace, LES,
     get S() { return S; }, reset() { replace(blank()); }, blank },

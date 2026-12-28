@@ -54,9 +54,23 @@
 
   const endDe = new Set(['', 'e', 'en', 'er', 'es', 'em', 't', 'st', 'et', 'est', 'te', 'ten', 'n', 's', 'r', 'm']);
   const endEs = new Set(['', 's', 'o', 'a', 'os', 'as', 'e', 'es', 'en', 'an', 'n', 'mos', 'is']);
+  const one = w => w.replace(/ae/g, 'ä').replace(/oe/g, 'ö').replace(/ue/g, 'ü'); // una ä cuenta como una sola letra
+  /* huecos y conjugaciones: perdona un despiste al teclear, pero no lo que se está practicando (terminación, vocal, umlaut) */
+  function slip(mine, target) {
+    const a = nDe(mine).split(' '), b = nDe(target).split(' '), df = [];
+    if (a.length !== b.length) return null;
+    for (let i = 0; i < a.length; i++) {
+      if (a[i] === b[i]) continue;
+      const u = one(a[i]), t = one(b[i]), vow = w => w.replace(/[^aeiouyäöü]/g, ''), same = [...u].sort().join('') === [...t].sort().join('');
+      if (t.length < 5 || u.slice(same ? -1 : -2) !== t.slice(same ? -1 : -2) || !isTypo(a[i], b[i], 'de', true)) return null;
+      if (same ? u.replace(/ei/g, 'ie') === t.replace(/ei/g, 'ie') : vow(u) !== vow(t)) return null;
+      df.push([a[i], b[i]]);
+    }
+    return df.length === 1 ? df : null;
+  }
   function isTypo(u, t, lang, noun) {
     if (t.length < 4 || u.length < 3) return false;
-    const d = dist(u, t);
+    const d = Math.min(dist(u, t), lang === 'de' ? dist(one(u), one(t)) : 9);
     if (d > (t.length >= 9 ? 2 : 1)) return false;
     if (Z.known[lang].has(u)) return false;
     if (u.replace(/(.)\1/g, '$1') === t.replace(/(.)\1/g, '$1')) return true; // consonante doble
@@ -365,6 +379,6 @@
   Z.sameEs = it => { const s = new Set(); for (const e of esAlts(it)) for (const i of Z.byEs[e] || []) s.add(i); return s; };
   Z.deForms = it => { const r = expand(it.de); for (const i of Z.sameEs(it)) if (i !== it.id) r.push(...expand(Z.items[i].de)); return r; };
   Z.esForms = it => { const r = it.es.split('/').flatMap(x => expand(x.trim())); const c = r.map(x => x.replace(/\s*\([^)]*\)/g, '').trim()); return [...new Set([...c, ...r])]; };
-  Object.assign(Z, { expand, show, nDe, nEs, norm, words, dist, check, why, align, persons, G_ES, lines, esAlts, seps, isTypo, v2ok });
+  Object.assign(Z, { expand, show, nDe, nEs, norm, words, dist, check, why, align, persons, G_ES, lines, esAlts, seps, isTypo, slip, v2ok });
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

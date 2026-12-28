@@ -169,8 +169,9 @@
   }
   function quick(len) {
     const due = st.due(), c = st.current();
-    if (!c || due.length > 40) return Object.keys(st.S.srs).length ? Object.assign(review(len), { sub: 'Hoy tocan repasos' }) : lesson(0, 0, len);
-    if (c.test !== undefined) return due.length >= 8 ? review(len) : test(c.test);
+    // con muchos pendientes, uno o dos repasos por cada lección: nunca solo repasos, o el curso no avanzaría
+    if (!c || (due.length > 24 && (st.S.rev || 0) < (due.length > 80 ? 2 : 1))) return Object.keys(st.S.srs).length ? Object.assign(review(len), { sub: 'Hoy tocan repasos' }) : lesson(0, 0, len);
+    if (c.test !== undefined) return due.length >= 8 && !st.S.rev ? review(len) : test(c.test);
     return lesson(c.u, c.l, len, Math.min(due.length, len === 2 ? 3 : 5));
   }
   function mistakes(len) {
