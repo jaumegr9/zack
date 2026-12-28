@@ -167,10 +167,12 @@
     }
     return { type: 'review', len, title: 'Repaso', sub: '', q: fit(q, len) };
   }
+  const tocaRepaso = (c, n) => !c || (n > 24 && (st.S.rev || 0) < (n > 80 ? 2 : 1)) || (c.test !== undefined && n >= 8 && !st.S.rev);
   function quick(len) {
     const due = st.due(), c = st.current();
-    if (!c || due.length > 40) return Object.keys(st.S.srs).length ? Object.assign(review(len), { sub: 'Hoy tocan repasos' }) : lesson(0, 0, len);
-    if (c.test !== undefined) return due.length >= 8 ? review(len) : test(c.test);
+    // con muchos pendientes, uno o dos repasos por cada lección: nunca solo repasos, o el curso no avanzaría
+    if (tocaRepaso(c, due.length)) return Object.keys(st.S.srs).length ? Object.assign(review(len), { sub: 'Hoy tocan repasos' }) : lesson(0, 0, len);
+    if (c.test !== undefined) return due.length >= 8 && !st.S.rev ? review(len) : test(c.test);
     return lesson(c.u, c.l, len, Math.min(due.length, len === 2 ? 3 : 5));
   }
   function mistakes(len) {
@@ -318,6 +320,6 @@
     Z.finish(); for (const i in Z.items) { const it = Z.items[i]; if (it.sg) it.per = isPer(it); } Z.wordIds = Z.units.flatMap(u => u.words);
     Z.caseNouns = Z.wordIds.filter(i => { const it = I(i), e = it.es.split('/')[0]; return it.noun && !it.plOnly && !weak.test(it.sg) && /^(el|la) [a-záéíóúñü]+$/.test(e.trim()) && !/^el (agua|aula|hambre|arte|alma)/.test(e) && !/(tag|abend|morgen|nacht|woche|monat|jahr|uhr|minute|stunde|januar|zeit|hunger|durst|angst|glueck|wetter|sommer|winter|herbst|fruehling|sonntag|spaß|hilfe|lust|recht|geburtstag|norden|sueden|osten|westen)$/i.test(Z.nDe(it.sg)); });
   };
-  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, trOrden, trOido, lisEs, est, total, part }, shuf, pick, one });
+  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, trOrden, trOido, lisEs, tocaRepaso, est, total, part }, shuf, pick, one });
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

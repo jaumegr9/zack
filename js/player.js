@@ -263,7 +263,7 @@
         sub = d ? (st.unitDone(f.u) && !was ? `Has completado la estación «${esc(f.title)}».` : 'Lección completada.') : 'Media lección hecha. Otra sesión de 2 min y la completas.'; }
       if (timeUp) sub += ' Se acabó el tiempo: lo que faltaba pasa a tus repasos.';
     }
-    const r = st.addSession(f.xp, secs, f.ok, f.bad), S = st.S; st.save(); Z.ses.save(null);
+    const r = st.addSession(f.xp, secs, f.ok, f.bad, f.type), S = st.S; st.save(); Z.ses.save(null);
     const seen = new Set(), ms = f.miss.filter(m => m.sol && !seen.has(m.sol) && seen.add(m.sol)).slice(0, 8);
     const nw = [...new Set(f.q.filter(e => e.k === 'new').map(e => e.id))], done1 = f.type === 'lesson' && st.unitDone(f.u);
     app.className = 'play'; app.innerHTML = `<div class="end"><section class="hero">${done1 ? '' : ''}<h1>${head}</h1>${sub ? `<p>${sub}</p>` : ''}<div class="can">${F.perro(mood, 120 + Math.round((ans ? f.ok / ans : 1) * 110))}</div></section><div class="lista">

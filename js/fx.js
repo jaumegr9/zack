@@ -53,7 +53,7 @@ ${boca}<ellipse cx="${X + 56}" cy="-32" rx="6.500" ry="5.200" fill="${N}"/><elli
       if (!g || e.pointerId !== g.id) return;
       if (!g.on) {
         if (Math.hypot(e.clientX - g.x, e.clientY - g.y) < 9) return;
-        g.on = true; g.gh = g.t.cloneNode(true); g.gh.className = 'tile lev'; g.gh.style.width = g.w + 'px'; D.body.append(g.gh);
+        g.on = true; try { root.setPointerCapture(e.pointerId); } catch (x) { /* nada */ } g.gh = g.t.cloneNode(true); g.gh.className = 'tile lev'; g.gh.style.width = g.w + 'px'; D.body.append(g.gh);
         g.gap = g.from === 'ans' ? g.t : g.t.cloneNode(true); g.gap.classList.add('hueco'); if (g.from === 'bank') g.t.classList.add('used');
       }
       e.preventDefault(); g.gh.style.left = e.clientX - g.dx + 'px'; g.gh.style.top = e.clientY - g.dy + 'px';
@@ -62,7 +62,8 @@ ${boca}<ellipse cx="${X + 56}" cy="-32" rx="6.500" ry="5.200" fill="${N}"/><elli
       else if (g.gap.isConnected) { const o = rects([...ans.children]); g.gap.remove(); flip(o, 180); }
     };
     const up = e => {
-      if (!g || e.pointerId !== g.id) return; const k = g; g = null; if (!k.on) return;
+      if (!g || e.pointerId !== g.id) return; const k = g; g = null;
+      if (!k.on) { if (e.type !== 'pointerup' || !k.t.isConnected) return; k.t.click(); const no = v => { if (v.isTrusted) { v.stopPropagation(); v.preventDefault(); } }; addEventListener('click', no, true); setTimeout(() => removeEventListener('click', no, true), 40); return; }
       k.gh.remove(); k.gap.classList.remove('hueco');
       const src = bank.querySelector(`[data-v="${k.t.dataset.v}"]`); if (src) src.classList.toggle('used', k.gap.isConnected);
       if (k.gap.isConnected && k.from === 'bank') api.put(+k.t.dataset.v);
@@ -70,8 +71,7 @@ ${boca}<ellipse cx="${X + 56}" cy="-32" rx="6.500" ry="5.200" fill="${N}"/><elli
       toc(); api.sync();
     };
     root.addEventListener('pointermove', move); root.addEventListener('pointerup', up); root.addEventListener('pointercancel', up);
-    root.setPointerCapture && root.addEventListener('pointerdown', e => { if (e.target.closest('.tile') && !api.locked()) try { root.setPointerCapture(e.pointerId); } catch (x) { /* nada */ } });
-    root.addEventListener('lostpointercapture', up);
+    root.addEventListener('lostpointercapture', e => { if (e.target === root) up(e); });
   }
   /* la respuesta se reordena sola hasta quedar bien: se ve qué palabra tenía que moverse y adónde */
   function reorder(words, norm, isVerb) {

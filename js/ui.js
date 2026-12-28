@@ -78,7 +78,7 @@
   function home() {
     const s = Z.ses.load(), c = cur();
     if (!st.S.begun && !st.S.xp) return welcome(s);
-    const i = curSec(), S = Z.sections[i], due = st.due().length; if (linea < 0) linea = i;
+    const i = curSec(), S = Z.sections[i], due = st.due().length, sig = Z.make.tocaRepaso(c, due) ? 'Repaso' : c.test !== undefined ? 'Control de la línea' : due ? 'Lección con repasos' : 'Siguiente lección'; if (linea < 0) linea = i;
     const U = c && c.u !== undefined ? Z.units[c.u] : null, P = U ? st.P(U.n) : [], nx = P.findIndex(x => x !== 3), hechas = P.filter(x => x === 3).length + P.filter(x => x && x !== 3).length * .5;
     const five = U ? `<div class="five5">${P.map((p, l) => `<button data-a="lesson" data-u="${U.n}" data-l="${l}" aria-label="${Z.lessonNames[l]}" class="${p === 3 ? 'f' : p ? 'h' : l === nx ? 'n' : ''}" ${l <= nx || nx < 0 ? '' : 'disabled'}>${p === 3 ? I.ok : l + 1}</button>`).join('')}</div>` : c ? `<button class="btn" style="margin:18px 0 4px" data-a="test" data-v="${c.test}">Hacer el control</button>` : '';
     return `<div class="scroll"><section class="hero">${top()}<button class="lin" data-a="${U ? 'unit' : 'sec'}" data-v="${U ? U.n : i}"><span class="badge">${S.line}</span>${esc(S.t)}</button>
@@ -86,7 +86,7 @@
 <div class="can" data-a="zack" role="button" aria-label="Zack">${perro('feliz', U ? 50 + hechas * 38 : 200)}</div></section>
 ${s ? `<button class="resume" data-a="resume"><span class="grow"><b>Continuar donde lo dejaste</b>${esc(s.title)}, ${s.type === 'level' ? 'a medias' : `ejercicio ${Math.min(s.i + 1, s.q.length)} de ${s.q.length}`}</span>${I.go}</button>` : ''}${Z.stories && Z.stories.next && Z.stories.next() ? cuento(Z.stories.next()) : ''}
 <div class="strip">${Z.sections.map((x, k) => `<button data-a="linea" data-v="${k}" class="${k === linea ? 'on' : ''} ${st.secDone(k) ? 'ya' : ''}" aria-label="Línea ${x.line}: ${esc(x.t)}">${x.line}</button>`).join('')}</div><div id="sec">${sec(Z.sections[linea], linea)}</div></div>
-<div class="dock"><button class="btn" data-a="quick" data-v="2">2 min<small>${due ? pl(Math.min(due, 8), 'repaso', 'repasos') + (due < 5 ? ' y sigues' : '') : 'Seguir la ruta'}</small></button><button class="btn five" data-a="quick" data-v="5">5 min<small>${due ? 'Repasos y ruta' : 'Seguir la ruta'}</small></button></div>`;
+<div class="dock"><button class="btn" data-a="quick" data-v="2">2 min<small>${sig}</small></button><button class="btn five" data-a="quick" data-v="5">5 min<small>${sig}</small></button></div>`;
   }
   const cuento = x => `<button class="resume" style="background:var(--card)" data-a="cuento"><span class="grow"><b>${esc(x.t)}</b>${esc(x.sub || 'Una historia corta para tu nivel')}</span>${I.go}</button>`;
   function welcome(s) {
@@ -156,7 +156,7 @@ ${t && t.ok ? '<p>Esta línea ya está superada. Puedes repetir sus estaciones o
     const due = st.due().length, er = Object.keys(st.S.err).filter(i => Z.items[i]).length;
     const b = (a, cl, ic, t, s) => `<button class="tr ${cl}" data-a="train" data-v="${a}"><span class="ic">${ic}</span><span><b>${t}</b><p>${s}</p></span></button>`;
     return `<div class="scroll"><h1 class="cab1">Entrenar</h1><div class="bento">
-${b('review', 'w st', due || I.ok, 'Repaso', due ? (due === 1 ? 'Te toca un repaso' : 'Te tocan hoy, antes de que se te olviden') : 'Todo al día. Puedes repasar lo más flojo')}
+${b('review', 'w st', due > 25 ? '25+' : due || I.ok, 'Repaso', due ? (due === 1 ? 'Te toca un repaso' : 'Te tocan hoy, antes de que se te olviden') : 'Todo al día. Puedes repasar lo más flojo')}
 ${Z.stories ? `<button class="tr w" data-a="cuentos"><span class="ic" lang="de">„…“</span><span><b>Historias</b><p>Lee y escucha alemán seguido, a tu nivel</p></span></button>` : ''}
 ${b('art', 'w', '<span class="der">der</span><span class="die">die</span><span class="das">das</span>', 'Género', 'Lanza cada palabra a su artículo')}
 ${b('orden', '', '<mark>2.º</mark>', 'Orden', 'Pon el verbo en su sitio')}
