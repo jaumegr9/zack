@@ -126,7 +126,7 @@ die Weiterbildung|Weiterbildungen|la formación continua / el curso de formació
 die Gelegenheit|Gelegenheiten|la ocasión / la oportunidad|Das ist eine gute Gelegenheit.|{Es/Esta es/Esa es/Eso es} una buena {ocasión/oportunidad}.
 die Kenntnisse|pl|los conocimientos|Meine Kenntnisse sind noch nicht genug.|Mis conocimientos {todavía/aún} no son suficientes.
 leiten||dirigir / liderar|Sie leitet ein großes Team.|[Ella] {dirige/lidera} un {equipo grande/gran equipo}.
-beschließen||decidir (tomar una resolución) / decidir / acordar|Wir haben beschlossen, zu warten. // Wir haben beschlossen zu warten.|{Hemos decidido/Decidimos} esperar.
+beschließen||decidir (tomar una resolución) / decidir / acordar|Wir haben beschlossen, zu warten.|{Hemos decidido/Decidimos} esperar.
 die Absicht|Absichten|la intención|Das war nicht meine Absicht.|{Esa/Eso/Esta} no {era/fue} mi intención. // No {era/fue} mi intención.
 die Voraussetzung|Voraussetzungen|el requisito / la condición|Deutsch ist eine Voraussetzung.|El alemán es {un requisito/una condición}.`,
 sents: `
@@ -141,7 +141,7 @@ Ich habe vergessen, die Anmeldung zu schicken.|{He olvidado/Olvidé/Se me ha olv
 Meine Eltern arbeiten viel, damit ich studieren kann.|Mis padres trabajan mucho para que [yo] pueda estudiar.
 Ich brauche ein gutes Zeugnis, um Medizin zu studieren.|Necesito {buenas notas/un buen boletín de notas/un buen certificado} para estudiar Medicina.
 Versuch, pünktlich zu sein!|¡Intenta ser puntual! // ¡Intenta llegar puntual! // ¡Procura ser puntual!
-Man muss nicht reich sein, um glücklich zu sein.|No hay que ser rico para ser feliz. // No hace falta ser rico para ser feliz. // No es necesario ser rico para ser feliz.`,
+Man muss nicht reich sein, um glücklich zu sein.|No {hay que/hace falta/es necesario} ser {rico/rica} para ser feliz. // No tienes que ser {rico/rica} para ser feliz.`,
 drills: `
 Ich habe Lust, ins Kino ___.|zu gehen|gehen/gehe|Tengo ganas de ir al cine.|Tras «Lust haben» el infinitivo lleva «zu».
 Du kannst mich morgen ___. (llamar)|anrufen|anzurufen/rufst an|Me puedes llamar mañana.|Con los verbos modales no se pone «zu».
@@ -205,7 +205,7 @@ die Stimme|Stimmen|el voto / la voz|Jede Stimme ist wichtig.|Cada {voto/voz} es 
 die Regierung|Regierungen|el gobierno|Die Regierung plant ein neues Gesetz.|El gobierno {planea/prepara/tiene prevista} una nueva ley. // El gobierno {planea/prepara} una ley nueva.
 die Partei|Parteien|el partido (político)|Welche Partei würdest du wählen?|¿{A qué partido votarías/Qué partido votarías/Qué partido elegirías}?
 das Gesetz|Gesetze|la ley|Das Gesetz ist für alle gleich.|La ley es igual para todos. // La ley es la misma para todos.
-das Recht|Rechte|el derecho|Wir haben das Recht, zu wählen. // Wir haben das Recht zu wählen.|Tenemos [el] derecho a {votar/elegir}.
+das Recht|Rechte|el derecho|Wir haben das Recht, zu wählen.|Tenemos [el] derecho a {votar/elegir}.
 die Pflicht|Pflichten|la obligación / el deber|Rechte und Pflichten gehören zusammen.|{Los derechos/Derechos} y {las obligaciones/los deberes/obligaciones/deberes} van {juntos/unidos/de la mano}.
 die Freiheit|Freiheiten|la libertad|Freiheit ist nicht selbstverständlich.|La libertad no {es algo evidente/se puede dar por hecha/es algo obvio/es evidente/está garantizada}.
 der Frieden|-|la paz|Alle hoffen auf Frieden.|Todos esperan la paz. // Todos {tienen esperanza en/confían en} la paz. // Todo el mundo espera la paz.
@@ -462,7 +462,7 @@ lösen|resolver||hat gelöst|50
 entwickeln|desarrollar||hat entwickelt|50
 überzeugen|convencer||hat überzeugt|50
 `);
-Z.extraGloss = Object.assign(Z.extraGloss || {}, {
+Z.extraGloss = Object.assign(Z.extraGloss || {}, { deiner: 'tu (dativo)', seinen: 'su', schneller: 'más rápido', anzumelden: 'inscribirse (zu + anmelden)', anzurufen: 'llamar (zu + anrufen)', teil: 'parte de teilnehmen (participar)', wirf: 'tira (werfen)',
   waere: 'sería; fuera (sein)', waerst: 'serías; fueras (sein)', waeren: 'seríamos, serían (sein)', waert: 'seríais (sein)',
   haette: 'tendría; tuviera (haben)', haettest: 'tendrías; tuvieras (haben)', haetten: 'tendríamos, tendrían (haben)', haettet: 'tendríais (haben)',
   wuerde: 'haría (würde + infinitivo)', wuerdest: 'harías (würde + infinitivo)', wuerden: 'haríamos, harían (würde + infinitivo)', wuerdet: 'haríais (würde + infinitivo)',
