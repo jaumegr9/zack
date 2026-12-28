@@ -125,7 +125,7 @@ verboten||prohibido / prohibida|Das ist verboten!|¡{Eso/Esto} está prohibido! 
 sollen||deber (consejo o encargo) / deber|Sollen wir warten?|¿Esperamos? // ¿Debemos esperar? // ¿Tenemos que esperar? // ¿Deberíamos esperar?
 draußen||fuera / afuera / al aire libre|Die Kinder spielen draußen.|Los niños juegan {fuera/afuera/al aire libre}.
 grillen||hacer una barbacoa / asar a la parrilla|Heute grillen wir.|Hoy {hacemos una barbacoa/hacemos barbacoa}.
-das Picknick|Picknicks|el picnic|Wir machen ein Picknick.|Hacemos un picnic.
+das Picknick|Picknicks|el pícnic|Wir machen ein Picknick.|Hacemos un pícnic.
 der Ausflug|Ausflüge|la excursión|Der Ausflug ist am Sonntag.|La excursión es el domingo.
 der Sommer|Sommer|el verano|Endlich ist Sommer!|¡Por fin es verano!
 der Winter|Winter|el invierno|Der Winter ist hier kalt.|El invierno es frío aquí. // El invierno aquí es frío. // Aquí el invierno es frío.
@@ -137,7 +137,7 @@ das Geschenk|Geschenke|el regalo|Das Geschenk ist für dich.|El regalo es para t
 sents: `
 Was {willst/möchtest} du heute machen?|¿Qué quieres hacer hoy?
 Ich {will/möchte} ins Kino gehen.|Quiero ir al cine.
-Wollen wir ein Picknick machen? // Machen wir ein Picknick?|¿Hacemos un picnic? // ¿Quieres que hagamos un picnic? // ¿Queremos hacer un picnic? // ¿Vamos a hacer un picnic?|Así se propone un plan: «Wollen wir…?».
+Wollen wir ein Picknick machen? // Machen wir ein Picknick?|¿Hacemos un pícnic? // ¿Quieres que hagamos un pícnic? // ¿Queremos hacer un pícnic? // ¿Vamos a hacer un pícnic?|Así se propone un plan: «Wollen wir…?».
 Marie {will/möchte} zu Hause bleiben.|Marie {quiere quedarse/se quiere quedar} en casa.
 {Darf/Kann} ich dich etwas fragen?|¿Puedo preguntarte algo? // ¿Te puedo preguntar algo? // ¿Puedo hacerte una pregunta?
 Hier {darfst/kannst} du nicht rauchen.|Aquí no puedes fumar. // Aquí no se puede fumar.
@@ -159,7 +159,7 @@ Du ___ nicht kommen.|musst|darfst/kannst|No hace falta que vengas.|«nicht müss
 Du ___ mehr schlafen. (sollen)|sollst|solltst/soll|Deberías dormir más.|sollen no cambia la vocal: du sollst.
 Lukas ___ das Geschenk kaufen. (sollen)|soll|sollt/sollst|Lukas tiene que comprar el regalo, se lo han pedido.|Con er, sie y es no hay -t: er soll.`,
 dlg: { title: 'Sábado por la mañana', lines: `
-Lukas|*Wollen* wir heute ein Picknick machen?|¿Hacemos hoy un picnic?
+Lukas|*Wollen* wir heute ein Picknick machen?|¿Hacemos hoy un pícnic?
 Anna|Gute *Idee*! Wer kommt?|¡Buena idea! ¿Quién viene?
 Lukas|Marie. Paul *muss* leider arbeiten.|Marie. Paul, por desgracia, tiene que trabajar.
 Anna|Dürfen wir den *Hund* mitnehmen?|¿Podemos llevarnos al perro?
