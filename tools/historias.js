@@ -1,6 +1,6 @@
-// node tools/historias.js  comprueba data/stories.js: cada palabra tiene significado y las que aún no se han enseñado llevan glosa propia
+// node tools/historias.js  comprueba data/stories.js y stories2.js: cada palabra tiene significado y las que aún no se han enseñado llevan glosa propia
 const Y = require('./valida.js'), fs = require('fs'), path = require('path');
-(0, eval)(fs.readFileSync(path.join(__dirname, '../data/stories.js'), 'utf8'));
+for (const f of ['stories', 'stories2']) (0, eval)(fs.readFileSync(path.join(__dirname, '../data/' + f + '.js'), 'utf8'));
 global.document = {}; (0, eval)(fs.readFileSync(path.join(__dirname, '../js/stories.js'), 'utf8'));
 const unit = {}; // forma -> primera estación en la que se enseña
 const put = (w, u) => { const k = Y.nDe(w); if (k && !(unit[k] <= u)) unit[k] = u; };
