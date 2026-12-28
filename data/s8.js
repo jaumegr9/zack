@@ -336,7 +336,7 @@ Paul|Das ist wichtig. Ich helfe dir!|Eso es importante. ¡Te ayudo!`, qs: `
 Z.unit({ id: 'u40', t: 'Sueños y metas', goal: 'Cuenta tus sueños y cierra el nivel A2',
 cards: [
 { t: '¿Dónde va el verbo?', b: `
-Todo el orden de palabras que has visto, en una tabla:
+El orden de palabras que has visto hasta ahora:
 = Tipo de frase | Verbo conjugado
 = normal, wann?, wo? | 2.º lugar
 = pregunta de sí o no | 1.º lugar
@@ -345,7 +345,6 @@ Todo el orden de palabras que has visto, en una tabla:
 Infinitivos, participios y prefijos cierran la frase:
 > Ich will das schaffen. | Quiero conseguirlo.
 > Ich habe viel gelernt. | He aprendido mucho.
-Y con todo a la vez:
 > Wenn ich Zeit habe, werde ich reisen. | Si tengo tiempo, viajaré.
 ! Ante la duda, busca primero el verbo y colócalo; el resto se ordena solo.` },
 { t: 'Los casos, de un vistazo', b: `
