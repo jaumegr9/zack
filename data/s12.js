@@ -23,30 +23,30 @@ La preposición va **delante** del relativo, como en español, y decide el caso:
 > Die Stadt, in der ich wohne, ist klein. | La ciudad en la que vivo es pequeña.
 ! No dejes la preposición al final: nunca «die Stadt, die ich wohne in». Para lugares también vale **wo**: die Stadt, **wo** ich wohne.` }],
 words: `
-die Gesellschaft|Gesellschaften|la sociedad|Unsere Gesellschaft verändert sich schnell.|Nuestra sociedad {cambia/está cambiando} {rápido/rápidamente/deprisa}.
-vertrauen||confiar en|Kann ich dir vertrauen?|¿Puedo confiar en ti?
-die Beziehung|Beziehungen|la relación|Sie haben eine gute Beziehung.|[Ellos/Ellas] tienen una buena relación.
-der Unterschied|Unterschiede|la diferencia|Der Unterschied ist sehr klein.|La diferencia es muy pequeña.
-unterstützen||apoyar|Meine Eltern unterstützen mich immer.|Mis padres {siempre me apoyan/me apoyan siempre}.
-die Freundschaft|Freundschaften|la amistad|Unsere Freundschaft ist mir wichtig.|Nuestra amistad es importante para mí. // Nuestra amistad me importa.
+die Integration|-|la integración|Die Integration braucht Zeit.|La integración {necesita/requiere/lleva} tiempo.
+erziehen||educar (a un niño) / criar|Es ist nicht leicht, Kinder zu erziehen.|No es fácil {educar/criar} {a los niños/a los hijos/niños/hijos}.
+das Verhältnis|Verhältnisse|la relación (el trato) / la relación / la proporción|Wir haben ein gutes Verhältnis.|Tenemos {una buena relación/buena relación}. // Nos llevamos bien.
+die Regel|Regeln|la regla / la norma|Jede Familie hat ihre Regeln.|Cada familia tiene sus {reglas/normas}.
+zusammenleben||convivir / vivir juntos|Wir können friedlich zusammenleben.|Podemos convivir {en paz/pacíficamente}. // Podemos vivir juntos {en paz/pacíficamente}.
+die Ehe|Ehen|el matrimonio|Ihre Ehe ist sehr glücklich.|Su matrimonio es muy feliz.
 der Respekt|-|el respeto|Ohne Respekt geht es nicht.|Sin respeto no {funciona/puede ser/se puede/es posible}.
 respektieren||respetar|Wir respektieren deine Meinung.|Respetamos tu opinión.
-die Jugend|-|la juventud|Die Jugend von heute ist engagiert.|La juventud de hoy {es comprometida/está comprometida}.
+der Rentner|Rentner|el jubilado / el pensionista|Mein Opa ist jetzt Rentner.|Mi abuelo {ahora está jubilado/está jubilado ahora/ya está jubilado}. // Ahora mi abuelo está jubilado. // Mi abuelo es ahora {jubilado/pensionista}.
 die Generation|Generationen|la generación|Jede Generation ist anders.|Cada generación es {diferente/distinta}.
 fremd||extraño / extraña / desconocido / ajeno|Die Stadt ist mir noch fremd.|La ciudad {todavía/aún} me {resulta/es} {extraña/desconocida/ajena}.
-die Heimat|-|la tierra natal / la patria / el lugar de origen|Meine Heimat ist Spanien.|Mi {tierra/patria/país/tierra natal} es España.
+die Muttersprache|Muttersprachen|la lengua materna|Was ist deine Muttersprache?|¿Cuál es tu lengua materna?
 das Vorurteil|Vorurteile|el prejuicio|Viele Leute haben Vorurteile.|Mucha gente tiene prejuicios. // Muchas personas tienen prejuicios.
 die Kultur|Kulturen|la cultura|Ich interessiere mich für andere Kulturen.|Me {interesan/intereso por} [las] otras culturas.
-freiwillig||voluntario / voluntariamente / de forma voluntaria|Sie arbeitet freiwillig im Krankenhaus.|[Ella] trabaja {de voluntaria/como voluntaria/voluntariamente} en el hospital. // [Ella] es voluntaria en el hospital.
-die Unterstützung|-|el apoyo / la ayuda|Danke für deine Unterstützung!|¡Gracias por tu apoyo!
-ähnlich||parecido / parecida / similar|Unsere Ideen sind sehr ähnlich.|Nuestras ideas son muy {parecidas/similares}.
-einsam||solo (que se siente solo) / sola / solitario|Viele alte Menschen sind einsam.|{Muchas personas mayores/Muchos mayores/Muchos ancianos} {están solas/se sienten solas/están solos/se sienten solos}. // Mucha gente mayor {está/se siente} sola.
+tolerant||tolerante|Man muss tolerant sein.|Hay que ser {tolerante/tolerantes}. // Uno {tiene que/debe} ser tolerante. // Se debe ser tolerante.
+die Erziehung|-|la educación (crianza) / la educación|Die Erziehung beginnt zu Hause.|La educación {empieza/comienza} en casa.
+das Mitglied|Mitglieder|el miembro / el socio|Bist du Mitglied in einem Verein?|¿Eres {miembro/socio/socia} de {un/algún/una/alguna} {club/asociación}?
+die Großstadt|Großstädte|la gran ciudad|Ich möchte in einer Großstadt leben.|{Quisiera/Quiero/Me gustaría/Querría} vivir en una {gran ciudad/ciudad grande}.
 die Gewohnheit|Gewohnheiten|la costumbre / el hábito|Das ist eine schlechte Gewohnheit.|{Esa/Esta} es una mala costumbre. // Es {una mala costumbre/un mal hábito}.
 die Gemeinschaft|Gemeinschaften|la comunidad|Wir leben in einer kleinen Gemeinschaft.|Vivimos en una {pequeña comunidad/comunidad pequeña}.
 die Gleichberechtigung|-|la igualdad (de derechos)|Wir kämpfen für die Gleichberechtigung.|Luchamos por la igualdad [de derechos].
-kämpfen||luchar|Man muss für seine Ziele kämpfen.|Hay que luchar por {sus/los} objetivos. // Uno tiene que luchar por sus objetivos. // Hay que luchar por {tus/las propias} metas.
+der Einwanderer|Einwanderer|el inmigrante|Viele Einwanderer lernen schnell Deutsch.|Muchos inmigrantes aprenden alemán {rápido/rápidamente/deprisa}. // Muchos inmigrantes aprenden {rápido/rápidamente} alemán.
 die Tradition|Traditionen|la tradición|Diese Tradition ist sehr alt.|Esta tradición es muy {antigua/vieja}.
-das Vertrauen|-|la confianza|Vertrauen ist wichtig.|La confianza es importante.
+die Gerechtigkeit|-|la justicia|Alle Menschen wollen Gerechtigkeit.|{Todas las personas quieren/Todo el mundo quiere/Todos queremos/Todos quieren} justicia.
 die Rolle|Rollen|el papel (función, personaje) / el rol|Das spielt keine Rolle.|{Eso/Esto} no {importa/tiene importancia/juega ningún papel}. // No {importa/tiene importancia}. // Da igual.`,
 sents: `
 Der Freund, dem ich helfe, heißt Paul.|El amigo {al que/a quien} {ayudo/estoy ayudando} se llama Paul.|helfen lleva dativo: dem.
@@ -105,30 +105,30 @@ Hablando también se usa el Perfekt de la pasiva: **ist** + participio + **worde
 > Der Akku muss geladen werden. | Hay que cargar la batería.
 ! Aquí se dice **worden**, sin ge-. «Geworden» es para «hacerse» o «volverse»: er ist Arzt **geworden**.` }],
 words: `
-bauen||construir / fabricar|Hier bauen sie eine neue Schule.|Aquí {construyen/están construyendo} {una escuela nueva/una nueva escuela/un colegio nuevo/un nuevo colegio}.
+produzieren||producir / fabricar|Hier produzieren sie Schokolade.|Aquí {producen/fabrican/hacen} chocolate.
 die Erfindung|Erfindungen|el invento / la invención|Das war eine tolle Erfindung.|{Fue/Ese fue/Aquel fue} un {gran invento/invento genial/invento estupendo}.
 entdecken||descubrir|Wer hat das entdeckt?|¿Quién {ha descubierto eso/descubrió eso/lo ha descubierto/lo descubrió/ha descubierto esto/descubrió esto}?
 das Gerät|Geräte|el aparato / el dispositivo|Das Gerät ist leider kaputt.|{Por desgracia/Desgraciadamente/Lamentablemente}, el {aparato/dispositivo} {está roto/no funciona}. // El {aparato/dispositivo}, {por desgracia/desgraciadamente/lamentablemente}, {está roto/no funciona}.
 die Maschine|Maschinen|la máquina|Diese Maschine ist sehr laut.|Esta máquina {es muy ruidosa/hace mucho ruido}.
 der Akku|Akkus|la batería (recargable) / la batería|Mein Akku ist leer.|{No tengo batería/Mi batería está agotada/Me he quedado sin batería/Mi batería está vacía/Se me ha acabado la batería}.
 aufladen||cargar (una batería) / recargar|Ich muss mein Handy aufladen.|{Tengo que/Debo} {cargar/recargar} el móvil. // {Tengo que/Debo} {cargar/recargar} mi móvil.
-entwickeln||desarrollar|Sie entwickeln eine neue App.|[Ellos/Ellas] {desarrollan/están desarrollando} una {aplicación nueva/nueva aplicación/app nueva/nueva app}.
-die Entwicklung|Entwicklungen|el desarrollo / la evolución|Die Entwicklung geht schnell.|{El desarrollo va/La evolución va/El desarrollo avanza} {rápido/deprisa}.
+einschalten||encender / conectar|Kannst du den Computer einschalten?|¿Puedes encender el ordenador?
+die Wissenschaft|Wissenschaften|la ciencia|Die Wissenschaft hat noch keine Antwort.|La ciencia {todavía/aún} no tiene {respuesta/ninguna respuesta/una respuesta}.
 der Forscher|Forscher|el investigador / el científico|Der Forscher arbeitet im Labor.|El {investigador/científico} trabaja en el laboratorio.
 die Datei|Dateien|el archivo (informático) / el fichero|Ich kann die Datei nicht öffnen.|No puedo abrir el {archivo/fichero}.
 die Daten|pl|los datos|Die Daten sind sicher.|Los datos están {seguros/a salvo}.
-schützen||proteger|Wir müssen unsere Daten schützen.|{Tenemos que/Debemos} proteger nuestros datos.
+ausschalten||apagar / desconectar|Kannst du das Gerät ausschalten?|¿Puedes {apagar/desconectar} el {aparato/dispositivo}?
 nutzen||usar / utilizar / aprovechar|Viele Leute nutzen das Internet.|Mucha gente {usa/utiliza} [el] internet. // Muchas personas {usan/utilizan} [el] internet.
 der Nutzer|Nutzer|el usuario|Der Nutzer braucht ein Passwort.|El usuario necesita una contraseña.
-das Jahrhundert|Jahrhunderte|el siglo|Das Schloss ist aus dem letzten Jahrhundert.|El {castillo/palacio} es del siglo pasado.
+das Labor|Labore|el laboratorio|Das Labor ist sehr modern.|El laboratorio es muy moderno.
 ersetzen||sustituir / reemplazar|Roboter ersetzen viele Arbeiter.|Los robots {sustituyen/reemplazan} a muchos {trabajadores/obreros}.
 die Tastatur|Tastaturen|el teclado|Die Tastatur ist schmutzig.|El teclado está sucio.
 digital||digital|Unsere Schule ist jetzt digital.|{Nuestra escuela/Nuestro colegio/Nuestro instituto} {ahora es/es ahora/es ya} digital. // Ahora {nuestra escuela/nuestro colegio/nuestro instituto} es digital.
 die künstliche Intelligenz|-|la inteligencia artificial|Wie funktioniert künstliche Intelligenz?|¿Cómo funciona la inteligencia artificial?
 abhängig||dependiente / adicto / adicta|Wir sind vom Internet abhängig.|{Dependemos/Somos dependientes} de[l] internet. // Somos {adictos/adictas} a[l] internet.
-herstellen||fabricar / producir / elaborar|Die Firma stellt Handys her.|La empresa {fabrica/produce} móviles.
-die Fabrik|Fabriken|la fábrica|Die Fabrik wurde geschlossen.|{La fábrica fue cerrada/Cerraron la fábrica/Se cerró la fábrica/La fábrica se cerró/La fábrica cerró/Han cerrado la fábrica}.
-drucken||imprimir|Kannst du den Text drucken?|¿Puedes imprimir el texto?
+der Hersteller|Hersteller|el fabricante|Der Hersteller repariert das Gerät kostenlos.|El fabricante {repara/arregla} el {aparato/dispositivo} gratis.
+das Kabel|Kabel|el cable|Das Kabel ist zu kurz.|El cable es demasiado corto.
+drucken||imprimir|Kannst du den Artikel drucken?|¿Puedes imprimir el artículo?
 das Werkzeug|Werkzeuge|la herramienta|Künstliche Intelligenz ist nur ein Werkzeug.|La inteligencia artificial es solo una herramienta. // La inteligencia artificial solo es una herramienta. // La inteligencia artificial no es más que una herramienta.`,
 sents: `
 Das Haus wurde im letzten Jahrhundert gebaut. // Im letzten Jahrhundert wurde das Haus gebaut.|La casa {fue construida/se construyó} en el siglo pasado. // {Construyeron/Se construyó} la casa en el siglo pasado. // La casa {fue construida/se construyó} el siglo pasado.|El participio va al final y wurde ocupa el segundo lugar.
@@ -201,7 +201,7 @@ untersuchen||examinar / explorar (un médico) / investigar|Die Ärztin muss dich
 behandeln||tratar / curar|Man kann die Krankheit gut behandeln.|La enfermedad {se puede tratar bien/tiene buen tratamiento/se trata bien}. // Se puede tratar bien la enfermedad.
 die Behandlung|Behandlungen|el tratamiento|Die Behandlung dauert zwei Wochen.|El tratamiento dura dos semanas.
 verschreiben||recetar|Der Arzt hat mir Tabletten verschrieben.|El médico me {ha recetado/recetó} [unas] pastillas.
-die Tablette|Tabletten|la pastilla / el comprimido|Nimm eine Tablette nach dem Essen!|¡{Toma/Tómate} una pastilla después de {comer/la comida/las comidas}!
+der Schmerz|Schmerzen|el dolor|Ich habe starke Schmerzen.|Tengo {mucho dolor/dolores fuertes/fuertes dolores/muchos dolores/un dolor fuerte}.
 die Apotheke|Apotheken|la farmacia|Ist die Apotheke noch offen?|¿{Todavía/Aún} está abierta la farmacia? // ¿La farmacia {todavía/aún} está abierta? // ¿Está abierta {todavía/aún} la farmacia? // ¿Sigue abierta la farmacia?
 die Krankenkasse|Krankenkassen|el seguro médico / el seguro de enfermedad|Die Krankenkasse bezahlt die Behandlung.|El seguro [médico] {paga/cubre} el tratamiento.
 die Allergie|Allergien|la alergia|Hast du eine Allergie?|¿Tienes {alguna/una} alergia? // ¿Tienes alergia a algo?
@@ -210,7 +210,7 @@ verletzen||herir / lesionar / hacerse daño|Er hat sich beim Sport verletzt.|[É
 die Verletzung|Verletzungen|la lesión / la herida|Die Verletzung ist nicht schlimm.|La {lesión/herida} no es grave.
 regelmäßig||con regularidad / regularmente / regular|Ich mache regelmäßig Sport.|Hago deporte {con regularidad/regularmente/habitualmente}. // Practico deporte {con regularidad/regularmente}.
 schädlich||perjudicial / dañino / dañina / nocivo|Rauchen ist schädlich.|Fumar es {perjudicial/malo/dañino/nocivo}. // Fumar perjudica [la salud].
-vermeiden||evitar|Du solltest Stress vermeiden.|Deberías evitar el estrés.
+die Operation|Operationen|la operación|Die Operation dauert zwei Stunden.|La operación dura dos horas.
 atmen||respirar|Atmen Sie bitte tief!|¡Respire {hondo/profundamente/profundo}, por favor!`,
 sents: `
 Ich esse weder Fleisch noch Fisch.|No como [ni] carne ni pescado.|weder… noch ya niega: no se añade nicht ni kein.
@@ -220,7 +220,7 @@ Je mehr ich schlafe, desto besser geht es mir. // Je mehr ich schlafe, umso bess
 Sport ist nicht nur gesund, sondern macht auch Spaß.|El deporte no solo es {sano/saludable}, sino que también {es divertido/divierte}. // Hacer deporte no solo es {sano/saludable}, sino que también {es divertido/divierte}. // El deporte no solo es {sano/saludable}, sino también divertido.
 Je älter man wird, desto wichtiger ist die Gesundheit. // Je älter man wird, umso wichtiger ist die Gesundheit.|Cuanto {mayor se hace uno/mayor te haces/mayor se es/más viejo se hace uno/mayores nos hacemos/más años se cumplen/más viejo se es}, más importante es la salud.
 Der Arzt hat mich gründlich untersucht.|El médico me {ha examinado/examinó/ha explorado/exploró/ha reconocido/reconoció} {a fondo/a conciencia/detenidamente/minuciosamente}.
-Sie raucht nicht und trinkt keinen Alkohol. // Sie raucht weder, noch trinkt sie Alkohol.|[Ella] no fuma ni bebe [alcohol]. // [Ella] no fuma y no bebe alcohol.
+Sie raucht nicht und trinkt keinen Alkohol. // Weder raucht sie noch trinkt sie Alkohol.|[Ella] no fuma ni bebe [alcohol]. // [Ella] no fuma y no bebe alcohol.
 Je weniger Stress du hast, desto besser schläfst du. // Je weniger Stress du hast, umso besser schläfst du.|Cuanto menos estrés {tienes/tengas}, mejor {duermes/dormirás}.
 Wer sich gesund ernährt, wird seltener krank.|Quien {se alimenta/come} {bien/sano/de forma sana/de forma saludable}, {enferma/se pone enfermo} {menos/menos a menudo/con menos frecuencia}. // El que {se alimenta/come} {bien/sano/de forma sana} {enferma/se pone enfermo} menos.
 Hast du die Tabletten regelmäßig genommen?|¿{Te has tomado/Has tomado/Te tomaste} las pastillas {con regularidad/regularmente}?
@@ -238,7 +238,7 @@ Je mehr er übt, desto besser ___.|spielt er|er spielt/spielen er|Cuanto más pr
 Je ___ es ist, desto mehr trinken wir. (heiß)|heißer|heiß/am heißesten|Cuanto más calor hace, más bebemos.|je va siempre con comparativo: heißer.`,
 dlg: { title: 'Consejos del médico', lines: `
 Arzt|Guten Tag! *Rauchen* Sie?|¡Buenos días! ¿Fuma?
-Paul|Nein. Ich rauche *weder* noch trinke ich Alkohol.|No. Ni fumo ni bebo alcohol.
+Paul|Nein. *Weder* rauche ich noch trinke ich Alkohol.|No. Ni fumo ni bebo alcohol.
 Arzt|Sehr gut. Machen Sie *regelmäßig* Sport?|Muy bien. ¿Hace deporte con regularidad?
 Paul|Nein, ich habe zu viel *Stress*.|No, tengo demasiado estrés.
 Arzt|Je mehr Stress Sie haben, *desto* wichtiger ist Bewegung!|Cuanto más estrés tenga, ¡más importante es moverse!
@@ -270,37 +270,37 @@ Son casi todos los masculinos en **-e** (Kunde, Junge, Experte) y muchos en **-e
 ! No es un plural: den Kunden puede ser **un solo** cliente.` }],
 words: `
 behaupten||afirmar / sostener|Er behauptet, dass er recht hat.|[Él] {afirma/sostiene/dice} que tiene razón.
-der Vorteil|Vorteile|la ventaja|Das hat viele Vorteile.|{Eso/Esto} tiene muchas ventajas. // Tiene muchas ventajas.
-der Nachteil|Nachteile|la desventaja / el inconveniente|Der Nachteil ist der Preis.|{La desventaja/El inconveniente} es el precio.
-überzeugen||convencer|Du kannst mich nicht überzeugen.|No {puedes convencerme/me puedes convencer}. // No me convences.
+der Kompromiss|Kompromisse|el acuerdo (cediendo los dos) / la solución intermedia|Wir müssen einen Kompromiss finden.|{Tenemos que/Debemos} {llegar a un acuerdo/encontrar una solución intermedia/encontrar un punto medio/encontrar un acuerdo}.
+das Missverständnis|Missverständnisse|el malentendido|Das war nur ein Missverständnis.|{Solo fue/Fue solo/Eso solo fue/Eso fue solo/Solo ha sido/Ha sido solo} un malentendido.
+zweifeln||dudar|Viele Leute zweifeln daran.|{Mucha gente lo duda/Mucha gente duda de ello/Mucha gente duda de eso/Muchas personas lo dudan/Muchas personas dudan de ello}.
 das Argument|Argumente|el argumento|Das ist ein gutes Argument.|{Ese/Este} es un buen argumento. // Es un buen argumento.
 der Experte|Experten|el experto|Wir haben den Experten gefragt.|{Hemos preguntado/Preguntamos/Le hemos preguntado/Le preguntamos} al experto.
 einerseits||por un lado / por una parte|Einerseits ist es teuer, andererseits praktisch.|Por {un lado/una parte} es caro, por otro [lado] es práctico. // Por {un lado/una parte} es caro, por {otro/otra} [es] práctico.
-zustimmen||estar de acuerdo con / dar la razón a|Ich kann dir nur zustimmen.|{No puedo sino/Solo puedo/No puedo más que} {darte la razón/estar de acuerdo contigo}. // Estoy totalmente de acuerdo contigo.
+beweisen||demostrar / probar (con pruebas)|Können Sie das beweisen?|¿Puede [usted] {demostrarlo/probarlo/demostrar eso/demostrar esto}? // ¿Lo puede {demostrar/probar}?
 widersprechen||contradecir / llevar la contraria|Er widerspricht immer seinem Vater.|[Él] siempre {contradice/lleva la contraria} a su padre. // [Él] siempre le lleva la contraria a su padre.
 ablehnen||rechazar|Wir müssen den Vorschlag ablehnen.|{Tenemos que/Debemos} rechazar la propuesta.
-der Vorschlag|Vorschläge|la propuesta / la sugerencia|Ich habe einen Vorschlag.|Tengo una {propuesta/sugerencia}.
-vorschlagen||proponer / sugerir|Was schlägst du vor?|¿Qué {propones/sugieres}?
+der Beweis|Beweise|la prueba (que demuestra algo)|Haben Sie Beweise dafür?|¿Tiene [usted] {pruebas/alguna prueba} [de ello/de eso]?
+vergleichen||comparar|Man kann die zwei nicht vergleichen.|No se pueden comparar los dos. // Los dos no se pueden comparar. // No se {pueden/puede} comparar {a los dos/las dos}.
 andererseits||por otro lado / por otra parte|Andererseits haben wir keine Zeit.|Por {otro lado/otra parte}, no tenemos tiempo.
 begründen||justificar / argumentar|Können Sie Ihre Meinung begründen?|¿Puede [usted] {justificar/argumentar} su opinión? // ¿Pueden [ustedes] {justificar/argumentar} su opinión?
-der Klimawandel|-|el cambio climático|Der Klimawandel ist ein großes Problem.|El cambio climático es un {gran problema/problema grande}.
-die Energie|Energien|la energía|Wir sollten weniger Energie verbrauchen.|Deberíamos {consumir/gastar} menos energía.
-verbrauchen||consumir / gastar|Das Auto verbraucht zu viel.|El coche {consume/gasta} demasiado.
+die Tatsache|Tatsachen|el hecho|Das ist leider eine Tatsache.|{Por desgracia/Desgraciadamente/Lamentablemente}, {es un hecho/eso es un hecho}. // {Eso es/Es}, {por desgracia/desgraciadamente/lamentablemente}, un hecho.
+die Verpackung|Verpackungen|el envase / el embalaje|Diese Verpackung ist aus Plastik.|Este {envase/embalaje} es de plástico.
+tatsächlich||de hecho / realmente / efectivamente|Er hat tatsächlich recht.|{De hecho/Realmente/Efectivamente}, [él] tiene razón. // [Él] tiene razón{,/} {de verdad/realmente/efectivamente}.
 verzichten||renunciar / prescindir|Ich kann auf das Auto verzichten.|Puedo {prescindir del/renunciar al} coche. // Puedo pasar sin el coche.
-verbieten||prohibir|Man sollte das verbieten.|{Habría que prohibirlo/Se debería prohibir/Deberían prohibirlo/Debería prohibirse/Eso debería prohibirse/Habría que prohibir eso/Eso debería estar prohibido/Eso habría que prohibirlo}.
+der Standpunkt|Standpunkte|el punto de vista|Ich verstehe deinen Standpunkt.|{Entiendo/Comprendo} tu punto de vista.
 die Verschmutzung|-|la contaminación|Die Verschmutzung ist in Städten schlimm.|La contaminación es {grave/mala/terrible} en las ciudades. // En las ciudades la contaminación es {grave/mala/terrible}.
 fordern||exigir / reclamar|Die Schüler fordern mehr Pausen.|Los alumnos {exigen/reclaman/piden} más {descansos/recreos/pausas}.
 jedoch||sin embargo / no obstante|Das ist jedoch nicht einfach.|{Sin embargo/No obstante}, {eso/esto} no es {fácil/sencillo}. // {Eso/Esto}, {sin embargo/no obstante}, no es {fácil/sencillo}. // {Sin embargo/No obstante}, no es {fácil/sencillo}.
-der Zuschauer|Zuschauer|el espectador|Die Zuschauer waren begeistert.|Los espectadores estaban {entusiasmados/encantados}. // El público estaba entusiasmado.
+die Diskussion|Diskussionen|el debate / la discusión|Die Diskussion war sehr lang.|{El debate/La discusión} {fue/era} muy {largo/larga}.
 begeistert||entusiasmado / entusiasmada / encantado|Ich bin von der Idee begeistert.|{Estoy entusiasmado/Estoy entusiasmada/Estoy encantado/Estoy encantada} con la idea. // La idea me entusiasma. // Me entusiasma la idea. // Me encanta la idea.
-überzeugt||convencido / convencida|Davon bin ich überzeugt.|{Estoy convencido/Estoy convencida} de {ello/eso}. // De {eso/ello} {estoy convencido/estoy convencida}.`,
+positiv||positivo / positiva|Die Reaktion war sehr positiv.|La reacción {fue/ha sido} muy positiva.`,
 sents: `
 Meiner Meinung nach ist das eine gute Idee.|En mi opinión, [eso/esa/esta] es una buena idea. // Para mí, es una buena idea. // En mi opinión eso es una buena idea.|Después de «meiner Meinung nach» va directamente el verbo.
 Ich bin der Meinung, dass wir mehr tun müssen.|{Opino/Soy de la opinión de/Creo/Pienso} que {tenemos que/debemos} hacer más. // En mi opinión, {tenemos que/debemos} hacer más.
 Einerseits spart man Zeit, andererseits kostet es viel Geld.|Por {un lado/una parte} se ahorra tiempo, por {otro/otro lado/otra/otra parte} cuesta mucho dinero. // Por {un lado/una parte} {uno ahorra/ahorras} tiempo, por {otro/otro lado/otra/otra parte} cuesta mucho dinero.
 Ich habe mit dem Experten gesprochen.|{He hablado/Hablé} con el experto.|Declinación en -n: der Experte, mit dem Experten.
 Kennst du den neuen Kollegen?|¿Conoces al {nuevo compañero/compañero nuevo/nuevo colega} [de trabajo]?
-Bist du dafür oder dagegen?|¿Estás a favor o en contra?
+Sind Sie dafür oder dagegen?|¿{Está usted/Está/Están ustedes/Están} a favor o en contra?
 Ein großer Vorteil ist, dass man weniger Energie verbraucht.|Una gran ventaja es que se {consume/gasta} menos energía. // Una gran ventaja es que {consumes/gastas} menos energía. // Una ventaja importante es que se {consume/gasta} menos energía.
 Ich stimme dir zu, aber es ist nicht so einfach.|{Estoy de acuerdo contigo/Te doy la razón/Coincido contigo}, pero no es tan {fácil/sencillo}.
 Alle Menschen brauchen Respekt. // Jeder Mensch braucht Respekt.|{Todas las personas necesitan/Todo el mundo necesita/Todos necesitamos/Todos los seres humanos necesitan/Toda persona necesita} respeto.
@@ -361,19 +361,19 @@ aussprechen||pronunciar|Wie spricht man das aus?|¿Cómo se pronuncia {eso/esto}
 zusammenfassen||resumir|Kannst du den Text zusammenfassen?|¿Puedes resumir el texto?
 die Zusammenfassung|Zusammenfassungen|el resumen|Ich schreibe eine Zusammenfassung.|{Escribo/Hago} un resumen.
 der Gruß|Grüße|el saludo|Viele Grüße aus Berlin!|¡{Muchos saludos/Saludos/Recuerdos/Un saludo} desde Berlín!
-teilnehmen||participar / presentarse (a un examen)|Ich möchte an dem Kurs teilnehmen.|{Quisiera/Quiero/Me gustaría/Querría} participar en el curso.
+buchstabieren||deletrear|Können Sie den Namen buchstabieren?|¿Puede [usted] deletrear el nombre?
 der Teilnehmer|Teilnehmer|el participante|Der Kurs hat zehn Teilnehmer.|El curso tiene diez participantes.
 das Gegenteil|Gegenteile|lo contrario / el antónimo|Das ist genau das Gegenteil!|¡{Eso es/Es} {justo/justamente/exactamente/precisamente} lo contrario!
 bedeuten||significar / querer decir|Was bedeutet dieses Wort?|¿Qué {significa/quiere decir} esta palabra?
 die Bedeutung|Bedeutungen|el significado / la importancia|Ich kenne die Bedeutung nicht.|No {conozco/sé} el significado.
 übersetzen||traducir|Übersetzen Sie bitte diesen Satz!|¡Traduzca esta frase, por favor!
 die Übersetzung|Übersetzungen|la traducción|Die Übersetzung ist nicht ganz richtig.|La traducción no {es/está} {del todo/totalmente/completamente} {correcta/bien}.
-die Geduld|-|la paciencia|Man braucht viel Geduld.|{Hace falta/Se necesita/Uno necesita} mucha paciencia. // Hay que tener mucha paciencia.
-aufgeben||rendirse / dejarlo / abandonar|Du darfst nicht aufgeben!|¡No {puedes/debes} {rendirte/abandonar/dejarlo}! // ¡No te rindas! // ¡No te {puedes/debes} rendir!
-die Herausforderung|Herausforderungen|el reto / el desafío|Das ist eine große Herausforderung.|{Ese/Este/Eso/Esto} es un {gran reto/gran desafío/reto grande/desafío grande}. // Es un {gran reto/gran desafío}.
+die Rechtschreibung|-|la ortografía|Die Rechtschreibung ist nicht einfach.|La ortografía no es {fácil/sencilla}.
+auswendig||de memoria|Musst du das Gedicht auswendig lernen?|¿{Tienes que/Debes} {aprender/aprenderte} {el poema/la poesía} de memoria? // ¿Te tienes que aprender {el poema/la poesía} de memoria?
+das Niveau|Niveaus|el nivel|Das Niveau ist sehr hoch.|El nivel es muy alto.
 erfolgreich||con éxito / exitoso / exitosa|Sie hat die Prüfung erfolgreich bestanden.|[Ella] {ha aprobado/aprobó/ha superado/superó} el examen con éxito.
-der Abschluss|Abschlüsse|el título (de estudios) / la conclusión|Nach dem Abschluss möchte ich reisen.|Después de {terminar los estudios/graduarme/acabar los estudios/titularme/sacarme el título} {quisiera/quiero/me gustaría} viajar.
-der Glückwunsch|Glückwünsche|la felicitación / la enhorabuena|Herzlichen Glückwunsch!|¡{Enhorabuena/Muchas felicidades/Felicidades/Felicitaciones/Mi más sincera enhorabuena}!
+der Wortschatz|-|el vocabulario|Dein Wortschatz ist schon groß.|Tu vocabulario ya es {amplio/grande/extenso}. // Ya tienes un {vocabulario amplio/gran vocabulario/amplio vocabulario}.
+korrigieren||corregir|Kannst du meinen Text korrigieren?|¿Puedes corregir{/me} {mi/el} texto? // ¿Me puedes corregir el texto?
 beherrschen||dominar|Bald beherrschst du die Sprache.|Pronto {dominas/dominarás} {el idioma/la lengua}.`,
 sents: `
 Ich lerne seit zwei Jahren Deutsch. // Seit zwei Jahren lerne ich Deutsch.|{Aprendo/Estudio} alemán desde hace dos años. // Llevo dos años {aprendiendo/estudiando} alemán. // Hace dos años que {aprendo/estudio} alemán. // Desde hace dos años {aprendo/estudio} alemán.|«Llevo dos años estudiando»: seit + dativo y verbo en presente.
@@ -412,18 +412,21 @@ Paul|Jetzt fahre ich nach Berlin!|¡Ahora me voy a Berlín!`, qs: `
 ¿Adónde va Paul ahora?|A Berlín|A Viena|A casa de Anna` } });
 
 Z.addVerbs(`
-vertrauen|confiar en||hat vertraut|56
-unterstützen|apoyar||hat unterstützt|56
+erziehen|educar||hat erzogen|56
+zusammen·leben|convivir||hat zusammengelebt|56
+produzieren|producir||hat produziert|57
+ein·schalten|encender||hat eingeschaltet|57
+aus·schalten|apagar||hat ausgeschaltet|57
+zweifeln|dudar||hat gezweifelt|59
+beweisen|demostrar||hat bewiesen|59
+vergleichen|comparar||hat verglichen|59
+buchstabieren|deletrear||hat buchstabiert|60
+korrigieren|corregir||hat korrigiert|60
 respektieren|respetar||hat respektiert|56
-kämpfen|luchar||hat gekämpft|56
-bauen|construir||hat gebaut|57
 entdecken|descubrir||hat entdeckt|57
 auf·laden|cargar (la batería)|läd|hat aufgeladen|57
-entwickeln|desarrollar||hat entwickelt|57
-schützen|proteger||hat geschützt|57
 nutzen|usar||hat genutzt|57
 ersetzen|sustituir||hat ersetzt|57
-her·stellen|fabricar||hat hergestellt|57
 drucken|imprimir||hat gedruckt|57
 bewegen|mover||hat bewegt|58
 ab·nehmen|adelgazar|nimm|hat abgenommen|58
@@ -433,27 +436,19 @@ behandeln|tratar||hat behandelt|58
 verschreiben|recetar||hat verschrieben|58
 entspannen|relajarse||hat entspannt|58
 verletzen|herir||hat verletzt|58
-vermeiden|evitar||hat vermieden|58
 atmen|respirar||hat geatmet|58
 behaupten|afirmar||hat behauptet|59
-überzeugen|convencer||hat überzeugt|59
-zu·stimmen|estar de acuerdo||hat zugestimmt|59
 widersprechen|contradecir|widersprich|hat widersprochen|59
 ab·lehnen|rechazar||hat abgelehnt|59
-vor·schlagen|proponer|schläg|hat vorgeschlagen|59
 begründen|justificar||hat begründet|59
-verbrauchen|consumir||hat verbraucht|59
 verzichten|renunciar||hat verzichtet|59
-verbieten|prohibir||hat verboten|59
 fordern|exigir||hat gefordert|59
 beschreiben|describir||hat beschrieben|60
 aus·sprechen|pronunciar|sprich|hat ausgesprochen|60
 zusammen·fassen|resumir||hat zusammengefasst|60
-teil·nehmen|participar|nimm|hat teilgenommen|60
 bedeuten|significar|bedeute,bedeutest,bedeutet,bedeuten,bedeutet,bedeuten|hat bedeutet|60
 übersetzen|traducir||hat übersetzt|60
-auf·geben|rendirse|gib|hat aufgegeben|60
 beherrschen|dominar||hat beherrscht|60
 `);
 ['Zuse', 'Konrad', 'Amerika', 'América'].forEach(n => Z.proper.add(n));
-Z.extraGloss = Object.assign(Z.extraGloss || {}, { denen: 'a los que, a quienes (relativo)', desto: 'más, tanto más (con je)', umso: 'más, tanto más (con je)' });
+Z.extraGloss = Object.assign(Z.extraGloss || {}, { anders: 'diferente', andere: 'otros, otras', jemanden: 'a alguien', zusammenarbeite: 'colaboro, trabajo (zusammenarbeiten)', friedlich: 'en paz', tolle: 'estupenda', arbeiter: 'trabajador', kuenstliche: 'artificial', intelligenz: 'inteligencia', letzten: 'último, pasado', telefon: 'teléfono', worden: 'sido (pasiva)', dieser: 'este, esta', deutschen: 'alemán', hiess: 'se llamaba (heißen)', kostenlos: 'gratis', auszuschalten: 'apagar (ausschalten + zu)', wichtigste: 'lo más importante', gesunde: 'sana', tief: 'hondo, profundo', je: 'cuanto (más)', wichtiger: 'más importante', gruendlich: 'a fondo', alkohol: 'alcohol', weniger: 'menos', ernaehrt: 'alimenta (ernähren)', seltener: 'con menos frecuencia', laenger: 'más tiempo', mueder: 'más cansado', heisser: 'más caliente', starke: 'fuertes', praktisch: 'práctico', seinem: 'su (dativo)', pausen: 'descansos', grosser: 'gran', herrn: 'señor (acusativo y dativo)', meines: 'de mi (genitivo)', besseren: 'mejor', reaktion: 'reacción', recht: 'razón (recht haben)', daran: 'de ello, en ello', diesen: 'este (acusativo)', benutzen: 'usar', schriftliche: 'escrita', muendliche: 'oral', fuenfzehn: 'quince', sicherer: 'más seguro', geehrte: 'estimados', damen: 'señoras', herren: 'señores', freundlichen: 'amables', gruessen: 'saludos (dativo)', gedicht: 'poema', denen: 'a los que, a quienes (relativo)', desto: 'más, tanto más (con je)', umso: 'más, tanto más (con je)' });
