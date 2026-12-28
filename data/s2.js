@@ -159,7 +159,7 @@ Das ist ___ die Lehrerin.|nicht|keine/kein|Esa no es la profesora.|El sustantivo
 dlg: { title: 'El piso nuevo', lines: `
 Anna|Das ist die *Küche*. Sie ist sehr klein.|Esta es la cocina. Es muy pequeña.
 Lukas|Wo ist das *Sofa*?|¿Dónde está el sofá?
-Anna|Ich habe *kein* Sofa und auch keine Stühle.|No tengo sofá y tampoco sillas.
+Anna|Ich habe *kein* Sofa. Stühle habe ich auch nicht.|No tengo sofá. Sillas tampoco tengo.
 Lukas|Brauchst du *eine* Lampe? Ich habe zwei.|¿Necesitas una lámpara? Yo tengo dos.
 Anna|Ja, gern! Lampen sind hier *teuer*.|¡Sí, con gusto! Las lámparas son caras aquí.
 Lukas|Und ist die Wohnung *billig*?|¿Y el piso es barato?
@@ -407,7 +407,7 @@ Paul und ___ Mutter sind hier.|seine|ihre/sein|Paul y su madre están aquí.|El 
 Anna und ___ Vater sind hier.|ihr|sein/ihre|Anna y su padre están aquí.|La dueña es Anna (ella): ihr. «Vater» es masculino: sin -e.
 Marie sucht ___ Tasche.|ihre|seine/ihr|Marie busca su bolso.|De ella: ihr-. «Tasche» es femenino: ihre.
 Lukas und Anna sind da. Das ist ___ Hund.|ihr|sein/ihre|Lukas y Anna están ahí. Este es su perro.|De ellos: ihr. «Hund» es masculino, así que no lleva -e.
-Das ist ___ Auto. (Anna)|Annas|Anna/Anna's|Es el coche de Anna.|El nombre del dueño lleva una -s pegada, sin apóstrofo.`,
+Das ist ___ Auto. (Anna)|Annas|Anna/von Anna|Es el coche de Anna.|El nombre del dueño lleva una -s pegada, sin apóstrofo.`,
 dlg: { title: '¿De quién es el perro?', lines: `
 Lukas|Ist das *dein* Hund, Marie?|¿Es tu perro, Marie?
 Marie|Nein, das ist der Hund von *meiner* Tante.|No, es el perro de mi tía.

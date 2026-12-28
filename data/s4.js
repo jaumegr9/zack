@@ -324,7 +324,7 @@ Machst du die Tür ___?|zu|auf/aus|¿Cierras la puerta?|zumachen es cerrar; aufm
 Ich muss früh ___.|aufstehen|stehe auf/stehen auf|Tengo que levantarme temprano.|Con un verbo modal, el separable va entero al final.
 Kannst du mich ___?|abholen|holen ab/holst ab|¿Puedes recogerme?|Con können, infinitivo entero: abholen.
 Lukas ___ heute sein Zimmer auf.|räumt|aufräumt/räumen|Lukas ordena hoy su habitación.|Aquí no hay modal, así que el verbo se separa: räumt … auf.
-Ich ___ mit Karte. (bezahlen)|bezahle|zahle be/be zahle|Pago con tarjeta.|El prefijo be- no se separa nunca.
+Ich ___ mit Karte. (bezahlen)|bezahle|zahle be/bezahlt|Pago con tarjeta.|El prefijo be- no se separa nunca.
 Wollt ihr ___?|mitkommen|kommt mit/kommen mit|¿Queréis venir también?|Con wollen, el separable va entero al final.`,
 dlg: { title: 'Lunes por la mañana', lines: `
 Anna|Lukas, es ist acht! *Stehst* du nicht auf?|¡Lukas, son las ocho! ¿No te levantas?

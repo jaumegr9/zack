@@ -200,7 +200,7 @@ weinen||llorar|Das Baby weint die ganze Nacht.|El bebé llora toda la noche.
 enttäuscht||decepcionado / decepcionada|Ich bin ein bisschen enttäuscht.|Estoy un poco {decepcionado/decepcionada}.
 überrascht||sorprendido / sorprendida|Wir waren alle überrascht.|Todos {estábamos sorprendidos/nos sorprendimos/nos quedamos sorprendidos}.
 lächeln||sonreír|Sie lächelt immer.|[Ella] siempre sonríe. // [Ella] siempre está sonriendo.
-die Freude|Freuden|la alegría|Das war eine große Freude.|{Eso/Esto} fue una gran alegría. // Fue una gran alegría.
+die Sorge|Sorgen|la preocupación|Ich mache mir Sorgen.|Estoy {preocupado/preocupada}. // Me preocupo.
 beeilen||darse prisa / apresurarse|Wir müssen uns beeilen!|¡{Tenemos que/Debemos} darnos prisa! // ¡Nos tenemos que dar prisa!
 beruhigen||calmar / tranquilizar / calmarse / tranquilizarse|Musik beruhigt mich.|La música me {calma/tranquiliza/relaja}.
 aufgeregt||emocionado (nervioso) / nervioso / emocionado / emocionada / nerviosa|Die Kinder sind sehr aufgeregt.|Los niños están muy {emocionados/nerviosos}.

@@ -86,7 +86,7 @@ Marie|Hast du *schon* den Koffer gepackt?|¿Ya has hecho la maleta?`, qs: `
 ¿Qué ha hecho Lukas el sábado?|Estudiar|Ir a una fiesta|Hacer la maleta
 ¿Adónde va a viajar Lukas?|A Viena|A Berlín|A Madrid` } });
 
-Z.unit({ id: 'u27', t: 'En el hotel', goal: 'Participios irregulares y vocabulario de hotel',
+Z.unit({ id: 'u27', t: 'En el hotel', goal: 'Cuenta qué has hecho en el hotel',
 cards: [
 { t: 'Participios en -en', b: `
 Muchos verbos muy usados acaban en **-en** y a veces cambian la vocal. Se aprenden de memoria, como «hecho» o «escrito»:
