@@ -28,28 +28,28 @@ words: `
 der Rat|Ratschläge|el consejo|Danke für den Rat!|¡Gracias por el consejo!
 raten||aconsejar / adivinar|Was rätst du mir?|¿Qué me aconsejas?
 an deiner Stelle||en tu lugar / yo que tú / yo en tu lugar|An deiner Stelle würde ich warten.|{En tu lugar/Yo en tu lugar/Yo que tú} esperaría. // Si fuera tú, esperaría. // Si yo fuera tú, esperaría.
-der Streit|-|la pelea / la discusión|Der Streit war schrecklich.|La {pelea/discusión} fue {horrible/terrible}.
-streiten||discutir / pelearse / pelear|Sie streiten zu oft.|[Ellos/Ellas] {discuten/se pelean} demasiado [a menudo]. // [Ellos/Ellas] {discuten/se pelean} {con demasiada frecuencia/demasiadas veces}.
-vertrauen||confiar (en alguien) / confiar / fiarse|Du kannst mir vertrauen.|Puedes confiar en mí. // {Te puedes/Puedes} fiar de mí. // Puedes fiarte de mí.
+der Konflikt|Konflikte|el conflicto|Der Konflikt ist noch nicht gelöst.|El conflicto {todavía/aún} no está {resuelto/solucionado}. // {Todavía/Aún} no se ha {resuelto/solucionado} el conflicto.
+zögern||dudar (vacilar) / vacilar|Warum zögerst du?|¿Por qué {dudas/vacilas}?
+zustimmen||estar de acuerdo / dar la razón / aprobar|Da kann ich dir nur zustimmen.|En eso {estoy de acuerdo/estoy totalmente de acuerdo/no puedo sino estar de acuerdo} contigo. // En eso te doy la razón.
 das Vertrauen|-|la confianza|Vertrauen ist wichtig.|La confianza es importante.
 unbedingt||sin falta / a toda costa / imprescindiblemente|Du solltest ihn unbedingt fragen.|Deberías preguntarle {sin falta/a toda costa}. // Tienes que preguntarle sin falta.
 die Situation|Situationen|la situación|Die Situation ist schwierig.|La situación es difícil.
 überlegen||pensar (reflexionar) / reflexionar / pensarse|Ich muss noch überlegen.|{Todavía/Aún} tengo que {pensar/pensarlo/pensármelo/reflexionar}. // {Todavía/Aún} {lo tengo/me lo tengo} que pensar.
 ausprobieren||probar (experimentar) / probar|Ich würde das gern ausprobieren.|Me gustaría {probarlo/probar eso/probar esto}.
-das Geheimnis|Geheimnisse|el secreto|Das ist ein Geheimnis.|{Es/Eso es/Esto es} un secreto.
+die Gefahr|Gefahren|el peligro|Wir sind nicht in Gefahr.|No estamos en peligro. // No corremos peligro.
 verraten||revelar (un secreto) / revelar / traicionar / chivarse|Verrate es bitte nicht!|¡No lo {reveles/cuentes/digas}, por favor! // Por favor, ¡no lo {reveles/cuentes/digas}!
-lügen||mentir|Er lügt nie.|[Él] nunca miente. // [Él] no miente nunca.
-die Lüge|Lügen|la mentira|Das war eine Lüge!|¡{Eso/Esto/Aquello} {era/fue/ha sido} [una] mentira!
+warnen||advertir / avisar (de un peligro)|Ich habe dich gewarnt!|¡Te {he avisado/avisé/he advertido/advertí/lo advertí/lo avisé/lo he advertido/lo he avisado}!
+die Warnung|Warnungen|la advertencia / el aviso|Das ist meine letzte Warnung!|¡{Es/Esta es/Este es/Esa es} mi {última advertencia/último aviso}!
 reagieren||reaccionar|Wie würdest du reagieren?|¿Cómo reaccionarías?
-versprechen||prometer|Ich verspreche es dir.|Te lo prometo.
+akzeptieren||aceptar|Ich kann das nicht akzeptieren.|No puedo aceptar {eso/esto}. // No {puedo aceptarlo/lo puedo aceptar}.
 das Versprechen|Versprechen|la promesa|Ein Versprechen ist ein Versprechen.|Una promesa es una promesa. // Lo prometido es deuda.
-die Beziehung|Beziehungen|la relación|Ihre Beziehung ist sehr gut.|Su relación es muy buena. // Tienen muy buena relación. // Tienen una relación muy buena.
+das Verhalten|-|el comportamiento / la conducta|Sein Verhalten war nicht richtig.|Su comportamiento no {fue/era} correcto. // Su conducta no {fue/era} correcta.
 die Geduld|-|la paciencia|Ich hätte keine Geduld.|Yo no tendría paciencia.
 vernünftig||razonable / sensato / sensata|Sei bitte vernünftig!|¡Sé {razonable/sensato/sensata}, por favor! // Por favor, ¡sé {razonable/sensato/sensata}!
-verzeihen||perdonar|Kannst du mir verzeihen?|¿{Me puedes perdonar/Puedes perdonarme/Me perdonas}?
-die Chance|Chancen|la oportunidad / la ocasión / la posibilidad|Gib ihm eine Chance!|¡Dale una oportunidad!
-reich||rico / rica (con dinero) / rico / rica|Wenn ich reich wäre, würde ich reisen.|Si {fuera/fuese} {rico/rica}, viajaría. // Viajaría si {fuera/fuese} {rico/rica}.
-peinlich||embarazoso / vergonzoso / embarazosa / vergonzosa|Das wäre mir peinlich.|{Eso/Esto} me daría {vergüenza/corte}. // Me daría {vergüenza/corte}.`,
+verhindern||impedir / evitar (que pase)|Wir könnten den Streit verhindern.|Podríamos {evitar/impedir} la {pelea/discusión}.
+die Alternative|Alternativen|la alternativa|Gibt es eine Alternative?|¿Hay [una/alguna] alternativa?
+realistisch||realista|Dein Plan ist nicht realistisch.|Tu plan no es realista.
+riskant||arriesgado / arriesgada|Das wäre zu riskant.|{Eso/Esto} sería demasiado arriesgado. // Sería demasiado arriesgado.`,
 sents: `
 Was würdest du an meiner Stelle machen?|¿Qué harías [tú] en mi lugar? // ¿Tú qué harías en mi lugar?
 Ich würde mit ihr sprechen.|[Yo] hablaría con ella.
@@ -122,10 +122,10 @@ damit||para que / con ello|Ich helfe dir, damit du schneller fertig bist.|Te ayu
 notwendig||necesario / necesaria|Ist das wirklich notwendig?|¿{Es eso/Eso es/Es} {realmente/de verdad} necesario? // ¿De verdad es necesario [eso]?
 der Arbeitsplatz|Arbeitsplätze|el puesto de trabajo / el lugar de trabajo|Er hat seinen Arbeitsplatz verloren.|[Él] {ha perdido/perdió} su {puesto de trabajo/trabajo/empleo}. // [Él] {ha perdido/perdió} el {puesto de trabajo/trabajo/empleo}.
 das Team|Teams|el equipo|Wir arbeiten gern im Team.|Nos gusta trabajar en equipo.
-die Karriere|Karrieren|la carrera (profesional)|Sie will Karriere machen.|[Ella] quiere hacer carrera.
+die Weiterbildung|Weiterbildungen|la formación continua / el curso de formación|Die Firma bezahlt meine Weiterbildung.|La empresa {paga mi/me paga la} formación continua. // La empresa me paga el curso de formación.
 die Gelegenheit|Gelegenheiten|la ocasión / la oportunidad|Das ist eine gute Gelegenheit.|{Es/Esta es/Esa es/Eso es} una buena {ocasión/oportunidad}.
 die Kenntnisse|pl|los conocimientos|Meine Kenntnisse sind noch nicht genug.|Mis conocimientos {todavía/aún} no son suficientes.
-gründen||fundar / crear (una empresa) / crear|Anna will eine Firma gründen.|Anna quiere {fundar/crear/montar} una empresa.
+leiten||dirigir / liderar|Sie leitet ein großes Team.|[Ella] {dirige/lidera} un {equipo grande/gran equipo}.
 beschließen||decidir (tomar una resolución) / decidir / acordar|Wir haben beschlossen, zu warten. // Wir haben beschlossen zu warten.|{Hemos decidido/Decidimos} esperar.
 die Absicht|Absichten|la intención|Das war nicht meine Absicht.|{Esa/Eso/Esta} no {era/fue} mi intención. // No {era/fue} mi intención.
 die Voraussetzung|Voraussetzungen|el requisito / la condición|Deutsch ist eine Voraussetzung.|El alemán es {un requisito/una condición}.`,
@@ -209,8 +209,8 @@ das Recht|Rechte|el derecho|Wir haben das Recht, zu wählen. // Wir haben das Re
 die Pflicht|Pflichten|la obligación / el deber|Rechte und Pflichten gehören zusammen.|{Los derechos/Derechos} y {las obligaciones/los deberes/obligaciones/deberes} van {juntos/unidos/de la mano}.
 die Freiheit|Freiheiten|la libertad|Freiheit ist nicht selbstverständlich.|La libertad no {es algo evidente/se puede dar por hecha/es algo obvio/es evidente/está garantizada}.
 der Frieden|-|la paz|Alle hoffen auf Frieden.|Todos esperan la paz. // Todos {tienen esperanza en/confían en} la paz. // Todo el mundo espera la paz.
-der Krieg|Kriege|la guerra|Der Krieg hat lange gedauert.|La guerra {ha durado/duró} mucho [tiempo].
-kämpfen||luchar / pelear|Sie kämpfen für ihre Rechte.|[Ellos/Ellas] luchan por sus derechos.
+die Demokratie|Demokratien|la democracia|Wir leben in einer Demokratie.|Vivimos en una democracia.
+beschweren||quejarse|Er beschwert sich über alles.|[Él] se queja {de/por} todo.
 protestieren||protestar|Die Leute protestieren gegen das Gesetz.|La gente protesta contra la ley.
 die Demonstration|Demonstrationen|la manifestación|Warst du auf der Demonstration?|¿{Estuviste/Has estado/Estabas} en la manifestación?
 der Bürger|Bürger|el ciudadano|Die Bürger warten auf eine Antwort.|Los ciudadanos esperan una respuesta.
@@ -274,7 +274,7 @@ La alternativa más sencilla es **man** (se, uno):
 ! No confundas: **wird** + infinitivo es futuro (er wird bauen, construirá) y **wird** + participio es pasiva (es wird gebaut, se construye).` }],
 words: `
 die Mülltonne|Mülltonnen|el cubo de basura / el contenedor (de basura) / el cubo de la basura|Die Mülltonne ist schon voll.|El {cubo de basura/cubo de la basura/contenedor} ya está lleno.
-trennen||separar|Wir trennen den Müll zu Hause.|{Separamos/En casa separamos} la basura [en casa]. // Reciclamos en casa.
+vermeiden||evitar|Wir sollten Plastik vermeiden.|Deberíamos evitar el plástico.
 das Plastik|-|el plástico|Wir verbrauchen zu viel Plastik.|{Consumimos/Gastamos/Usamos} demasiado plástico.
 das Papier|Papiere|el papel|Das Papier kommt in die blaue Tonne.|El papel va {al contenedor/al cubo} azul. // El papel se tira al contenedor azul.
 recyceln||reciclar|Papier wird oft recycelt.|El papel se recicla {a menudo/muchas veces/con frecuencia}. // {A menudo/Muchas veces} se recicla el papel.
@@ -293,7 +293,7 @@ der Baum|Bäume|el árbol|Der Baum ist hundert Jahre alt.|El árbol tiene cien a
 pflanzen||plantar|Wir wollen einen Baum pflanzen.|Queremos plantar un árbol.
 der Klimawandel|-|el cambio climático|Der Klimawandel ist ein großes Problem.|El cambio climático es un {gran problema/problema grande/problema muy grande}.
 zerstören||destruir|Der Wald darf nicht zerstört werden.|El bosque no {se puede destruir/se debe destruir/debe ser destruido/puede ser destruido}. // No {se puede/se debe} destruir el bosque.
-retten||salvar / rescatar|Können wir die Erde noch retten?|¿{Todavía/Aún} podemos salvar {la Tierra/el planeta}? // ¿Podemos salvar {todavía/aún} {la Tierra/el planeta}?
+reduzieren||reducir|Man muss den Müll reduzieren.|{Hay que/Se tiene que/Se debe} reducir la basura.
 verbieten||prohibir|Hier sind Autos verboten.|Aquí {están prohibidos los/se prohíben los/no se permiten} coches. // Los coches están prohibidos aquí.
 umweltfreundlich||ecológico / ecológica / respetuoso con el medio ambiente|Der Zug ist umweltfreundlich.|El tren es {ecológico/respetuoso con el medio ambiente}.
 der Verkehr|-|el tráfico / la circulación|Der Verkehr macht die Stadt laut.|El tráfico hace {ruidosa la ciudad/la ciudad ruidosa/que la ciudad sea ruidosa}.
@@ -361,11 +361,11 @@ der Vorschlag|Vorschläge|la propuesta / la sugerencia|Ich habe einen Vorschlag.
 vorschlagen||proponer / sugerir|Was schlägst du vor?|¿Qué {propones/sugieres}?
 das Projekt|Projekte|el proyecto|Das Projekt beginnt im Mai.|El proyecto {empieza/comienza} en mayo.
 die Organisation|Organisationen|la organización|Die Organisation hilft armen Kindern.|La organización ayuda a niños pobres. // La organización ayuda a los niños pobres.
-unterstützen||apoyar / ayudar (apoyar) / respaldar|Wir unterstützen das Projekt.|Apoyamos el proyecto. // {Respaldamos/Ayudamos} el proyecto.
+fördern||fomentar / promover / impulsar|Die Stadt fördert das Projekt.|{La ciudad/El ayuntamiento} {fomenta/promueve/impulsa/apoya} el proyecto.
 die Unterstützung|-|el apoyo / la ayuda|Vielen Dank für Ihre Unterstützung!|¡Muchas gracias por su {apoyo/ayuda}!
 spenden||donar / hacer un donativo|Viele Leute spenden Geld.|Mucha gente dona dinero. // Muchas personas donan dinero.
 die Spende|Spenden|la donación / el donativo|Jede Spende ist wichtig.|Cada {donación/donativo} es importante. // Toda donación es importante.
-arm||pobre|Er war arm, aber glücklich.|[Él] era pobre, pero feliz.
+global||global / mundial|Das Problem ist global.|El problema es {global/mundial}.
 die Armut|-|la pobreza|Wir kämpfen gegen die Armut.|Luchamos contra la pobreza.
 gerecht||justo / justa|Das ist nicht gerecht!|¡{Eso/Esto} no es justo! // ¡No es justo!
 ungerecht||injusto / injusta|Ich finde das sehr ungerecht.|{Eso/Esto} me parece muy injusto. // Me parece muy injusto. // Lo encuentro muy injusto.
@@ -419,20 +419,24 @@ Paul|Du hast mich *überzeugt*. Wann beginnen wir?|Me has convencido. ¿Cuándo 
 ¿Para qué es el dinero?|Para familias pobres|Para el instituto|Para comprar móviles` } });
 
 Z.addVerbs(`
+zögern|dudar, vacilar||hat gezögert|46
+zu·stimmen|estar de acuerdo||hat zugestimmt|46
+warnen|advertir||hat gewarnt|46
+akzeptieren|aceptar||hat akzeptiert|46
+verhindern|impedir||hat verhindert|46
+leiten|dirigir||hat geleitet|47
+beschweren|quejarse||hat beschwert|48
+vermeiden|evitar||hat vermieden|49
+reduzieren|reducir||hat reduziert|49
+fördern|fomentar||hat gefördert|50
 raten|aconsejar|rät|hat geraten|46
-streiten|discutir, pelearse||hat gestritten|46
-vertrauen|confiar||hat vertraut|46
 überlegen|reflexionar||hat überlegt|46
 aus·probieren|probar||hat ausprobiert|46
 verraten|revelar|verrät|hat verraten|46
-lügen|mentir||hat gelogen|46
 reagieren|reaccionar||hat reagiert|46
-versprechen|prometer|versprich|hat versprochen|46
-verzeihen|perdonar||hat verziehen|46
 vor·haben|tener previsto|habe,hast,hat,haben,habt,haben|hat vorgehabt|47
 sparen|ahorrar||hat gespart|47
 an·melden|inscribir||hat angemeldet|47
-gründen|fundar||hat gegründet|47
 beschließen|decidir||hat beschlossen|47
 teil·nehmen|participar|nimm|hat teilgenommen|48
 kümmern|ocuparse||hat gekümmert|48
@@ -440,9 +444,7 @@ achten|prestar atención||hat geachtet|48
 bitten|pedir||hat gebeten|48
 ab·hängen|depender||hat abgehangen|48
 wählen|votar, elegir||hat gewählt|48
-kämpfen|luchar||hat gekämpft|48
 protestieren|protestar||hat protestiert|48
-trennen|separar||hat getrennt|49
 recyceln|reciclar||hat recycelt|49
 weg·werfen|tirar (a la basura)|wirf|hat weggeworfen|49
 sammeln|recoger, coleccionar||hat gesammelt|49
@@ -452,11 +454,9 @@ verschmutzen|contaminar||hat verschmutzt|49
 her·stellen|fabricar||hat hergestellt|49
 pflanzen|plantar||hat gepflanzt|49
 zerstören|destruir||hat zerstört|49
-retten|salvar||hat gerettet|49
 verbieten|prohibir||hat verboten|49
 bauen|construir||hat gebaut|49
 vor·schlagen|proponer|schläg|hat vorgeschlagen|50
-unterstützen|apoyar||hat unterstützt|50
 spenden|donar||hat gespendet|50
 lösen|resolver||hat gelöst|50
 entwickeln|desarrollar||hat entwickelt|50

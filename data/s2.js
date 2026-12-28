@@ -159,7 +159,7 @@ Das ist ___ die Lehrerin.|nicht|keine/kein|Esa no es la profesora.|El sustantivo
 dlg: { title: 'El piso nuevo', lines: `
 Anna|Das ist die *Küche*. Sie ist sehr klein.|Esta es la cocina. Es muy pequeña.
 Lukas|Wo ist das *Sofa*?|¿Dónde está el sofá?
-Anna|Ich habe *kein* Sofa und auch keine Stühle.|No tengo sofá y tampoco sillas.
+Anna|Ich habe *kein* Sofa. Stühle habe ich auch nicht.|No tengo sofá. Sillas tampoco tengo.
 Lukas|Brauchst du *eine* Lampe? Ich habe zwei.|¿Necesitas una lámpara? Yo tengo dos.
 Anna|Ja, gern! Lampen sind hier *teuer*.|¡Sí, con gusto! Las lámparas son caras aquí.
 Lukas|Und ist die Wohnung *billig*?|¿Y el piso es barato?
