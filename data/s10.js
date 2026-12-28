@@ -110,7 +110,7 @@ der Student|Studenten|el estudiante (universitario) / el estudiante / el univers
 die Studentin|Studentinnen|la estudiante (universitaria) / la estudiante / la universitaria|Die Studentin kommt aus Wien.|La {estudiante/universitaria} es de Viena. // La {estudiante/universitaria} viene de Viena.
 die Vorlesung|Vorlesungen|la clase (magistral, en la universidad) / la clase magistral|Die Vorlesung beginnt um neun.|La clase {empieza/comienza} a las nueve. // La clase magistral {empieza/comienza} a las nueve.
 der Professor|Professoren|el catedrático / el profesor (de universidad)|Der Professor erklärt alles sehr gut.|El {profesor/catedrático} {lo explica todo/explica todo} muy bien.
-das Stipendium|Stipendien|la beca|Sie hat ein Stipendium bekommen.|[Ella] {ha recibido/recibió/ha conseguido/consiguió} una beca. // [A ella] le {han dado/dieron/han concedido/concedieron} una beca.
+das Stipendium|Stipendien|la beca|Sie hat ein Stipendium bekommen.|{Ella/} {ha recibido/recibió/ha conseguido/consiguió} una beca. // [A ella] le {han dado/dieron/han concedido/concedieron} una beca.
 sparen||ahorrar|Ich spare Geld für die Reise.|Ahorro [dinero] para el viaje.
 die Ausbildung|Ausbildungen|la formación (profesional) / la formación|Lukas macht eine Ausbildung.|Lukas {hace/está haciendo} una formación profesional. // Lukas hace una formación. // Lukas {hace/estudia} FP. // Lukas hace un ciclo formativo.
 der Abschluss|Abschlüsse|el título (de estudios) / el título / la titulación|Ohne Abschluss ist es schwierig.|Sin [un] título es difícil. // Sin titulación es difícil.
@@ -120,22 +120,22 @@ die Anmeldung|Anmeldungen|la inscripción / la matrícula|Die Anmeldung ist onli
 die Frist|Fristen|el plazo / la fecha límite|Die Frist endet am Freitag.|El plazo {termina/acaba} el viernes. // La fecha límite es el viernes.
 damit||para que / con ello|Ich helfe dir, damit du schneller fertig bist.|Te ayudo para que {termines/acabes} {antes/más rápido}.
 notwendig||necesario / necesaria|Ist das wirklich notwendig?|¿{Es eso/Eso es/Es} {realmente/de verdad} necesario? // ¿De verdad es necesario [eso]?
-der Arbeitsplatz|Arbeitsplätze|el puesto de trabajo / el lugar de trabajo|Er hat seinen Arbeitsplatz verloren.|[Él] {ha perdido/perdió} su {puesto de trabajo/trabajo/empleo}. // [Él] {ha perdido/perdió} el {puesto de trabajo/trabajo/empleo}.
+der Arbeitsplatz|Arbeitsplätze|el puesto de trabajo / el lugar de trabajo|Er hat seinen Arbeitsplatz verloren.|{Él/} {ha perdido/perdió} su {puesto de trabajo/trabajo/empleo}. // [Él] {ha perdido/perdió} el {puesto de trabajo/trabajo/empleo}.
 das Team|Teams|el equipo|Wir arbeiten gern im Team.|Nos gusta trabajar en equipo.
 die Weiterbildung|Weiterbildungen|la formación continua / el curso de formación|Die Firma bezahlt meine Weiterbildung.|La empresa {paga mi/me paga la} formación continua. // La empresa me paga el curso de formación.
 die Gelegenheit|Gelegenheiten|la ocasión / la oportunidad|Das ist eine gute Gelegenheit.|{Es/Esta es/Esa es/Eso es} una buena {ocasión/oportunidad}.
 die Kenntnisse|pl|los conocimientos|Meine Kenntnisse sind noch nicht genug.|Mis conocimientos {todavía/aún} no son suficientes.
-leiten||dirigir / liderar|Sie leitet ein großes Team.|[Ella] {dirige/lidera} un {equipo grande/gran equipo}.
+leiten||dirigir / liderar|Sie leitet ein großes Team.|{Ella/} {dirige/lidera} un {equipo grande/gran equipo}.
 beschließen||decidir (tomar una resolución) / decidir / acordar|Wir haben beschlossen, zu warten.|{Hemos decidido/Decidimos} esperar.
 die Absicht|Absichten|la intención|Das war nicht meine Absicht.|{Esa/Eso/Esta} no {era/fue} mi intención. // No {era/fue} mi intención.
 die Voraussetzung|Voraussetzungen|el requisito / la condición|Deutsch ist eine Voraussetzung.|El alemán es {un requisito/una condición}.`,
 sents: `
 Ich habe keine Lust, heute zu lernen.|No tengo ganas de {estudiar/aprender} hoy. // Hoy no tengo ganas de {estudiar/aprender}.
-Sie lernt Deutsch, um in Berlin zu arbeiten.|[Ella] {aprende/estudia} alemán para trabajar en Berlín.
+Sie lernt Deutsch, um in Berlin zu arbeiten.|{Ella/} {aprende/estudia} alemán para trabajar en Berlín.
 Es ist wichtig, sich rechtzeitig anzumelden.|Es importante {inscribirse/matricularse/apuntarse} a tiempo.|«rechtzeitig» es «a tiempo». En los separables, «zu» va en medio.
 Hast du vor, im Ausland zu studieren?|¿{Tienes previsto/Piensas/Tienes planeado/Tienes pensado/Tienes intención de} estudiar en el extranjero?
 Wir sparen, um eine Wohnung zu mieten.|{Ahorramos/Estamos ahorrando} para alquilar un piso.
-Er ist gegangen, ohne etwas zu sagen.|[Él] se {ha ido/fue/marchó/ha marchado} sin decir nada.|En español usamos «nada», pero el alemán pone «etwas» (algo) tras «ohne».
+Er ist gegangen, ohne etwas zu sagen.|{Él/} se {ha ido/fue/marchó/ha marchado} sin decir nada.|En español usamos «nada», pero el alemán pone «etwas» (algo) tras «ohne».
 Es ist nicht leicht, ein Stipendium zu bekommen.|No es fácil {conseguir/obtener/recibir} una beca.
 Ich habe vergessen, die Anmeldung zu schicken.|{He olvidado/Olvidé/Se me ha olvidado/Se me olvidó} {enviar/mandar} la {inscripción/matrícula}. // {Me he olvidado/Me olvidé} de {enviar/mandar} la {inscripción/matrícula}.
 Meine Eltern arbeiten viel, damit ich studieren kann.|Mis padres trabajan mucho para que [yo] pueda estudiar.
@@ -210,7 +210,7 @@ die Pflicht|Pflichten|la obligación / el deber|Rechte und Pflichten gehören zu
 die Freiheit|Freiheiten|la libertad|Freiheit ist nicht selbstverständlich.|La libertad no {es algo evidente/se puede dar por hecha/es algo obvio/es evidente/está garantizada}.
 der Frieden|-|la paz|Alle hoffen auf Frieden.|Todos esperan la paz. // Todos {tienen esperanza en/confían en} la paz. // Todo el mundo espera la paz.
 die Demokratie|Demokratien|la democracia|Wir leben in einer Demokratie.|Vivimos en una democracia.
-beschweren||quejarse|Er beschwert sich über alles.|[Él] se queja {de/por} todo.
+beschweren||quejarse|Er beschwert sich über alles.|{Él/} se queja {de/por} todo.
 protestieren||protestar|Die Leute protestieren gegen das Gesetz.|La gente protesta contra la ley.
 die Demonstration|Demonstrationen|la manifestación|Warst du auf der Demonstration?|¿{Estuviste/Has estado/Estabas} en la manifestación?
 der Bürger|Bürger|el ciudadano|Die Bürger warten auf eine Antwort.|Los ciudadanos esperan una respuesta.
@@ -226,7 +226,7 @@ Woran denkst du gerade?|¿En qué piensas [ahora/ahora mismo]? // ¿En qué est�
 An wen hast du gedacht?|¿En quién {has pensado/pensaste/pensabas}?
 Wir sprechen in der Klasse über Politik.|En clase hablamos {de/sobre} política. // Hablamos {de/sobre} política en clase.
 Er interessiert sich nicht dafür.|[A él] {eso no le interesa/no le interesa eso/no le interesa}. // [Él] no se interesa por eso.
-Sie freuen sich auf die Ferien.|[Ellos/Ellas] {tienen ganas de que lleguen las/esperan con ilusión las/tienen ganas de} vacaciones. // Les {hacen ilusión/hacen mucha ilusión} las vacaciones.|«sich freuen auf» mira al futuro; «sich freuen über», a algo que ya ha pasado.
+Sie freuen sich auf die Ferien.|{Ellos/Ellas/} {tienen ganas de que lleguen las/esperan con ilusión las/tienen ganas de} vacaciones. // Les {hacen ilusión/hacen mucha ilusión} las vacaciones.|«sich freuen auf» mira al futuro; «sich freuen über», a algo que ya ha pasado.
 Frauen haben lange für dieses Recht gekämpft.|Las mujeres {han luchado/lucharon} {mucho tiempo/durante mucho tiempo} por este derecho.`,
 drills: `
 Ich warte ___ den Zug.|auf|an/für|Espero el tren.|«esperar» lleva preposición en alemán: warten auf.
@@ -376,7 +376,7 @@ der Vorteil|Vorteile|la ventaja|Das hat viele Vorteile.|{Eso/Esto} tiene muchas 
 der Nachteil|Nachteile|la desventaja / el inconveniente|Der Plan hat auch Nachteile.|El plan también tiene {desventajas/inconvenientes}.
 die Herausforderung|Herausforderungen|el desafío / el reto|Das ist eine große Herausforderung.|{Es/Eso es/Esto es/Este es/Ese es} un gran {desafío/reto}.
 lösen||resolver / solucionar|Wie können wir das Problem lösen?|¿Cómo podemos {resolver/solucionar} el problema?
-entwickeln||desarrollar|Sie entwickeln eine neue App.|[Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una nueva {aplicación/app}. // [Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una {aplicación/app} nueva.
+entwickeln||desarrollar|Sie entwickeln eine neue App.|{Ellos/Ellas/Ustedes/} {desarrollan/están desarrollando} una nueva {aplicación/app}. // [Ellos/Ellas/Ustedes] {desarrollan/están desarrollando} una {aplicación/app} nueva.
 die Entwicklung|Entwicklungen|el desarrollo / la evolución|Die Entwicklung geht sehr schnell.|El desarrollo {va/avanza/es} muy {rápido/deprisa}. // La evolución {va/avanza/es} muy {rápido/rápida/deprisa}.
 die Forschung|Forschungen|la investigación (científica) / la investigación|Die Forschung braucht mehr Geld.|La investigación necesita más dinero.
 überzeugen||convencer|Du hast mich überzeugt.|Me {has convencido/convenciste}.
@@ -388,7 +388,7 @@ Wir könnten Geld für die Organisation sammeln.|Podríamos {recoger/recaudar/re
 Man sollte mehr für die Bildung tun.|{Se debería/Habría que/Deberíamos} hacer más por la educación. // Debería hacerse más por la educación.
 Wenn alle helfen würden, wäre die Welt gerechter. // Die Welt wäre gerechter, wenn alle helfen würden.|Si todos {ayudaran/ayudasen}, el mundo sería más justo. // El mundo sería más justo si todos {ayudaran/ayudasen}. // Si {todo el mundo ayudara/todo el mundo ayudase}, el mundo sería más justo.
 Einerseits ist es teuer, andererseits ist es sinnvoll.|Por un lado es caro, {por otro/por otro lado/por el otro} {es útil/tiene sentido/es razonable/es sensato}.
-Er spendet nicht nur Geld, sondern auch Kleidung.|[Él] no solo dona dinero, sino también ropa. // [Él] dona no solo dinero, sino también ropa.
+Er spendet nicht nur Geld, sondern auch Kleidung.|{Él/} no solo dona dinero, sino también ropa. // [Él] dona no solo dinero, sino también ropa.
 Ich habe weder Zeit noch Geld.|No tengo ni tiempo ni dinero. // No tengo tiempo ni dinero.
 Entweder kommst du mit, oder du bleibst hier.|O vienes {conmigo/con nosotros}, o te quedas aquí. // O vienes, o te quedas aquí. // O te vienes, o te quedas aquí.
 Dein Vorschlag hat mich überzeugt.|Tu {propuesta/sugerencia} me {ha convencido/convenció}.

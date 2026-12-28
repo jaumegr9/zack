@@ -105,8 +105,8 @@ Para decir de dónde eres se usa **kommen aus** (venir de) o **sein aus**.
 Las terminaciones: ich komm**e**, du komm**st**, er/sie komm**t**, wir komm**en**, ihr komm**t**, sie komm**en**.
 ! Los idiomas y los países van siempre con mayúscula: **Deutsch**, **Spanisch**, **Spanien**.` }],
 words: `
-er||él|Er ist aus Berlin.|[Él] es de Berlín.
-sie||ella / ellos / ellas|Sie ist Lehrerin.|[Ella] es profesora.
+er||él|Er ist aus Berlin.|{Él/} es de Berlín.
+sie||ella / ellos / ellas|Sie ist Lehrerin.|{Ella/} es profesora.
 wir||nosotros / nosotras|Wir sind hier.|Estamos aquí.
 ihr||vosotros / vosotras|Seid ihr müde?|¿Estáis {cansados/cansadas}?
 Sie||usted / ustedes|Sind Sie Frau Weber?|¿Es usted la señora Weber?
@@ -125,8 +125,8 @@ Spanisch||español (idioma) / español / castellano|Wir sprechen Spanisch.|Habla
 Katalanisch||catalán (idioma) / catalán|Ich spreche auch Katalanisch.|También hablo catalán. // Hablo también catalán. // Yo también hablo catalán.
 sprechen||hablar|Sprichst du Deutsch?|¿Hablas alemán?
 ein bisschen||un poco / un poquito|Ich bin ein bisschen müde.|Estoy un poco {cansado/cansada}.
-in||en|Er ist in Berlin.|[Él] está en Berlín.
-der Freund|Freunde|el amigo / el novio|Er ist ein Freund.|[Él] es un amigo.
+in||en|Er ist in Berlin.|{Él/} está en Berlín.
+der Freund|Freunde|el amigo / el novio|Er ist ein Freund.|{Él/} es un amigo.
 die Freundin|Freundinnen|la amiga / la novia|Das ist Marie, eine Freundin.|{Esta/Esa} es Marie, una amiga.
 die Frau|Frauen|la mujer / la señora|Die Frau heißt Marie.|La mujer se llama Marie.
 der Mann|Männer|el hombre / el marido|Wer ist der Mann?|¿Quién es el hombre?
@@ -134,13 +134,13 @@ nicht||no (negación) / no|Ich bin nicht müde.|No estoy {cansado/cansada}.`,
 sents: `
 Woher kommt ihr?|¿De dónde {sois/venís}?
 Wir kommen aus Spanien.|{Somos/Venimos} de España.
-Sie sind aus Österreich.|[Ellos/Ellas] son de Austria.
+Sie sind aus Österreich.|{Ellos/Ellas/} son de Austria.
 Das ist Anna. Sie ist aus Berlin.|{Esta/Esa} es Anna. [Ella] es de Berlín.
-Er kommt nicht aus Deutschland.|[Él] no {es/viene} de Alemania.|«nicht» va detrás del verbo, al revés que nuestro «no».
+Er kommt nicht aus Deutschland.|{Él/} no {es/viene} de Alemania.|«nicht» va detrás del verbo, al revés que nuestro «no».
 Ich spreche Spanisch und Katalanisch.|Hablo {español/castellano} y catalán.
 Sprechen Sie Deutsch?|¿Habla usted alemán? // ¿Hablan ustedes alemán? // ¿Habla alemán? // ¿Hablan alemán?
 Wer ist die Frau?|¿Quién es la {mujer/señora}?
-Sie spricht ein bisschen Spanisch.|[Ella] habla un poco [de] {español/castellano}.
+Sie spricht ein bisschen Spanisch.|{Ella/} habla un poco [de] {español/castellano}.
 Seid ihr aus der Schweiz?|¿Sois de Suiza?|«die Schweiz» es de los pocos países con artículo: «aus der Schweiz».
 Wir sind nicht müde.|No estamos {cansados/cansadas}.
 Wo ist Paul?|¿Dónde está Paul?`,
@@ -190,17 +190,17 @@ haben||tener / haber|Ich habe Zeit.|Tengo tiempo.
 eins||uno|Eins, zwei, drei!|¡Uno, dos, tres!
 zwei||dos|Ich habe zwei Freunde hier.|Tengo dos amigos aquí.
 drei||tres|Wir sind drei.|Somos tres.
-vier||cuatro|Er hat vier Freunde.|[Él] tiene cuatro amigos.
+vier||cuatro|Er hat vier Freunde.|{Él/} tiene cuatro amigos.
 fünf||cinco|Es ist fünf Uhr.|Son las cinco.
-sechs||seis|Sie ist sechs Jahre alt.|[Ella] tiene seis años.
+sechs||seis|Sie ist sechs Jahre alt.|{Ella/} tiene seis años.
 sieben||siete|Ihr seid sieben.|Sois siete.
 acht||ocho|Es ist acht Uhr.|Son las ocho.
-neun||nueve|Er ist neun Jahre alt.|[Él] tiene nueve años.
+neun||nueve|Er ist neun Jahre alt.|{Él/} tiene nueve años.
 zehn||diez|Zehn Euro, bitte.|Diez euros, por favor.
 elf||once|Wir sind elf Freunde.|Somos once amigos.
 zwölf||doce|Es ist zwölf Uhr.|Son las doce.
 siebzehn||diecisiete|Ich bin siebzehn Jahre alt.|Tengo diecisiete años.
-zwanzig||veinte|Er ist zwanzig.|[Él] tiene veinte [años].
+zwanzig||veinte|Er ist zwanzig.|{Él/} tiene veinte [años].
 hundert||cien / ciento|Du hast hundert Euro.|Tienes cien euros.
 das Jahr|Jahre|el año|Das Jahr ist neu.|El año es nuevo.
 alt||viejo / vieja / antiguo / antigua / mayor|Wie alt bist du?|¿Cuántos años tienes?
@@ -214,10 +214,10 @@ der Euro|Euro|el euro|Das sind zwanzig Euro.|Son veinte euros.`,
 sents: `
 Ich bin siebzehn Jahre alt.|Tengo diecisiete años.|La edad se dice con «sein»: ich bin … Jahre alt.
 Wie alt ist Anna?|¿Cuántos años tiene Anna? // ¿Qué edad tiene Anna?
-Sie ist einundzwanzig.|[Ella] tiene veintiuno. // [Ella] tiene veintiún años.
+Sie ist einundzwanzig.|{Ella/} tiene veintiuno. // [Ella] tiene veintiún años.
 Hast du Hunger?|¿Tienes hambre?
 Wir haben nicht viel Zeit.|No tenemos mucho tiempo.
-Er hat das Handy.|[Él] tiene el móvil.
+Er hat das Handy.|{Él/} tiene el móvil.
 Habt ihr Durst?|¿Tenéis sed?
 Ich habe fünfzig Euro.|Tengo cincuenta euros.
 Paul und Marie haben Zeit.|Paul y Marie tienen tiempo.
@@ -286,7 +286,7 @@ gehen||ir (a pie) / ir / caminar|Wir gehen nach Hause.|Vamos a casa. // Nos vamo
 nach Hause||a casa|Ich gehe jetzt nach Hause.|Ahora {voy/me voy} a casa.
 zu Hause||en casa|Ich bin zu Hause.|Estoy en casa.
 jetzt||ahora|Was machst du jetzt?|¿Qué haces ahora?
-kaufen||comprar|Sie kauft Wasser.|[Ella] compra agua.
+kaufen||comprar|Sie kauft Wasser.|{Ella/} compra agua.
 die Schule|Schulen|la escuela / el colegio / el instituto|Die Schule ist alt.|{La escuela es vieja/La escuela es antigua/El colegio es viejo/El colegio es antiguo}.
 der Schüler|Schüler|el alumno / el estudiante (de colegio)|Der Schüler lernt viel.|El {alumno/estudiante} {estudia/aprende} mucho.
 die Schülerin|Schülerinnen|la alumna / la estudiante (de colegio)|Die Schülerin heißt Anna.|La {alumna/estudiante} se llama Anna.
@@ -300,7 +300,7 @@ Wo wohnst du?|¿Dónde vives?
 Was machst du gern?|¿Qué te gusta hacer?
 Er spielt gern Fußball.|[A él] le gusta jugar al fútbol.
 Wir hören zu Hause Musik.|{Escuchamos/Oímos} música en casa. // En casa {escuchamos/oímos} música.
-Sie wohnt nicht in Berlin.|[Ella] no vive en Berlín.
+Sie wohnt nicht in Berlin.|{Ella/} no vive en Berlín.
 Trinkst du Wasser?|¿Bebes agua?
 Ich koche nicht gern.|No me gusta cocinar.
 Was macht ihr jetzt?|¿Qué hacéis ahora?
@@ -349,7 +349,7 @@ Todos son masculinos y van con mayúscula. «El lunes» se dice **am** Montag.
 Si es algo que se repite («los lunes»), se añade -s y va en minúscula: **montags**.
 ! Si la frase empieza por el día, el verbo sigue siendo el segundo elemento: Am Montag **arbeite ich**, no «am Montag ich arbeite».` }],
 words: `
-arbeiten||trabajar|Er arbeitet in Berlin.|[Él] trabaja en Berlín.
+arbeiten||trabajar|Er arbeitet in Berlin.|{Él/} trabaja en Berlín.
 der Montag|Montage|el lunes|Am Montag habe ich Schule.|El lunes tengo {clase/colegio/instituto}.
 der Dienstag|Dienstage|el martes|Am Dienstag kommt Paul.|El martes viene Paul. // Paul viene el martes.
 der Mittwoch|Mittwoche|el miércoles|Heute ist Mittwoch.|Hoy es miércoles.
@@ -372,7 +372,7 @@ kurz||corto / corta / breve|Das Wochenende ist kurz.|El fin de semana es corto.
 die Arbeit|Arbeiten|el trabajo|Die Arbeit ist gut.|El trabajo es bueno.
 der Sport|-|el deporte|Machst du Sport?|¿Haces deporte?
 immer||siempre|Du lachst immer.|Siempre te ríes. // Siempre ríes.
-nie||nunca / jamás|Er kocht nie.|[Él] nunca cocina. // [Él] no cocina nunca.
+nie||nunca / jamás|Er kocht nie.|{Él/} nunca cocina. // [Él] no cocina nunca.
 oft||a menudo / muchas veces|Wir spielen oft Fußball.|A menudo jugamos al fútbol. // Jugamos a menudo al fútbol. // Jugamos mucho al fútbol. // Muchas veces jugamos al fútbol.`,
 sents: `
 Am Montag arbeitet Paul.|El lunes trabaja Paul. // Paul trabaja el lunes.
@@ -383,7 +383,7 @@ Arbeitest du am Sonntag?|¿Trabajas el domingo?
 Wartet ihr hier?|¿Esperáis aquí?
 Wir machen oft Sport.|{Hacemos deporte a menudo/A menudo hacemos deporte/Hacemos a menudo deporte/Hacemos mucho deporte}.
 Morgen spielen wir Fußball.|Mañana jugamos al fútbol.
-Er redet immer viel.|[Él] siempre habla mucho.
+Er redet immer viel.|{Él/} siempre habla mucho.
 Das kostet zwölf Euro.|{Eso/Esto} cuesta doce euros. // Cuesta doce euros.
 Ich finde die Arbeit gut.|El trabajo me parece {bueno/bien}. // Me parece {bueno/bien} el trabajo.
 Am Freitag kocht Anna nie.|{Los viernes/El viernes} Anna {nunca cocina/no cocina nunca}. // Anna {nunca cocina/no cocina nunca} {los viernes/el viernes}.`,
