@@ -17,7 +17,7 @@ En la app cada género tiene su color: azul, rosa y verde.
 No hay regla para todo, pero la terminación ayuda mucho:
 = Terminación | Género | Ejemplo
 = -ung, -heit, -keit | ~f{die} | die Wohnung
-= -schaft, -ion, -tät | ~f{die} | die Familie, die Nation
+= -ie, -ion, -schaft | ~f{die} | die Familie, die Nation
 = -in (mujeres) | ~f{die} | die Freundin
 = -e (casi siempre) | ~f{die} | die Schule
 = -chen | ~n{das} | das Mädchen
@@ -179,13 +179,13 @@ No basta con añadir una -s. El artículo, eso sí, es siempre **die**.
 = -s | das Handy | die Handy**s**
 = nada (o solo ¨) | der Lehrer | die Lehrer
 > Die Bücher sind neu. | Los libros son nuevos.
-! Solo las palabras extranjeras, como Handy o Foto, llevan -s. Aprende el plural a la vez que la palabra: das Buch, **die Bücher**.` },
+! La -s no es lo normal: la llevan sobre todo palabras extranjeras, como Handy o Foto. Aprende el plural a la vez que la palabra: das Buch, **die Bücher**.` },
 { t: 'Pistas para acertar', b: `
 = Si la palabra… | El plural suele ser
 = es femenina y acaba en -e | + **n**: Taschen
 = es femenina y acaba en -ung | + **en**: Wohnungen
 = acaba en -in | + **nen**: Lehrerinnen
-= acaba en -er, -en, -el o -chen | no cambia: Zimmer
+= es der o das y acaba en -er, -en, -el o -chen | igual (a veces con ¨): Zimmer
 = acaba en vocal (a, i, o, u) | + **s**: Fotos
 En plural todo se simplifica: ~m{der}, ~f{die} y ~n{das} pasan a ser **die**, y no existe «unos»: simplemente no se pone nada.
 > Ich habe Bücher. | Tengo libros. / Tengo unos libros.` }],
