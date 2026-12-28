@@ -27,11 +27,11 @@ Si la raíz acaba en **-t** o **-d**, se mete una **e**, como en el presente:
 words: `
 gestern||ayer|Gestern habe ich gelernt.|Ayer {estudié/aprendí/estuve estudiando/he estudiado}.
 zelten||acampar / ir de camping|Wir haben am See gezeltet.|{Hemos acampado/Acampamos} {junto al/en el} lago.
-schon||ya|Ich habe schon gekocht.|Ya he cocinado. // Ya cociné.
+gestern Abend||anoche / ayer por la noche|Gestern Abend habe ich gekocht.|{Anoche/Ayer por la noche} {cociné/he cocinado}.
 noch nicht||todavía no / aún no|Ich habe noch nicht gepackt.|{Todavía/Aún} no he hecho {la maleta/las maletas/el equipaje}.
-feiern||celebrar / hacer una fiesta / ir de fiesta|Wir haben gestern gefeiert.|Ayer {lo celebramos/celebramos/hicimos una fiesta/estuvimos de fiesta/salimos de fiesta/fuimos de fiesta}.
+zeichnen||dibujar|Ich habe einen Hund gezeichnet.|{He dibujado/Dibujé} un perro.
 das Feuer|Feuer|el fuego / la hoguera|Wir haben ein Feuer gemacht.|{Hemos hecho/Hicimos/Hemos encendido/Encendimos} {un fuego/una hoguera/fuego}.
-grillen||hacer una barbacoa / asar a la parrilla / hacer barbacoa|Am Sonntag haben wir gegrillt.|El domingo {hicimos/hemos hecho} [una] barbacoa.
+der Grill|Grills|la barbacoa (el aparato) / la barbacoa / la parrilla|Der Grill steht im Garten.|La {barbacoa/parrilla} está en el jardín.
 vorgestern||anteayer / antes de ayer|Vorgestern habe ich getanzt.|{Anteayer/Antes de ayer} {bailé/estuve bailando}.
 die Reise|Reisen|el viaje|Die Reise ist lang.|El viaje es largo.
 der Koffer|Koffer|la maleta|Mein Koffer ist voll.|Mi maleta está llena.
@@ -39,12 +39,12 @@ packen||hacer (la maleta) / hacer la maleta / empaquetar|Hast du den Koffer gepa
 buchen||reservar (un viaje o un hotel) / reservar|Ich habe das Hotel gebucht.|{He reservado/Reservé} el hotel.
 das Hotel|Hotels|el hotel|Das Hotel ist im Zentrum.|El hotel está en el centro.
 planen||planear / planificar|Wir planen eine Reise.|{Planeamos/Planificamos} un viaje.
-der Plan|Pläne|el plan / el plano|Hast du einen Plan?|¿Tienes un plan? // ¿Tienes algún plan? // ¿Tienes plan?
+die Kamera|Kameras|la cámara|Ich habe eine Kamera gekauft.|{He comprado/Compré/Me he comprado/Me compré} una cámara.
 letzte Woche||la semana pasada|Letzte Woche habe ich viel gelernt.|La semana pasada {estudié/aprendí} mucho.
-der Ausflug|Ausflüge|la excursión|Wir machen einen Ausflug.|Hacemos una excursión. // Vamos de excursión.
-das Konzert|Konzerte|el concierto|Das Konzert ist heute.|El concierto es hoy. // Hoy es el concierto.
-laut||alto (sonido) / ruidoso / ruidosa / fuerte / en voz alta|Die Musik ist zu laut.|La música está {demasiado/muy} {alta/fuerte}.
-leise||bajo (sonido) / silencioso / silenciosa / en voz baja / flojo|Die Musik ist zu leise.|La música está {demasiado/muy} {baja/floja}.
+das Festival|Festivals|el festival|Das Festival ist im Sommer.|El festival es en verano.
+die Band|Bands|el grupo (de música) / la banda|Die Band spielt heute.|{El grupo/La banda} toca hoy. // Hoy toca {el grupo/la banda}.
+das Publikum|-|el público|Das Publikum hat getanzt.|El público {ha bailado/bailó/bailaba}.
+die Bühne|Bühnen|el escenario|Paul steht auf der Bühne.|Paul está {en el/sobre el/encima del} escenario.
 letztes Jahr||el año pasado|Letztes Jahr habe ich viel gearbeitet.|El año pasado trabajé mucho.
 mieten||alquilar|Sie haben ein Auto gemietet.|[Ellos/Ellas/Ustedes] {han alquilado/alquilaron} un coche. // {Ha alquilado/Alquiló} [usted] un coche.
 das Zelt|Zelte|la tienda de campaña / la tienda (de campaña)|Das Zelt ist für drei Personen.|La tienda [de campaña] es para tres personas.
@@ -86,7 +86,7 @@ Marie|Hast du *schon* den Koffer gepackt?|¿Ya has hecho la maleta?`, qs: `
 ¿Qué ha hecho Lukas el sábado?|Estudiar|Ir a una fiesta|Hacer la maleta
 ¿Adónde va a viajar Lukas?|A Viena|A Berlín|A Madrid` } });
 
-Z.unit({ id: 'u27', t: 'En el hotel', goal: 'Participios irregulares y vocabulario de hotel',
+Z.unit({ id: 'u27', t: 'En el hotel', goal: 'Cuenta qué has hecho en el hotel',
 cards: [
 { t: 'Participios en -en', b: `
 Muchos verbos muy usados acaban en **-en** y a veces cambian la vocal. Se aprenden de memoria, como «hecho» o «escrito»:
@@ -115,24 +115,24 @@ words: `
 die Rezeption|Rezeptionen|la recepción|Der Schlüssel liegt an der Rezeption.|La llave está en [la] recepción.
 das Einzelzimmer|Einzelzimmer|la habitación individual|Ich habe ein Einzelzimmer gebucht.|{He reservado/Reservé} una habitación individual.
 das Doppelzimmer|Doppelzimmer|la habitación doble|Wir nehmen das Doppelzimmer.|{Cogemos/Nos quedamos/Nos quedamos con/Tomamos/Queremos} la habitación doble.
-frei||libre|Haben Sie ein Zimmer frei?|¿{Tiene/Tienen} [usted/ustedes] [alguna/una] habitación libre?
-der Gast|Gäste|el huésped / el invitado / el cliente|Der Gast hat gut geschlafen.|El {huésped/invitado/cliente} {ha dormido/durmió} bien.
+inklusive||incluido / incluida|Das Frühstück ist inklusive.|El desayuno está incluido. // El desayuno va incluido.
+der Aufenthalt|Aufenthalte|la estancia|Der Aufenthalt kostet hundert Euro.|La estancia cuesta cien euros.
 die Briefmarke|Briefmarken|el sello|Die Briefmarke kostet einen Euro.|El sello cuesta un euro.
 die Postkarte|Postkarten|la postal|Hast du die Postkarte geschrieben?|¿{Has escrito/Escribiste} la postal?
 der Aufzug|Aufzüge|el ascensor|Der Aufzug ist sehr langsam.|El ascensor es muy lento.
 die Dusche|Duschen|la ducha|Die Dusche ist kalt.|La ducha está fría.
 das Handtuch|Handtücher|la toalla|Das Handtuch liegt auf dem Stuhl.|La toalla está {en/sobre/encima de} la silla.
-sauber||limpio / limpia|Das Bad ist sauber.|El baño está limpio.
-schmutzig||sucio / sucia|Der Boden ist schmutzig.|El suelo está sucio.
+die Seife|Seifen|el jabón|Die Seife liegt im Bad.|El jabón está en el baño.
+das Shampoo|Shampoos|el champú|Hast du das Shampoo gefunden?|¿{Has encontrado/Encontraste} el champú?
 das Schwimmbad|Schwimmbäder|la piscina|Das Hotel hat ein Schwimmbad.|El hotel tiene [una] piscina.
 bequem||cómodo / cómoda|Das Bett ist sehr bequem.|La cama es muy cómoda.
 die Aussicht|Aussichten|la vista / las vistas|Die Aussicht ist sehr schön.|{La vista es/Las vistas son} muy {bonita/bonitas}.
 der Reiseführer|Reiseführer|la guía (de viaje) / la guía / el guía|Hast du den Reiseführer gelesen?|¿{Has leído/Leíste} la guía [de viaje]?
 die Sehenswürdigkeit|Sehenswürdigkeiten|el lugar de interés / el monumento|Wir haben alle Sehenswürdigkeiten gesehen.|{Hemos visto/Vimos} todos los {lugares de interés/monumentos/sitios de interés}.
 alles||todo|Hast du alles gesehen?|¿{Has visto/Viste/Lo has visto/Lo viste} todo?
-nichts||nada|Wir haben nichts gegessen.|No {hemos comido/comimos} nada.
-singen||cantar|Sie singt gern unter der Dusche.|[A ella] le gusta cantar en la ducha. // [A ella] le gusta cantar bajo la ducha.
-gewinnen||ganar (un juego) / ganar|Wir haben gegen Paul gewonnen.|{Hemos ganado/Ganamos/Le hemos ganado/Le ganamos} {a/contra} Paul.
+niemand||nadie|Niemand hat gut geschlafen.|Nadie {ha dormido/durmió} bien.
+die Zahnbürste|Zahnbürsten|el cepillo de dientes|Ich habe meine Zahnbürste nicht gefunden.|No {he encontrado/encontré} mi cepillo de dientes.
+klingen||sonar|Das klingt gut!|¡{Eso suena/Suena/Esto suena} bien!
 die Klimaanlage|Klimaanlagen|el aire acondicionado|Die Klimaanlage ist zu laut.|El aire acondicionado hace {demasiado/mucho} ruido. // El aire acondicionado {es/está} demasiado {ruidoso/fuerte/alto}.
 die Unterkunft|Unterkünfte|el alojamiento|Wir suchen eine Unterkunft.|Buscamos [un] alojamiento.
 das Abenteuer|Abenteuer|la aventura|Die Reise ist ein Abenteuer.|El viaje es una aventura.`,
@@ -201,7 +201,7 @@ der Strand|Strände|la playa|Wir sind zum Strand gegangen.|{Hemos ido/Fuimos} a 
 reisen||viajar|Ich bin nach Berlin gereist.|{He viajado/Viajé} a Berlín.
 fliegen||volar / ir en avión|Wir fliegen nach Madrid.|{Volamos/Vamos en avión} a Madrid.
 der Berg|Berge|la montaña / el monte|Der Berg ist sehr schön.|La montaña es muy bonita. // El monte es muy bonito.
-wandern||hacer senderismo / hacer excursiones a pie / ir de excursión / caminar|Wir sind gestern gewandert.|Ayer {hicimos senderismo/fuimos de excursión/caminamos/hicimos una caminata/hicimos una excursión}.
+springen||saltar|Er springt ins Wasser.|[Él] salta al agua. // [Él] se tira al agua.
 tauchen||bucear|Er taucht gern im Meer.|[A él] le gusta bucear en el mar.
 passieren||pasar (ocurrir) / ocurrir / suceder / pasar|Das ist mir auch passiert.|{Eso/Esto} también me {ha pasado/pasó} [a mí]. // A mí también me {ha pasado/pasó} [eso/esto]. // A mí me {ha pasado/pasó} también.
 der See|Seen|el lago|Wir haben im See gebadet.|{Nos hemos bañado/Nos bañamos} en el lago.
@@ -216,7 +216,7 @@ das Boot|Boote|la barca / el bote / el barco (pequeño)|Wir sind mit dem Boot ge
 die Küste|Küsten|la costa|Das Dorf liegt an der Küste.|El pueblo está en la costa.
 die Natur|-|la naturaleza|Die Natur ist hier sehr schön.|La naturaleza es muy bonita aquí. // Aquí la naturaleza es muy bonita.
 das Land|Länder|el país / el campo|Spanien ist ein Land in Europa.|España es un país de Europa. // España es un país europeo. // España es un país en Europa.
-klettern||escalar / trepar|Er klettert gern.|[A él] le gusta {escalar/trepar}.
+segeln||navegar a vela / hacer vela / navegar|Wir segeln gern.|Nos gusta {navegar a vela/navegar/hacer vela}.
 das Schiff|Schiffe|el barco|Das Schiff fährt zur Insel.|El barco va a la isla.
 die Welt|Welten|el mundo|Ich reise um die Welt.|Viajo {por todo el mundo/por el mundo/alrededor del mundo}. // Doy la vuelta al mundo.
 der Sand|-|la arena|Die Kinder spielen im Sand.|Los niños juegan en la arena.
@@ -283,27 +283,27 @@ Hay dos grupos que **no** llevan «ge-»:
 > Ich habe den Pass vergessen. | He olvidado el pasaporte.
 ! **besucht** puede ser presente o participio: er besucht (visita), er hat besucht (ha visitado). Lo aclara «haben».` }],
 words: `
-vergessen||olvidar / olvidarse|Ich habe meinen Koffer vergessen.|{He olvidado/Olvidé/Me he olvidado/Me olvidé/Me he dejado/Me dejé} mi maleta. // {Me he olvidado/Me olvidé/Me he dejado/Me dejé/He olvidado/Olvidé} la maleta. // Se me {ha olvidado/olvidó} la maleta.
+verlassen||dejar (un lugar) / abandonar / dejar / irse de|Wir haben das Hotel verlassen.|{Hemos dejado/Dejamos/Hemos abandonado/Abandonamos} el hotel. // Nos {hemos ido/fuimos} del hotel.
 der Pass|Pässe|el pasaporte|Wo ist mein Pass?|¿Dónde está mi pasaporte?
-verlieren||perder|Anna hat das Handy verloren.|Anna {ha perdido/perdió} el móvil.
+bemerken||darse cuenta de / notar / advertir|Ich habe das Problem nicht bemerkt.|No {me he dado cuenta/me di cuenta} del problema. // No {he notado/noté} el problema.
 einpacken||meter en la maleta / empaquetar / envolver|Hast du das Handtuch eingepackt?|¿{Has metido/Metiste} la toalla [en la maleta]?
 der Sitzplatz|Sitzplätze|el asiento / la plaza|Der Sitzplatz ist frei.|El asiento está libre.
 verpassen||perder (un tren, un autobús) / perder|Ich habe den Bus verpasst.|{He perdido/Perdí/Se me ha escapado/Se me escapó} el autobús.
 bekommen||recibir / conseguir|Hast du meine Postkarte bekommen?|¿{Has recibido/Recibiste/Te ha llegado/Te llegó} mi postal?
 erzählen||contar (una historia) / contar / narrar|Er hat uns alles erzählt.|[Él] {nos lo ha contado/nos lo contó/nos ha contado/nos contó} todo.
 das Gepäck|-|el equipaje|Das Gepäck ist noch nicht da.|El equipaje {todavía/aún} no {está/está aquí/ha llegado}.
-abholen||recoger (ir a buscar) / recoger / ir a buscar|Kannst du mich abholen?|¿{Me puedes recoger/Puedes recogerme/Me puedes venir a buscar/Puedes venir a buscarme/Vienes a buscarme/Me recoges}?
+zurückgeben||devolver|Hast du den Schlüssel zurückgegeben?|¿{Has devuelto/Devolviste} la llave?
 ankommen||llegar|Wann kommen wir an?|¿Cuándo llegamos? // ¿A qué hora llegamos?
 abfahren||salir (un tren, un coche) / salir / partir|Der Zug ist schon abgefahren.|El tren ya {ha salido/salió/se ha ido/se fue}.
 auspacken||deshacer (la maleta) / deshacer la maleta / desempaquetar|Hast du schon ausgepackt?|¿{Ya has deshecho/Has deshecho ya/Has deshecho} {la maleta/las maletas/el equipaje}?
 mitnehmen||llevarse / llevar (consigo) / llevar|Wir haben das Zelt mitgenommen.|{Nos hemos llevado/Nos llevamos/Hemos llevado/Llevamos} la tienda [de campaña].
 kennenlernen||conocer (por primera vez) / conocer|Ich habe Marie in Wien kennengelernt.|{Conocí/He conocido} a Marie en Viena.
-fotografieren||fotografiar / hacer fotos|Lukas fotografiert gern.|A Lukas le gusta {hacer fotos/fotografiar/la fotografía/sacar fotos}.
+kontrollieren||revisar / controlar / comprobar|Er hat mein Ticket kontrolliert.|[Él] {ha revisado/revisó/ha controlado/controló/ha comprobado/comprobó} mi billete. // [Él] me {ha revisado/revisó} el billete.
 das Gleis|Gleise|la vía / el andén|Der Zug fährt von Gleis drei ab.|El tren sale {de la vía/del andén} tres.
 die Verspätung|Verspätungen|el retraso|Der Zug hat Verspätung.|El tren {tiene/lleva/viene con} retraso.
 das Ticket|Tickets|el billete / la entrada|Hast du das Ticket?|¿Tienes {el billete/la entrada}?
 der Fahrplan|Fahrpläne|el horario (de trenes o autobuses) / el horario|Der Fahrplan hängt an der Wand.|El horario está [colgado] en la pared.
-hoffentlich||ojalá / espero que / esperemos que|Hoffentlich ist der Zug pünktlich.|{Ojalá/Espero que/Esperemos que} el tren {sea/llegue/venga} puntual.
+rechtzeitig||a tiempo|Sind wir rechtzeitig angekommen?|¿{Hemos llegado/Llegamos} a tiempo?
 plötzlich||de repente / de pronto / repentinamente|Plötzlich hat er laut gelacht.|{De repente/De pronto} [él] {se ha reído/se rio/se echó a reír/se ha echado a reír} {a carcajadas/fuerte}.
 zum Glück||por suerte / afortunadamente / menos mal|Zum Glück habe ich den Pass.|{Por suerte/Afortunadamente} tengo el pasaporte. // Menos mal que tengo el pasaporte.
 die Ankunft|Ankünfte|la llegada|Nach der Ankunft gehen wir ins Hotel.|Después de la llegada vamos al hotel. // {Después de/Al} llegar vamos al hotel.
@@ -369,7 +369,7 @@ Para lo demás, sigue con el Perfekt y mézclalos sin miedo:
 ! No confundas **vor** (terminó hace…) con **seit** (dura desde hace…).` }],
 words: `
 früher||antes (en otra época) / antes / antiguamente|Früher war hier ein Kino.|Antes {había/hubo} un cine aquí. // Antes aquí {había/hubo} un cine.
-toll||genial / estupendo / estupenda / fantástico|Die Reise war toll!|¡El viaje {fue/ha sido/estuvo} {genial/estupendo/fantástico/muy bien}!
+perfekt||perfecto / perfecta / perfectamente|Das Wochenende war perfekt.|El fin de semana {fue/ha sido} perfecto.
 anstrengend||agotador / agotadora / cansado / pesado|Die Reise war anstrengend.|El viaje {fue/ha sido/era} {agotador/cansado/pesado}.
 spannend||emocionante / apasionante / interesante|Das Buch war sehr spannend.|El libro {era/fue/ha sido} muy {emocionante/interesante/apasionante}.
 der Ort|Orte|el lugar / el sitio|Der Ort war sehr schön.|El {lugar/sitio} {era/fue} muy bonito.
@@ -385,14 +385,14 @@ gefährlich||peligroso / peligrosa|Die Straße war gefährlich.|La {calle/carret
 die Grenze|Grenzen|la frontera / el límite|Wir waren an der Grenze.|{Estábamos/Estuvimos/Hemos estado} en la frontera.
 das Tagebuch|Tagebücher|el diario (personal) / el diario|Ich habe ein Tagebuch.|Tengo un diario.
 das Glück|-|la suerte / la felicidad|Wir hatten Glück.|{Tuvimos/Teníamos/Hemos tenido} suerte.
-das Ende|Enden|el final / el fin|Das ist das Ende.|{Este/Ese/Esto/Eso} es el {final/fin}.
+die Ruhe|-|la tranquilidad / la calma / el silencio|Hier hatten wir endlich Ruhe.|Aquí por fin {teníamos/tuvimos/hemos tenido} {tranquilidad/calma/paz}. // Por fin {teníamos/tuvimos} {tranquilidad/calma} aquí.
 der Anfang|Anfänge|el principio / el comienzo / el inicio|Am Anfang war ich allein.|Al {principio/comienzo/inicio} estaba {solo/sola}.
 wunderbar||maravilloso / maravillosa|Das Wochenende war wunderbar.|El fin de semana {fue/ha sido/estuvo} maravilloso.
 schrecklich||horrible / terrible / espantoso|Die Nacht im Zelt war schrecklich.|La noche en la tienda [de campaña] {fue/ha sido} {horrible/terrible/espantosa}.
 die Kindheit|Kindheiten|la infancia / la niñez|Meine Kindheit war schön.|Mi {infancia/niñez} fue {bonita/feliz}. // Tuve una {infancia/niñez} bonita.
 die Erinnerung|Erinnerungen|el recuerdo (en la memoria) / el recuerdo|Das ist eine schöne Erinnerung.|{Es/Ese es/Este es/Eso es} un {bonito recuerdo/recuerdo bonito/buen recuerdo}.
-wieder||otra vez / de nuevo|Morgen bin ich wieder da.|Mañana {estoy aquí otra vez/estoy aquí de nuevo/estoy otra vez aquí/estoy de nuevo aquí/vuelvo a estar aquí}. // Mañana estoy de vuelta.
-genug||bastante / suficiente|Wir hatten nicht genug Zeit.|No {tuvimos/teníamos/hemos tenido} {suficiente tiempo/bastante tiempo/tiempo suficiente}.`,
+die Lage|Lagen|la ubicación / la situación|Die Lage war sehr gut.|La ubicación {era/fue} muy buena. // Estaba muy bien situado.
+unvergesslich||inolvidable|Der Urlaub war unvergesslich.|Las vacaciones {fueron/han sido} inolvidables.`,
 sents: `
 Wo warst du gestern?|¿Dónde {estuviste/estabas/has estado} ayer?
 Ich war zu Hause und hatte Hunger.|Estaba en casa y tenía hambre. // Estuve en casa y {tenía/tuve} hambre.
@@ -430,38 +430,36 @@ Lukas|Leider nicht. Ich hatte nicht genug Zeit!|Por desgracia, no. ¡No tuve suf
 ¿Cuándo estuvo Marie en Hamburgo?|Hace dos años|La semana pasada|Nunca` } });
 
 Z.addVerbs(`
+zeichnen|dibujar||hat gezeichnet|26
+klingen|sonar||hat geklungen|27
+springen|saltar||ist gesprungen|28
+segeln|navegar a vela||ist gesegelt|28
+verlassen|dejar (un lugar)|verläss|hat verlassen|29
+bemerken|darse cuenta||hat bemerkt|29
+zurück·geben|devolver|gib|hat zurückgegeben|29
+kontrollieren|revisar||hat kontrolliert|29
 zelten|acampar||hat gezeltet|26
 übernachten|pasar la noche||hat übernachtet|27
 tauchen|bucear||hat getaucht|28
 ein·packen|meter en la maleta||hat eingepackt|29
-feiern|celebrar||hat gefeiert|26
-grillen|hacer una barbacoa||hat gegrillt|26
 packen|hacer (la maleta)||hat gepackt|26
 buchen|reservar (un viaje)||hat gebucht|26
 planen|planear||hat geplant|26
 mieten|alquilar||hat gemietet|26
 baden|bañarse||hat gebadet|26
 träumen|soñar||hat geträumt|26
-singen|cantar||hat gesungen|27
-gewinnen|ganar||hat gewonnen|27
 reisen|viajar||ist gereist|28
 fliegen|volar||ist geflogen|28
-wandern|hacer senderismo||ist gewandert|28
 passieren|pasar, ocurrir||ist passiert|28
 fallen|caer|fäll|ist gefallen|28
-klettern|escalar||ist geklettert|28
-vergessen|olvidar|vergiss|hat vergessen|29
-verlieren|perder||hat verloren|29
 verpassen|perder (un tren)||hat verpasst|29
 bekommen|recibir||hat bekommen|29
 erzählen|contar||hat erzählt|29
-ab·holen|recoger||hat abgeholt|29
 an·kommen|llegar||ist angekommen|29
 ab·fahren|salir (un tren)|fähr|ist abgefahren|29
 aus·packen|deshacer (la maleta)||hat ausgepackt|29
 mit·nehmen|llevarse|nimm|hat mitgenommen|29
 kennen·lernen|conocer||hat kennengelernt|29
-fotografieren|fotografiar||hat fotografiert|29
 reservieren|reservar||hat reserviert|29
 `);
 ['Hamburg', 'Hamburgo', 'Europa'].forEach(n => Z.proper.add(n));

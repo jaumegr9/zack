@@ -15,7 +15,7 @@
   const total = q => q.reduce((a, x) => a + est(x), 0) * st.S.pace;
   /* ajusta al ritmo de la persona: quita primero lo opcional */
   function fit(q, len) {
-    const max = len === 2 ? 114 : 220;
+    const max = len === 2 ? 112 : 212;
     while (total(q) > max) { let k = -1; q.forEach((x, i) => { if (x.op) k = i; }); if (k < 0) break; q.splice(k, 1); }
     return q;
   }
@@ -94,7 +94,7 @@
     q.push(opt(gapw(w[(1 + part) % n])));
     q.push(tiles(w[part === 1 ? 0 : 1], u < 3 && part === 1 ? 'de-es' : 'es-de'));
     q.push(type(w[n > 3 ? 3 : 0], u < 2 && l === 0 && part === 1 ? 'de-es' : 'es-de'));
-    if (u > 8) q.push(type(w[2 % n], 'es-de'), opt(type(w[0], 'es-de')));
+    if (u > 8) q.push(opt(type(w[2 % n], 'es-de')), opt(type(w[0], 'es-de')));
     return q;
   }
   function sentPart(u, part) {
@@ -293,9 +293,12 @@
   Z.validEx = x => x && x.k && (x.id === undefined || !!I(x.id)) && (!x.o || x.k === 'gap' || x.k === 'dlg' || x.k === 'q' || x.k === 'conj' || x.k === 'case' || x.o.every(i => I(i))) && (!x.ids || x.ids.every(i => I(i))) && (x.u === undefined || !!Z.units[x.u]) && (!x.v || !!Z.verbs[x.v]);
   /* si no se puede escuchar: cambia el ejercicio por otro equivalente */
   Z.mute = x => x.k !== 'lis' ? x : Object.assign(x.m === 'mc' ? mc(x.id, 'de-es') : tiles(x.id, 'de-es'), x.rv ? { rv: 1 } : {}, x.op ? { op: 1 } : {}, x.rep ? { rep: x.rep } : {});
+  /* personas y animales: en español piden «a» como complemento directo y no encajan en «busco…, necesito…» */
+  const person = /(vater|mutter|eltern|bruder|schwester|sohn|tochter|kind|baby|mädchen|junge|frau|mann|oma|opa|tante|onkel|cousin|cousine|freund|freundin|gast|chef|koch|arzt|hund|katze|tier|vogel|fisch|pferd|maus|lehrer|schüler|nachbar|student|kellner|verkäufer|fahrer|partner|besitzer|besucher|sportler|künstler|musiker|politiker|zuschauer|leser|einwohner|vermieter|mieter|präsident|typ|person|mensch|gruppe|klasse|mannschaft|familie|publikum|polizei|polizist|kunde|kollege|bewerber|mitarbeiter|arbeiter|handwerker|ingenieur|autor|direktor|trainer|spieler|forscher|bäcker|friseur|bürger|erwachsene)$/i;
+  const isPer = it => (person.test(it.sg) && it.sg !== "Sekunde") || (/in$/.test(it.sg) && /a$/.test(it.es.split('/')[0].trim()) && !/^(Medizin|Benzin|Bein)$/.test(it.sg));
   const weak = /^(Student|Kollege|Junge|Herr|Name|Nachbar|Polizist|Tourist|Mensch|Kunde|Patient|Neffe|Bär)$/;
   Z.ready = () => {
-    Z.finish(); Z.wordIds = Z.units.flatMap(u => u.words);
+    Z.finish(); for (const i in Z.items) { const it = Z.items[i]; if (it.sg) it.per = isPer(it); } Z.wordIds = Z.units.flatMap(u => u.words);
     Z.caseNouns = Z.wordIds.filter(i => { const it = I(i), e = it.es.split('/')[0]; return it.noun && !it.plOnly && !weak.test(it.sg) && /^(el|la) [a-záéíóúñü]+$/.test(e.trim()) && !/^el (agua|aula|hambre|arte|alma)/.test(e) && !/(tag|abend|morgen|nacht|woche|monat|jahr|uhr|minute|stunde|januar|zeit|hunger|durst|angst|glueck|wetter|sommer|winter|herbst|fruehling|sonntag|spaß|hilfe|lust|recht|geburtstag|norden|sueden|osten|westen)$/i.test(Z.nDe(it.sg)); });
   };
   Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, est, total, part }, shuf, pick, one });

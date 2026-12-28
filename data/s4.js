@@ -125,7 +125,7 @@ verboten||prohibido / prohibida|Das ist verboten!|¡{Eso/Esto} está prohibido! 
 sollen||deber (consejo o encargo) / deber|Sollen wir warten?|¿Esperamos? // ¿Debemos esperar? // ¿Tenemos que esperar? // ¿Deberíamos esperar?
 draußen||fuera / afuera / al aire libre|Die Kinder spielen draußen.|Los niños juegan {fuera/afuera/al aire libre}.
 grillen||hacer una barbacoa / asar a la parrilla|Heute grillen wir.|Hoy {hacemos una barbacoa/hacemos barbacoa}.
-das Picknick|Picknicks|el picnic|Wir machen ein Picknick.|Hacemos un picnic.
+das Picknick|Picknicks|el pícnic|Wir machen ein Picknick.|Hacemos un pícnic.
 der Ausflug|Ausflüge|la excursión|Der Ausflug ist am Sonntag.|La excursión es el domingo.
 der Sommer|Sommer|el verano|Endlich ist Sommer!|¡Por fin es verano!
 der Winter|Winter|el invierno|Der Winter ist hier kalt.|El invierno es frío aquí. // El invierno aquí es frío. // Aquí el invierno es frío.
@@ -137,7 +137,7 @@ das Geschenk|Geschenke|el regalo|Das Geschenk ist für dich.|El regalo es para t
 sents: `
 Was {willst/möchtest} du heute machen?|¿Qué quieres hacer hoy?
 Ich {will/möchte} ins Kino gehen.|Quiero ir al cine.
-Wollen wir ein Picknick machen? // Machen wir ein Picknick?|¿Hacemos un picnic? // ¿Quieres que hagamos un picnic? // ¿Queremos hacer un picnic? // ¿Vamos a hacer un picnic?|Así se propone un plan: «Wollen wir…?».
+Wollen wir ein Picknick machen? // Machen wir ein Picknick?|¿Hacemos un pícnic? // ¿Quieres que hagamos un pícnic? // ¿Queremos hacer un pícnic? // ¿Vamos a hacer un pícnic?|Así se propone un plan: «Wollen wir…?».
 Marie {will/möchte} zu Hause bleiben.|Marie {quiere quedarse/se quiere quedar} en casa.
 {Darf/Kann} ich dich etwas fragen?|¿Puedo preguntarte algo? // ¿Te puedo preguntar algo? // ¿Puedo hacerte una pregunta?
 Hier {darfst/kannst} du nicht rauchen.|Aquí no puedes fumar. // Aquí no se puede fumar.
@@ -159,7 +159,7 @@ Du ___ nicht kommen.|musst|darfst/kannst|No hace falta que vengas.|«nicht müss
 Du ___ mehr schlafen. (sollen)|sollst|solltst/soll|Deberías dormir más.|sollen no cambia la vocal: du sollst.
 Lukas ___ das Geschenk kaufen. (sollen)|soll|sollt/sollst|Lukas tiene que comprar el regalo, se lo han pedido.|Con er, sie y es no hay -t: er soll.`,
 dlg: { title: 'Sábado por la mañana', lines: `
-Lukas|*Wollen* wir heute ein Picknick machen?|¿Hacemos hoy un picnic?
+Lukas|*Wollen* wir heute ein Picknick machen?|¿Hacemos hoy un pícnic?
 Anna|Gute *Idee*! Wer kommt?|¡Buena idea! ¿Quién viene?
 Lukas|Marie. Paul *muss* leider arbeiten.|Marie. Paul, por desgracia, tiene que trabajar.
 Anna|Dürfen wir den *Hund* mitnehmen?|¿Podemos llevarnos al perro?
@@ -324,7 +324,7 @@ Machst du die Tür ___?|zu|auf/aus|¿Cierras la puerta?|zumachen es cerrar; aufm
 Ich muss früh ___.|aufstehen|stehe auf/stehen auf|Tengo que levantarme temprano.|Con un verbo modal, el separable va entero al final.
 Kannst du mich ___?|abholen|holen ab/holst ab|¿Puedes recogerme?|Con können, infinitivo entero: abholen.
 Lukas ___ heute sein Zimmer auf.|räumt|aufräumt/räumen|Lukas ordena hoy su habitación.|Aquí no hay modal, así que el verbo se separa: räumt … auf.
-Ich ___ mit Karte. (bezahlen)|bezahle|zahle be/be zahle|Pago con tarjeta.|El prefijo be- no se separa nunca.
+Ich ___ mit Karte. (bezahlen)|bezahle|zahle be/bezahlt|Pago con tarjeta.|El prefijo be- no se separa nunca.
 Wollt ihr ___?|mitkommen|kommt mit/kommen mit|¿Queréis venir también?|Con wollen, el separable va entero al final.`,
 dlg: { title: 'Lunes por la mañana', lines: `
 Anna|Lukas, es ist acht! *Stehst* du nicht auf?|¡Lukas, son las ocho! ¿No te levantas?
