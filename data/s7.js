@@ -112,7 +112,7 @@ schwierig||difícil / complicado / complicada|Die Frage ist sehr schwierig.|La p
 das Thema|Themen|el tema|Das Thema ist wichtig.|El tema es importante.
 langweilig||aburrido / aburrida|Der Film ist langweilig.|La {película/peli} es aburrida.
 das Beispiel|Beispiele|el ejemplo|Haben Sie ein Beispiel?|¿Tiene [usted] un ejemplo? // ¿Tienen [ustedes] un ejemplo?
-die Lösung|Lösungen|la solución|Das ist die beste Lösung.|{Esa/Esta} es la mejor solución. // Es la mejor solución.
+der Unterschied|Unterschiede|la diferencia|Was ist der Unterschied?|¿Cuál es la diferencia?
 der Grund|Gründe|la razón / el motivo|Was ist der Grund?|¿Cuál es {la razón/el motivo}?
 hoffen||esperar (tener esperanza) / esperar|Ich hoffe, du hast Zeit.|Espero que tengas tiempo.
 diskutieren||debatir / discutir (debatir) / discutir|Wir diskutieren oft.|{Debatimos/Discutimos} {a menudo/mucho/muchas veces}.
