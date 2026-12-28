@@ -107,13 +107,13 @@ La regla más agradecida: en dativo y con artículo, el adjetivo acaba siempre e
 > Sie lebt mit netten Leuten zusammen. | Vive con gente maja.
 ! Recuerda: **mit, von, bei, zu, aus** y **in** (si no hay movimiento) piden dativo.` }],
 words: `
-mieten||alquilar (como inquilino) / alquilar|Ich will ein Zimmer mieten.|Quiero alquilar una habitación.
+vermieten||alquilar (a otra persona) / alquilar / poner en alquiler|Sie vermietet ein Zimmer.|[Ella] alquila una habitación.
 die Miete|Mieten|el alquiler|Wie hoch ist die Miete?|¿{Cuánto es/De cuánto es/A cuánto sube/Cuánto cuesta} el alquiler?
 hell||luminoso / claro / luminosa / clara|Das Zimmer ist sehr hell.|La habitación es muy {luminosa/clara}. // La habitación tiene mucha luz.
 dunkel||oscuro / oscura|Im Winter ist es früh dunkel.|En invierno {oscurece/anochece/se hace de noche} {pronto/temprano}.
 gemütlich||acogedor / acogedora|Deine Wohnung ist so gemütlich!|¡Tu piso es tan acogedor! // ¡Qué acogedor es tu piso!
 modern||moderno / moderna|Die Küche ist modern.|La cocina es moderna.
-der Aufzug|Aufzüge|el ascensor|Gibt es hier einen Aufzug?|¿Hay ascensor aquí? // ¿Aquí hay [un] ascensor? // ¿Hay un ascensor aquí?
+der Eingang|Eingänge|la entrada|Der Eingang ist links.|La entrada está a la izquierda.
 der Vermieter|Vermieter|el casero / el propietario|Der Vermieter wohnt im Haus.|El {casero/propietario} vive en {el edificio/la casa/el mismo edificio}.
 umziehen||mudarse|Wir möchten im Mai umziehen.|{Queremos/Quisiéramos/Nos gustaría/Querríamos} mudarnos en mayo. // Nos {queremos/querríamos} mudar en mayo.
 der Umzug|Umzüge|la mudanza|Ich helfe dir beim Umzug.|Te ayudo con la mudanza. // Te ayudo en la mudanza.
@@ -126,11 +126,11 @@ der Vertrag|Verträge|el contrato|Der Vertrag ist für ein Jahr.|El contrato es 
 unterschreiben||firmar|Hier müssen Sie unterschreiben.|Aquí {tiene que/debe} firmar. // Tiene que firmar aquí. // Aquí {tienen que/deben} firmar.
 die Anzeige|Anzeigen|el anuncio|Ich habe Ihre Anzeige gelesen.|He {leído/visto} su anuncio. // Leí su anuncio.
 möbliert||amueblado / amueblada|Ist das Zimmer möbliert?|¿{Está amueblada la habitación/La habitación está amueblada}?
-sauber||limpio / limpia|Das Bad ist immer sauber.|El {baño/cuarto de baño} siempre está limpio.
-schmutzig||sucio / sucia|Die Küche ist schon wieder schmutzig!|¡La cocina {está sucia otra vez/ya está sucia otra vez/vuelve a estar sucia/ya vuelve a estar sucia/está otra vez sucia/ya está otra vez sucia}!
+einziehen||entrar a vivir / instalarse|Wann kann ich einziehen?|¿Cuándo {puedo entrar a vivir/puedo instalarme/me puedo instalar/puedo mudarme}?
+der Makler|Makler|el agente inmobiliario|Der Makler zeigt uns die Wohnung.|El agente inmobiliario nos {enseña/muestra} el piso.
 der Stock|Stock|la planta (piso) / el piso / la planta|Ich wohne im dritten Stock.|Vivo en {el tercer piso/la tercera planta/un tercero/el tercero}.
 das Dach|Dächer|el tejado / el techo|Das Dach ist rot.|El tejado es rojo.
-die Möbel|pl|los muebles|Die Möbel sind neu.|Los muebles son nuevos.
+die Garage|Garagen|el garaje|Das Haus hat eine Garage.|La casa tiene [un] garaje.
 die Terrasse|Terrassen|la terraza|Die Terrasse ist groß.|La terraza es grande.`,
 sents: `
 Die neue Wohnung ist sehr hell.|El piso nuevo es muy {luminoso/claro}. // El nuevo piso es muy {luminoso/claro}. // {El piso nuevo/El nuevo piso} tiene mucha luz.
@@ -204,7 +204,7 @@ verdienen||ganar (dinero) / ganar / merecer|Er verdient nicht viel.|[Él] no gan
 das Gehalt|Gehälter|el sueldo / el salario|Das Gehalt ist gut.|El {sueldo/salario} es bueno. // El {sueldo/salario} está bien.
 das Praktikum|Praktika|las prácticas|Im Sommer mache ich ein Praktikum.|En verano hago [unas] prácticas.
 die Erfahrung|Erfahrungen|la experiencia|Ich habe noch keine Erfahrung.|{Todavía/Aún} no tengo experiencia.
-anstrengend||cansado (que cansa) / agotador / cansado / agotadora / cansada|Die Arbeit ist anstrengend.|El trabajo es {cansado/agotador/duro}.
+die Karriere|Karrieren|la carrera profesional / la carrera|Karriere ist nicht alles.|La carrera [profesional] no lo es todo.
 der Ingenieur|Ingenieure|el ingeniero|Mein Onkel ist Ingenieur.|Mi tío es ingeniero.
 die Ingenieurin|Ingenieurinnen|la ingeniera|Anna will Ingenieurin werden.|Anna quiere ser ingeniera.
 der Anwalt|Anwälte|el abogado|Der Anwalt arbeitet zu viel.|El abogado trabaja demasiado.
@@ -274,14 +274,14 @@ Para pedir con educación o imaginar cosas:
 words: `
 werden||hacerse / volverse / convertirse en / llegar a ser / ponerse|Er will Lehrer werden.|[Él] quiere ser {profesor/maestro}. // [Él] quiere hacerse {profesor/maestro}.
 die Zukunft|-|el futuro|Die Zukunft ist spannend.|El futuro es {emocionante/apasionante/interesante}.
-bald||pronto / dentro de poco|Bald sind Ferien!|¡Pronto {serán/son/llegan/hay} vacaciones! // ¡Pronto serán las vacaciones! // ¡Pronto {tendremos/estaremos de} vacaciones!
+irgendwann||en algún momento / algún día|Irgendwann lerne ich das.|{Algún día/En algún momento} {aprenderé eso/lo aprenderé/aprendo eso/aprenderé esto}.
 bestimmt||seguramente / seguro que / sin duda|Du schaffst das bestimmt.|{Seguro que/Seguramente/Sin duda} {lo consigues/lo consigues tú/lo conseguirás/lo logras/lo lograrás}. // Lo conseguirás seguro.
 wahrscheinlich||probablemente / probable|Wahrscheinlich kommt er später.|Probablemente {venga/viene/vendrá} más tarde. // Probablemente [él] {llegue/llega/llegará} más tarde.
 der Laptop|Laptops|el portátil / el ordenador portátil|Mein Laptop ist zu langsam.|Mi {portátil/ordenador portátil} {es/va} demasiado lento.
 das Internet|-|el internet / internet|Das Internet ist heute langsam.|{Internet/El internet} hoy {va/está/es} {lento/lenta}.
 die App|Apps|la aplicación / la app|Die App ist einfach.|La {aplicación/app} es {fácil/sencilla/simple}.
 online||en línea / conectado / por internet / online|Ich kaufe oft online.|{A menudo/Muchas veces} compro {por internet/en línea/en internet/online}. // Compro {a menudo/mucho} {por internet/en línea/en internet/online}.
-die Nachricht|Nachrichten|el mensaje / la noticia|Ich schreibe dir eine Nachricht.|Te escribo un mensaje.
+die E-Mail|E-Mails|el correo electrónico / el correo / el email / el e-mail|Ich schreibe dir eine E-Mail.|Te escribo un {correo/correo electrónico/email/e-mail}.
 der Bildschirm|Bildschirme|la pantalla|Der Bildschirm ist schwarz.|La pantalla está negra. // La pantalla está en negro.
 funktionieren||funcionar|Das Handy funktioniert nicht.|El móvil no funciona.
 kaputt||roto / estropeado / rota / estropeada|Die Lampe ist kaputt.|La lámpara está {rota/estropeada}.
@@ -336,7 +336,7 @@ Paul|Das ist wichtig. Ich helfe dir!|Eso es importante. ¡Te ayudo!`, qs: `
 Z.unit({ id: 'u40', t: 'Sueños y metas', goal: 'Cuenta tus sueños y cierra el nivel A2',
 cards: [
 { t: '¿Dónde va el verbo?', b: `
-Todo el orden de palabras que has visto, en una tabla:
+El orden de palabras que has visto hasta ahora:
 = Tipo de frase | Verbo conjugado
 = normal, wann?, wo? | 2.º lugar
 = pregunta de sí o no | 1.º lugar
@@ -345,7 +345,6 @@ Todo el orden de palabras que has visto, en una tabla:
 Infinitivos, participios y prefijos cierran la frase:
 > Ich will das schaffen. | Quiero conseguirlo.
 > Ich habe viel gelernt. | He aprendido mucho.
-Y con todo a la vez:
 > Wenn ich Zeit habe, werde ich reisen. | Si tengo tiempo, viajaré.
 ! Ante la duda, busca primero el verbo y colócalo; el resto se ordena solo.` },
 { t: 'Los casos, de un vistazo', b: `
@@ -361,8 +360,8 @@ Con **in, an, auf**: ¿adónde? acusativo; ¿dónde? dativo.
 > Ich bin im Park. | Estoy en el parque.
 ! Aprende cada nombre con su artículo: es la mitad del trabajo.` }],
 words: `
-der Traum|Träume|el sueño|Mein Traum ist eine Reise.|Mi sueño es {un viaje/hacer un viaje}.
-träumen||soñar|Ich träume von dir.|Sueño contigo.
+die Hoffnung|Hoffnungen|la esperanza|Es gibt noch Hoffnung.|{Todavía/Aún} hay {esperanza/esperanzas}.
+aufgeben||rendirse / abandonar / renunciar|Du darfst nicht aufgeben!|¡No {debes/puedes/te puedes} {rendirte/abandonar/rendir}! // ¡No te rindas!
 das Ziel|Ziele|la meta / el objetivo / el destino|Was ist dein Ziel?|¿Cuál es tu {meta/objetivo}?
 erreichen||alcanzar / conseguir / lograr|Du kannst alles erreichen.|Puedes {alcanzarlo/conseguirlo/lograrlo} todo. // Lo puedes {alcanzar/conseguir/lograr} todo. // Puedes {conseguir/lograr/alcanzar} {todo/cualquier cosa}.
 der Wunsch|Wünsche|el deseo|Ich habe einen Wunsch.|Tengo un deseo.
@@ -374,13 +373,13 @@ entscheiden||decidir|Du kannst selbst entscheiden.|Puedes decidir tú {mismo/mis
 die Entscheidung|Entscheidungen|la decisión|Das war eine gute Entscheidung.|{Esa/Esta/Eso} {fue/ha sido/era} una buena decisión. // {Fue/Ha sido} una buena decisión.
 die Möglichkeit|Möglichkeiten|la posibilidad / la oportunidad / la opción|Es gibt viele Möglichkeiten.|Hay muchas {posibilidades/oportunidades/opciones}.
 stolz||orgulloso / orgullosa|Ich bin stolz auf dich.|Estoy {orgulloso/orgullosa} de ti.
-der Anfang|Anfänge|el principio / el comienzo / el inicio|Das ist erst der Anfang.|{Esto/Eso/Este} es solo el {principio/comienzo/inicio}. // Esto no es más que el {principio/comienzo/inicio}. // Es solo el {principio/comienzo/inicio}.
-das Ende|Enden|el final / el fin|Das Ende ist traurig.|El final es triste.
+der Schritt|Schritte|el paso|Das ist der erste Schritt.|{Es/Ese es/Este es/Eso es/Esto es} el primer paso.
+der Mut|-|el valor / la valentía / el coraje|Dafür brauchst du Mut.|Para eso {necesitas/hace falta/hay que tener} {valor/valentía/coraje}.
 weitermachen||seguir / continuar|Du musst weitermachen!|¡Tienes que {seguir/continuar/seguir adelante}! // ¡Debes {seguir/continuar/seguir adelante}!
 der Fortschritt|Fortschritte|el progreso / el avance|Du machst große Fortschritte.|{Haces/Estás haciendo} grandes {progresos/avances}. // Progresas mucho. // Avanzas mucho.
 fließend||con fluidez / fluido / fluida|Bald sprichst du fließend Deutsch.|Pronto {hablarás/hablas} alemán {con fluidez/fluido/fluidamente}. // Pronto {hablarás/hablas} con fluidez alemán.
 verbessern||mejorar (algo) / mejorar / corregir|Ich will mein Deutsch verbessern.|Quiero mejorar mi alemán.
-das Glück|-|la suerte / la felicidad|Du hast immer Glück!|¡Siempre tienes suerte!
+die Chance|Chancen|la oportunidad / la ocasión|Das ist deine Chance!|¡{Es/Esta es/Esa es} tu oportunidad!
 die Angst|Ängste|el miedo|Hab keine Angst!|¡No tengas miedo!
 eines Tages||algún día / un día|Eines Tages fahre ich nach Berlin.|{Algún día/Un día} {iré/voy/viajaré} a Berlín.
 der Moment|Momente|el momento|Einen Moment, bitte!|¡Un {momento/momentito}, por favor!
@@ -423,9 +422,11 @@ Lukas|Das ist die richtige Idee!|¡Esa es la idea correcta!`, qs: `
 ¿Qué piensa Anna de los errores?|Que sirven para aprender|Que dan miedo|Que hay que evitarlos` } });
 
 Z.addVerbs(`
+vermieten|alquilar a otro||hat vermietet|37
+ein·ziehen|instalarse||ist eingezogen|37
+auf·geben|rendirse|gib|hat aufgegeben|40
 tragen|llevar puesto|träg|hat getragen|36
 an·probieren|probarse ropa||hat anprobiert|36
-mieten|alquilar||hat gemietet|37
 um·ziehen|mudarse||ist umgezogen|37
 unterschreiben|firmar||hat unterschrieben|37
 bewerben|solicitar un puesto|bewirb|hat beworben|38
@@ -439,7 +440,6 @@ löschen|borrar||hat gelöscht|39
 herunter·laden|descargar|läd|hat heruntergeladen|39
 erfinden|inventar||hat erfunden|39
 verändern|cambiar||hat verändert|39
-träumen|soñar||hat geträumt|40
 erreichen|alcanzar||hat erreicht|40
 versuchen|intentar||hat versucht|40
 schaffen|conseguir||hat geschafft|40
@@ -451,6 +451,6 @@ verbessern|mejorar||hat verbessert|40
 [['können', 'konnte,konntest,konnte,konnten,konntet,konnten'], ['müssen', 'musste,musstest,musste,mussten,musstet,mussten'], ['wollen', 'wollte,wolltest,wollte,wollten,wolltet,wollten']]
   .forEach(([v, f]) => { if (Z.verbs[v]) Z.addPast(v + '|' + f + '|38'); });
 ['Müller', 'Lea', 'Hamburg', 'Hamburgo'].forEach(n => Z.proper.add(n));
-Z.extraGloss = Object.assign(Z.extraGloss || {}, { wuerde: 'haría (würde + infinitivo)', wuerdest: 'harías (würde + infinitivo)', wuerden: 'harían, haríamos', koennte: 'podría', koenntest: 'podrías', koennten: 'podría (usted), podríamos', haette: 'tendría; hätte gern: quisiera', haettest: 'tendrías', haetten: 'tendríamos, tendrían',
-  roter: 'rojo (masculino)', rote: 'roja, rojos', roten: 'rojo', blauen: 'azul', gruene: 'verde', schwarze: 'negro, negra', schwarzen: 'negros', weisses: 'blanco (neutro)', warmen: 'cálido', schoenes: 'bonito (neutro)', neue: 'nuevo, nueva, nuevos', neuen: 'nuevo, nuevos', netter: 'simpático', enge: 'estrecha', kleine: 'pequeño, pequeña', kleinen: 'pequeño, pequeña', alte: 'viejo, vieja', alten: 'viejo, vieja, viejos', grossen: 'grande', grosses: 'gran, grande (neutro)', grosse: 'grandes', gemuetlicher: 'más acogedor', beste: 'mejor', richtige: 'correcta', fertig: 'terminado, listo', dritten: 'tercero', ersten: 'primero',
-  meer: 'mar', socken: 'calcetines', lage: 'ubicación', hoch: 'alto', frei: 'libre', mai: 'mayo', einziehen: 'entrar a vivir', herr: 'señor', spannend: 'emocionante', rund: 'redonda', schuetzen: 'proteger', bauen: 'construir', putzen: 'limpiar', etwas: 'algo', klavier: 'piano', reise: 'viaje', selbst: 'uno mismo', sondern: 'sino', erst: 'solo, apenas', weiter: 'seguir (weiter + verbo)', leben: 'vida; vivir', lebt: 'vive', perfekt: 'perfecto', wenig: 'poco', nichts: 'nada', ihren: 'su', vierhundert: 'cuatrocientos', man: 'uno, se (impersonal)' });
+Z.extraGloss = Object.assign(Z.extraGloss || {}, { blaues: 'azul (neutro)', gruenen: 'verde', grauen: 'gris', bunte: 'de colores', moebeln: 'muebles (dativo)', modernen: 'moderno', vierzehn: 'catorce', text: 'texto', loesch: 'borra (löschen)', mach: 'haz (machen)', hab: 'ten (haben)', eines: 'de un; eines Tages: algún día', tages: 'eines Tages: algún día', a2kurs: 'curso A2', wuerde: 'haría (würde + infinitivo)', wuerdest: 'harías (würde + infinitivo)', wuerden: 'harían, haríamos', koennte: 'podría', koenntest: 'podrías', koennten: 'podría (usted), podríamos', haette: 'tendría; hätte gern: quisiera', haettest: 'tendrías', haetten: 'tendríamos, tendrían',
+  roter: 'rojo (masculino)', rote: 'roja, rojos', roten: 'rojo', blauen: 'azul', gruene: 'verde', schwarze: 'negro, negra', schwarzen: 'negros', weisses: 'blanco (neutro)', warmen: 'cálido', schoenes: 'bonito (neutro)', neue: 'nuevo, nueva, nuevos', neuen: 'nuevo, nuevos', netter: 'simpático', enge: 'estrecha', kleine: 'pequeño, pequeña', kleinen: 'pequeño, pequeña', alte: 'viejo, vieja', alten: 'viejo, vieja, viejos', grossen: 'grande', grosses: 'gran, grande (neutro)', grosse: 'grandes', gemuetlicher: 'más acogedor', beste: 'mejor', richtige: 'correcta', fertig: 'terminado, listo', dritten: 'tercero', ersten: 'primero', erste: 'primer',
+  meer: 'mar', socken: 'calcetines', lage: 'ubicación', hoch: 'alto', frei: 'libre', mai: 'mayo', herr: 'señor', spannend: 'emocionante', rund: 'redonda', schuetzen: 'proteger', bauen: 'construir', putzen: 'limpiar', etwas: 'algo', klavier: 'piano', reise: 'viaje', selbst: 'uno mismo', sondern: 'sino', erst: 'solo, apenas', weiter: 'seguir (weiter + verbo)', leben: 'vida; vivir', lebt: 'vive', perfekt: 'perfecto', wenig: 'poco', nichts: 'nada', ihren: 'su', vierhundert: 'cuatrocientos', man: 'uno, se (impersonal)' });

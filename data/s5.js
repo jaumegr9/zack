@@ -117,7 +117,7 @@ leidtun||dar pena / sentir (lamentar)|Das tut mir leid.|Lo siento. // Lo siento 
 zuhören||escuchar (con atención) / escuchar / atender|Kannst du mir bitte zuhören?|¿{Me puedes escuchar/Puedes escucharme}, por favor? // Por favor, ¿{me puedes escuchar/puedes escucharme}?
 passen||ir bien (convenir) / quedar bien / ir bien / encajar|Passt dir der Montag?|¿Te {va/viene} bien el lunes? // ¿El lunes te {va/viene} bien?
 schenken||regalar|Was schenkst du ihm?|¿Qué le regalas [a él]?
-die Einladung|Einladungen|la invitación|Danke für die Einladung!|¡Gracias por la invitación! // ¡Gracias por invitarme!
+die Freude|Freuden|la alegría|Musik macht mir Freude.|La música me {da alegría/alegra/hace feliz}.
 der Glückwunsch|Glückwünsche|la felicitación / la enhorabuena|Herzlichen Glückwunsch zum Geburtstag!|¡{Feliz cumpleaños/Muchas felicidades por tu cumpleaños/Felicidades por tu cumpleaños/Muchas felicidades/Felicidades}!
 zeigen||enseñar (mostrar) / mostrar / enseñar|Ich zeige dir die Stadt.|Te {enseño/muestro} la ciudad.
 die Blume|Blumen|la flor|Er schenkt ihr Blumen.|[Él] le regala flores [a ella].
@@ -125,9 +125,9 @@ leihen||prestar / dejar (prestado)|Kannst du mir Geld leihen?|¿{Me puedes prest
 folgen||seguir|Folgen Sie mir bitte!|¡{Sígame/Síganme}, por favor! // Por favor, ¡{sígame/síganme}!
 gratulieren||felicitar / dar la enhorabuena|Wir gratulieren dir!|¡Te felicitamos! // ¡Te damos la enhorabuena!
 die Hilfe|Hilfen|la ayuda|Danke für die Hilfe!|¡Gracias por la ayuda! // ¡Gracias por tu ayuda!
-die Karte|Karten|la tarjeta / la carta (de jugar) / el mapa|Ich schreibe dir eine Karte.|Te escribo una {tarjeta/postal}.
+das Paket|Pakete|el paquete|Das Paket ist für Marie.|El paquete es para Marie.
 die Überraschung|Überraschungen|la sorpresa|Das Geschenk ist eine Überraschung.|El regalo es una sorpresa.
-die Nachricht|Nachrichten|el mensaje / la noticia|Ich schicke dir eine Nachricht.|Te {envío/mando} un mensaje.
+der Brief|Briefe|la carta|Ich schreibe dir einen Brief.|Te escribo una carta.
 wem||a quién (dativo) / a quién / de quién|Wem gehört das Handy?|¿De quién es el móvil? // ¿A quién {le pertenece/pertenece} el móvil?`,
 sents: `
 Kannst du mir bitte helfen?|¿Me puedes ayudar, por favor? // ¿Puedes ayudarme, por favor? // Por favor, ¿{me puedes ayudar/puedes ayudarme}? // ¿Me ayudas, por favor?
@@ -453,5 +453,5 @@ Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   zum: 'al (zu + dem)', zur: 'a la (zu + der)', vom: 'del (von + dem)', beim: 'en casa del, junto al (bei + dem)',
   im: 'en el (in + dem)', ins: 'al, dentro del (in + das)', ans: 'al (an + das)',
   uns: 'nos, a nosotros', euch: 'os, a vosotros', dich: 'te, a ti (acusativo)', leid: 'pena («es tut mir leid»: lo siento)',
-  nachricht: 'mensaje', herzlichen: 'cordial, de corazón', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
+  nachricht: 'mensaje', dank: 'agradecimiento («vielen Dank»: muchas gracias)', fuenfhundert: 'quinientos', herzlichen: 'cordial, de corazón', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
 });
