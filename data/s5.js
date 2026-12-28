@@ -45,8 +45,8 @@ die Straßenbahn|Straßenbahnen|el tranvía|Die Straßenbahn kommt jetzt.|El tra
 das Motorrad|Motorräder|la moto / la motocicleta|Sein Motorrad ist alt.|Su moto es {vieja/antigua}.
 das Dorf|Dörfer|el pueblo|Ich wohne in einem Dorf.|Vivo en un pueblo.
 der Fahrer|Fahrer|el conductor / el chófer|Der Fahrer wartet nicht.|El conductor no espera.
-pünktlich||puntual / puntualmente|Der Zug ist pünktlich.|El tren es puntual. // El tren llega puntual.
-langsam||lento / lenta / despacio|Der Bus ist langsam.|El autobús es lento. // El autobús va lento.
+direkt||directo / directa / directamente|Fährt der Bus direkt zum Bahnhof?|¿El autobús va directo a la estación? // ¿Va el autobús directo a la estación? // ¿El autobús va directamente a la estación?
+die Fahrt|Fahrten|el trayecto / el viaje|Die Fahrt kostet drei Euro.|El {trayecto/viaje} cuesta tres euros.
 weit||lejos|Ist das weit?|¿Está lejos [eso/esto]? // ¿[Eso/Esto] está lejos? // ¿Queda lejos?`,
 sents: `
 Ich fahre mit dem Fahrrad zur Schule.|Voy en bicicleta {a la escuela/al colegio/al instituto}. // Voy {a la escuela/al colegio/al instituto} en bicicleta.|Primero cómo (mit dem Fahrrad) y después adónde (zur Schule).
@@ -113,15 +113,15 @@ gehören||pertenecer / ser de|Das Auto gehört ihm.|El coche {es suyo/es de él/
 danken||dar las gracias / agradecer|Ich danke dir.|Te doy las gracias. // Te lo agradezco.
 ihnen||les (a ellos) / a ellos / a ellas / les|Die Musik gefällt ihnen.|La música les gusta. // Les gusta la música. // {A ellos/A ellas} les gusta la música.
 fehlen||faltar / echar de menos|Du fehlst mir.|Te echo de menos. // Me haces falta. // Me faltas.
-schmecken||gustar (una comida) / saber (bien) / estar rico|Schmeckt dir der Kaffee?|¿Te gusta el café? // ¿Está {bueno/rico} el café? // ¿Te gusta este café?
+leidtun||dar pena / sentir (lamentar)|Das tut mir leid.|Lo siento. // Lo siento mucho. // {Eso/Esto} me da pena.
 zuhören||escuchar (con atención) / escuchar / atender|Kannst du mir bitte zuhören?|¿{Me puedes escuchar/Puedes escucharme}, por favor? // Por favor, ¿{me puedes escuchar/puedes escucharme}?
 passen||ir bien (convenir) / quedar bien / ir bien / encajar|Passt dir der Montag?|¿Te {va/viene} bien el lunes? // ¿El lunes te {va/viene} bien?
 schenken||regalar|Was schenkst du ihm?|¿Qué le regalas [a él]?
-das Geschenk|Geschenke|el regalo|Das Geschenk ist für dich.|El regalo es para ti.
-der Geburtstag|Geburtstage|el cumpleaños|Heute ist mein Geburtstag.|Hoy es mi cumpleaños.
+die Einladung|Einladungen|la invitación|Danke für die Einladung!|¡Gracias por la invitación! // ¡Gracias por invitarme!
+der Glückwunsch|Glückwünsche|la felicitación / la enhorabuena|Herzlichen Glückwunsch zum Geburtstag!|¡{Feliz cumpleaños/Muchas felicidades por tu cumpleaños/Felicidades por tu cumpleaños/Muchas felicidades/Felicidades}!
 zeigen||enseñar (mostrar) / mostrar / enseñar|Ich zeige dir die Stadt.|Te {enseño/muestro} la ciudad.
 die Blume|Blumen|la flor|Er schenkt ihr Blumen.|[Él] le regala flores [a ella].
-schicken||enviar / mandar|Ich schicke dir die Nummer.|Te {envío/mando} el número.
+leihen||prestar / dejar (prestado)|Kannst du mir Geld leihen?|¿{Me puedes prestar/Puedes prestarme/Me puedes dejar/Puedes dejarme/Me prestas/Me dejas} dinero?
 folgen||seguir|Folgen Sie mir bitte!|¡{Sígame/Síganme}, por favor! // Por favor, ¡{sígame/síganme}!
 gratulieren||felicitar / dar la enhorabuena|Wir gratulieren dir!|¡Te felicitamos! // ¡Te damos la enhorabuena!
 die Hilfe|Hilfen|la ayuda|Danke für die Hilfe!|¡Gracias por la ayuda! // ¡Gracias por tu ayuda!
@@ -194,8 +194,8 @@ bei + dem se junta: **beim**.
 words: `
 der Park|Parks|el parque|Der Park ist sehr schön.|El parque es muy {bonito/hermoso}.
 durch||a través de / por (a través de) / por|Wir gehen durch den Park.|Vamos {por/a través del} parque. // Vamos por el parque. // Pasamos por el parque. // Atravesamos el parque. // Cruzamos el parque.
-für||para / por|Das ist für dich.|{Esto/Eso} es para ti.
-ohne||sin|Ich gehe ohne meinen Bruder.|Voy sin mi hermano. // Me voy sin mi hermano.
+die Richtung|Richtungen|la dirección (hacia dónde) / la dirección / el sentido|Ist das die Richtung zum Bahnhof?|¿{Es esta/Es esa/Esta es/Esa es} la dirección {a/hacia/de} la estación?
+der Kreisverkehr|Kreisverkehre|la rotonda / la glorieta|Der Kreisverkehr ist sehr groß.|La {rotonda/glorieta} es muy grande.
 gegen||contra / en contra de|Wir spielen gegen die Nachbarn.|Jugamos contra los vecinos.
 die Straße|Straßen|la calle / la carretera|Die Straße ist lang.|La calle es larga.
 die Ecke|Ecken|la esquina / el rincón|Der Bus fährt um die Ecke.|El autobús {dobla/gira/gira en} la esquina.
@@ -379,7 +379,7 @@ die Badewanne|Badewannen|la bañera|Die Badewanne ist voll.|La bañera está lle
 der Balkon|Balkone|el balcón / la terraza|Wir sitzen auf dem Balkon.|Estamos {sentados/sentadas} en {el balcón/la terraza}.
 die Treppe|Treppen|la escalera / las escaleras|Die Treppe ist neben der Tür.|{La escalera está/Las escaleras están} {al lado de/junto a} la puerta.
 der Keller|Keller|el sótano|Das Fahrrad steht im Keller.|La bicicleta está en el sótano.
-der Kühlschrank|Kühlschränke|la nevera / el frigorífico|Die Milch steht im Kühlschrank.|La leche está en {la nevera/el frigorífico}.
+das Kissen|Kissen|el cojín / la almohada|Das Kissen liegt auf dem Sofa.|El cojín está {en el/sobre el/encima del} sofá.
 die Kiste|Kisten|la caja / el cajón|Die Kiste steht im Keller.|La caja está en el sótano.
 die Sache|Sachen|la cosa|Meine Sachen sind im Auto.|Mis cosas están en el coche.
 leer||vacío / vacía|Der Kühlschrank ist leer.|{La nevera está vacía/El frigorífico está vacío}.
@@ -421,6 +421,8 @@ Paul|Nein, er ist leer!|¡No, está vacía!`, qs: `
 ¿Qué hay en la nevera?|Nada|Leche|Pan` } });
 
 Z.addVerbs(`
+leid·tun|dar pena|tue,tust,tut,tun,tut,tun|hat leidgetan|22
+leihen|prestar||hat geliehen|22
 fehlen|faltar||hat gefehlt|22
 zu·hören|escuchar con atención||hat zugehört|22
 folgen|seguir||ist gefolgt|22
@@ -432,11 +434,9 @@ helfen|ayudar|hilf|hat geholfen|22
 gefallen|gustar|gefäll|hat gefallen|22
 gehören|pertenecer||hat gehört|22
 danken|dar las gracias||hat gedankt|22
-schmecken|gustar (una comida)||hat geschmeckt|22
 passen|ir bien||hat gepasst|22
 schenken|regalar||hat geschenkt|22
 zeigen|enseñar, mostrar||hat gezeigt|22
-schicken|enviar||hat geschickt|22
 gratulieren|felicitar||hat gratuliert|22
 ab·biegen|girar||ist abgebogen|23
 stehen|estar de pie||hat gestanden|24
@@ -453,5 +453,5 @@ Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   zum: 'al (zu + dem)', zur: 'a la (zu + der)', vom: 'del (von + dem)', beim: 'en casa del, junto al (bei + dem)',
   im: 'en el (in + dem)', ins: 'al, dentro del (in + das)', ans: 'al (an + das)',
   uns: 'nos, a nosotros', euch: 'os, a vosotros', dich: 'te, a ti (acusativo)', leid: 'pena («es tut mir leid»: lo siento)',
-  nachricht: 'mensaje', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
+  nachricht: 'mensaje', herzlichen: 'cordial, de corazón', polizei: 'policía', meer: 'mar', rot: 'rojo', bis: 'hasta'
 });
