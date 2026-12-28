@@ -74,7 +74,7 @@
     gapw() { const o = it(x.id), k = Z.gapPos(o), w = o.xde.split(' '), pt = (w[k].match(/[.,!?]+$/) || [''])[0]; w[k] = '___' + pt; return `<p class="ask">Completa la frase</p><div class="nw" style="align-items:flex-start;text-align:left"><div class="sent" lang="de">${gapHtml(w.join(' '))}</div><div class="mute">${esc(Z.show(o.xes))}</div></div>` + opts(x.o.map(i => [i, esc(it(i).sg || it(i).de)]), 'two'); },
     dlg() {
       const D = Z.units[x.u].dlg, me = D.lines[0].who, from = Math.max(0, x.a - 2);
-      const m = (l, k) => { const last = k === x.i && x.o, d = last ? gapHtml(l.de.replace(l.gap, '___'), 1) : gloss(l.de); return `<div class="msg ${l.who === me ? '' : 'r'}"><small>${esc(l.who)}</small><b lang="de">${d}</b><em>${esc(l.es)}</em></div>`; };
+      const m = (l, k) => { const last = k === x.i && x.o, d = last ? gapHtml(l.gd, 1) : gloss(l.de); return `<div class="msg ${l.who === me ? '' : 'r'}"><small>${esc(l.who)}</small><b lang="de">${d}</b><em>${esc(l.es)}</em></div>`; };
       return `<p class="ask">${esc(D.title)}</p><div class="chat">${D.lines.slice(from, x.i + 1).map((l, k) => m(l, from + k)).join('')}</div><div class="fill"></div>` + (x.o ? opts(x.o.map(v => [v, esc(v)])) : '');
     },
     q() { const D = Z.units[x.u].dlg, q = D.qs[x.i]; return `<p class="ask">${esc(D.title)}</p><div class="nw"><div class="sent">${esc(q.q)}</div><p class="mute">Según el diálogo</p></div>` + opts(x.o.map(v => [v, esc(v)])); },

@@ -34,10 +34,10 @@ der Kaffee|Kaffees|el café|Mein Vater trinkt viel Kaffee.|Mi padre {bebe/toma} 
 der Zucker|-|el azúcar|Haben wir Zucker?|¿Tenemos azúcar?
 das Fleisch|-|la carne|Anna kauft kein Fleisch.|Anna no compra carne.
 der Fisch|Fische|el pescado / el pez|Der Fisch ist frisch.|El pescado {es/está} fresco.
-holen||ir a buscar / traer / ir a por / buscar|Ich hole den Kaffee.|{Voy a buscar/Voy a por/Traigo/Voy por} el café.
+holen||ir a buscar / ir a por / traer|Ich hole den Kaffee.|{Voy a buscar/Voy a por/Traigo/Voy por} el café.
 das Gemüse|-|la verdura / las verduras|Das Gemüse ist frisch.|La verdura {es/está} fresca. // Las verduras {son/están} frescas.
 das Obst|-|la fruta|Wir kaufen oft Obst.|Compramos fruta a menudo. // Muchas veces compramos fruta. // Compramos mucha fruta.
-lecker||rico / rica / delicioso / deliciosa / bueno / buena|Der Kuchen ist lecker!|¡{La tarta/El pastel} está {rica/rico/deliciosa/delicioso/buena/bueno}!
+lecker||rico / rica / delicioso / deliciosa|Der Kuchen ist lecker!|¡{La tarta/El pastel} está {rica/rico/deliciosa/delicioso/buena/bueno}!
 der Tee|Tees|el té|Trinkst du den Tee?|¿Te {bebes/tomas} el té? // ¿{Bebes/Tomas} el té?
 der Saft|Säfte|el zumo|Der Saft ist kalt.|El zumo está frío.
 die Butter|-|la mantequilla|Wo ist die Butter?|¿Dónde está la mantequilla?
@@ -123,7 +123,7 @@ das Messer|Messer|el cuchillo|Das Messer ist neu.|El cuchillo es nuevo.
 die Gabel|Gabeln|el tenedor|Ich habe keine Gabel.|No tengo tenedor.
 der Löffel|Löffel|la cuchara|Brauchst du einen Löffel?|¿Necesitas una cuchara?
 sehen||ver|Wir sehen den Mann.|Vemos al {hombre/señor}.
-das Mittagessen|Mittagessen|el almuerzo / la comida (del mediodía) / la comida|Wann ist das Mittagessen?|¿{Cuándo/A qué hora} es {el almuerzo/la comida}?
+das Mittagessen|Mittagessen|el almuerzo / la comida del mediodía|Wann ist das Mittagessen?|¿{Cuándo/A qué hora} es {el almuerzo/la comida}?
 die Nudeln|pl|la pasta / los fideos / los macarrones|Die Nudeln sind lecker.|{La pasta está rica/La pasta está buena/La pasta está deliciosa/Los fideos están ricos/Los fideos están buenos}.
 lesen||leer|Wir lesen gern.|Nos gusta leer.
 die Zeitung|Zeitungen|el periódico / el diario|Mein Vater liest die Zeitung.|Mi padre lee el {periódico/diario}.
@@ -283,7 +283,7 @@ kennen||conocer|Kennst du Marie?|¿Conoces a Marie?
 der Kühlschrank|Kühlschränke|la nevera / el frigorífico / el refrigerador|Der Kühlschrank ist neu.|La nevera es nueva. // El frigorífico es nuevo.
 ihn||lo (a él) / lo / le / a él|Wer kennt ihn?|¿Quién {lo/le} conoce?
 fahren||ir (en vehículo) / conducir / ir en coche|Wir fahren nach Hause.|{Vamos/Nos vamos} a casa. // {Vamos/Nos vamos} a casa en coche.
-lieben||querer (a alguien) / amar / querer|Wir lieben unsere Kinder.|{Queremos/Amamos} a nuestros hijos.
+lieben||amar / querer a alguien|Wir lieben unsere Kinder.|{Queremos/Amamos} a nuestros hijos.
 der Topf|Töpfe|la olla / la cazuela|Der Topf ist zu klein.|La {olla/cazuela} es demasiado pequeña.
 das Rezept|Rezepte|la receta|Ich suche ein Rezept.|Busco una receta.
 fragen||preguntar|Wir fragen meine Mutter.|{Le preguntamos/Preguntamos} a mi madre.
@@ -361,7 +361,7 @@ Con acciones, usa **gern**: Ich koche gern.
 > Der Salat ist für meinen Bruder. | La ensalada es para mi hermano.
 ! No digas «mir mag»: ich **mag** Pizza es literalmente «yo aprecio la pizza».` }],
 words: `
-möchten||querer (quisiera) / querer / desear|Wir möchten etwas trinken.|{Quisiéramos/Queremos/Nos gustaría/Querríamos} {beber/tomar} algo.
+möchten||quisiera, querría / quisiera / querría / me gustaría / desear|Wir möchten etwas trinken.|{Quisiéramos/Queremos/Nos gustaría/Querríamos} {beber/tomar} algo.
 das Restaurant|Restaurants|el restaurante|Das Restaurant ist teuer.|El restaurante es caro.
 bestellen||pedir (en un restaurante) / pedir / encargar|Wir bestellen eine Pizza.|Pedimos una pizza.
 die Speisekarte|Speisekarten|la carta / el menú|Die Speisekarte, bitte!|¡La carta, por favor! // ¡El menú, por favor!
@@ -381,7 +381,7 @@ der Nachtisch|Nachtische|el postre|Ich nehme keinen Nachtisch.|No {tomo/quiero} 
 vegetarisch||vegetariano / vegetariana|Ist die Suppe vegetarisch?|¿Es vegetariana la sopa? // ¿La sopa es vegetariana?
 das Schnitzel|Schnitzel|el escalope / el filete empanado|Das Schnitzel ist sehr groß.|El {escalope/filete empanado} es muy grande.
 scharf||picante / afilado / afilada|Die Suppe ist zu scharf.|La sopa {está/es} demasiado picante. // La sopa pica demasiado.
-schmecken||saber (sabor) / saber bien / gustar|Die Nudeln schmecken gut.|{La pasta/El plato de pasta} {sabe bien/está buena/está rica}. // Los fideos {saben bien/están buenos/están ricos}.
+schmecken||saber bien (comida) / tener buen sabor / estar bueno|Die Nudeln schmecken gut.|{La pasta/El plato de pasta} {sabe bien/está buena/está rica}. // Los fideos {saben bien/están buenos/están ricos}.
 der Gast|Gäste|el invitado / el cliente (de un restaurante) / el huésped / la invitada|Der Gast bestellt einen Wein.|El {cliente/invitado} pide un vino.
 frei||libre|Ist der Tisch frei?|¿Está libre la mesa? // ¿La mesa está libre?
 lieber||preferir (con otro verbo) / preferiblemente / mejor / más bien|Ich trinke lieber Tee.|Prefiero {beber/tomar} té. // Prefiero [el] té.

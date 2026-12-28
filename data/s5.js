@@ -1,7 +1,7 @@
 /* Línea U5 · el dativo, las preposiciones y la ciudad (estaciones 21 a 25) */
-Z.section({ line: 'U5', t: 'Por la ciudad', d: 'Moverte, orientarte y decir dónde está cada cosa', c: '#7b4fd6' });
+Z.section({ id: 's5', line: 'U5', t: 'Por la ciudad', d: 'Moverte, orientarte y decir dónde está cada cosa', c: '#7b4fd6' });
 
-Z.unit({ t: '¿Cómo vas?', goal: 'Di en qué vas y adónde',
+Z.unit({ id: 'u21', t: '¿Cómo vas?', goal: 'Di en qué vas y adónde',
 cards: [
 { t: 'El dativo', b: `
 Detrás de algunas palabras, como **mit** (con), el artículo cambia. Ese caso se llama **dativo**.
@@ -84,7 +84,7 @@ Paul|Doch, aber es ist sehr alt!|¡Sí, pero es muy vieja!`, qs: `
 ¿Adónde quiere ir Anna?|A la estación|A la escuela|Al centro
 ¿Cómo va Paul a la estación?|A pie|En metro|En bicicleta` } });
 
-Z.unit({ t: '¿Te ayudo?', goal: 'Ayuda, da las gracias y di qué te gusta',
+Z.unit({ id: 'u22', t: '¿Te ayudo?', goal: 'Ayuda, da las gracias y di qué te gusta',
 cards: [
 { t: 'A mí, a ti, a él…', b: `
 Los pronombres también tienen dativo. Equivalen a «me, te, le» o «a mí, a ti, a él»:
@@ -165,7 +165,7 @@ Lukas|Super, das ist unser Geschenk!|¡Genial, ese es nuestro regalo!`, qs: `
 ¿Qué propone regalar Anna?|Un libro|Un móvil|Música
 ¿De quién es el móvil?|De Marie|De Lukas|De Anna` } });
 
-Z.unit({ t: 'Todo recto', goal: 'Pregunta por un sitio y explica el camino',
+Z.unit({ id: 'u23', t: 'Todo recto', goal: 'Pregunta por un sitio y explica el camino',
 cards: [
 { t: 'Preposiciones con acusativo', b: `
 Cinco preposiciones van siempre con acusativo. Solo cambia el masculino: der pasa a **den**, ein a **einen**.
@@ -253,7 +253,7 @@ Marie|Bitte! Hier, der Stadtplan ist für Sie.|¡De nada! Tenga, el plano es par
 ¿Hacia dónde gira Paul en el semáforo?|A la derecha|A la izquierda|Sigue recto
 ¿Por dónde tiene que pasar?|Por el parque|Por el puente|Por la plaza` } });
 
-Z.unit({ t: '¿Dónde está?', goal: 'Sitúa los lugares de la ciudad',
+Z.unit({ id: 'u24', t: '¿Dónde está?', goal: 'Sitúa los lugares de la ciudad',
 cards: [
 { t: '¿Dónde? + dativo', b: `
 Nueve preposiciones de lugar llevan dativo cuando dices **dónde** está algo (**wo?**):
@@ -338,7 +338,7 @@ Anna|Gut, dann gehen wir zu Marie!|¡Bien, pues vamos con Marie!`, qs: `
 ¿Dónde está Lukas?|Dentro del museo|Delante del museo|En el teatro
 ¿Dónde está el ayuntamiento?|Entre la iglesia y el teatro|Detrás del museo|Delante de la iglesia` } });
 
-Z.unit({ t: 'Cada cosa en su sitio', goal: 'Coloca los muebles: dónde y adónde',
+Z.unit({ id: 'u25', t: 'Cada cosa en su sitio', goal: 'Coloca los muebles: dónde y adónde',
 cards: [
 { t: '¿Dónde o adónde?', b: `
 Las nueve preposiciones de lugar cambian de caso según la pregunta:

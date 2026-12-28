@@ -307,7 +307,7 @@
       const [de, a, w, es, ex] = F(l);
       u.drills.push(add({ id: 'd:' + de + '=' + a, k: 'd', de, a: a.split('/').map(x => x.trim()), w: w.split('/').map(x => x.trim()), es, why: ex }));
     }
-    if (o.dlg) u.dlg = { title: o.dlg.title, lines: lines(o.dlg.lines).map(l => { const [who, de, es] = F(l), g = de.match(/\*([^*]+)\*/); return { who, de: de.replace(/\*/g, ''), es, gap: g && g[1] }; }),
+    if (o.dlg) u.dlg = { title: o.dlg.title, lines: lines(o.dlg.lines).map(l => { const [who, de, es] = F(l), g = de.match(/\*([^*]+)\*/); return { who, de: de.replace(/\*/g, ''), gd: de.replace(/\*[^*]+\*/, '___'), es, gap: g && g[1] }; }),
       qs: lines(o.dlg.qs).map(l => { const [q, a, ...w] = F(l); return { q, a, w }; }) };
     Z.units.push(u); Z.sections[u.sec].units.push(u.n);
   };
