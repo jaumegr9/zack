@@ -59,6 +59,7 @@
     const d = dist(u, t);
     if (d > (t.length >= 9 ? 2 : 1)) return false;
     if (Z.known[lang].has(u)) return false;
+    if (u.replace(/(.)\1/g, '$1') === t.replace(/(.)\1/g, '$1')) return true; // consonante doble
     let p = 0; while (p < u.length && p < t.length && u[p] === t[p]) p++;
     const ends = lang === 'de' ? endDe : endEs;
     if (!noun && p >= 2 && ends.has(u.slice(p)) && ends.has(t.slice(p))) return false;
@@ -99,6 +100,19 @@
     const stems = gerIrr[m[2]] || [m[2].replace(/(ando|iendo|yendo)$/, '')], r = [];
     for (const st of stems) for (const e of estar[m[1]]) r.push(s.replace(m[0], st + e));
     return r;
+  }
+  /* «mañana jugaré» y «mañana voy a jugar» valen por el presente alemán con valor de futuro */
+  const futIrr = { ir: 'voy vas va vamos vais van', tendr: 'tengo tienes tiene tenemos teneis tienen', vendr: 'vengo vienes viene venimos venis vienen', har: 'hago haces hace hacemos haceis hacen', ser: 'soy eres es somos sois son', estar: 'estoy estas esta estamos estais estan', podr: 'puedo puedes puede podemos podeis pueden',
+    saldr: 'salgo sales sale salimos salis salen', querr: 'quiero quieres quiere queremos quereis quieren', sabr: 'se sabes sabe sabemos sabeis saben', jugar: 'juego juegas juega jugamos jugais juegan', empezar: 'empiezo empiezas empieza empezamos empezais empiezan', dormir: 'duermo duermes duerme dormimos dormis duermen', volver: 'vuelvo vuelves vuelve volvemos volveis vuelven', ver: 'veo ves ve vemos veis ven' };
+  const infIrr = { tener: 'tendr', venir: 'vendr', hacer: 'har', poder: 'podr', salir: 'saldr', querer: 'querr', saber: 'sabr' };
+  function unFut(s) {
+    const en = ['e', 'as', 'a', 'emos', 'eis', 'an'], pr = { a: ['o', 'as', 'a', 'amos', 'ais', 'an'], e: ['o', 'es', 'e', 'emos', 'eis', 'en'], i: ['o', 'es', 'e', 'imos', 'is', 'en'] };
+    const pres = (inf, p) => futIrr[inf] ? futIrr[inf].split(' ')[p] : pr[inf.slice(-2, -1)] ? inf.slice(0, -2) + pr[inf.slice(-2, -1)][p] : null;
+    let m = s.match(/\b(voy|vas|va|vamos|vais|van) a ([a-zñ]+r)(se)?\b/);
+    if (m) { const f = pres(infIrr[m[2]] || m[2], ['voy', 'vas', 'va', 'vamos', 'vais', 'van'].indexOf(m[1])); return f ? [s.replace(m[0], f)] : []; }
+    m = s.match(/\b([a-zñ]*r)(e|as|a|emos|eis|an)\b/);
+    if (m) { const f = pres(m[1], en.indexOf(m[2])); return f ? [s.replace(m[0], f)] : []; }
+    return [];
   }
   const advEs = new Set('hoy manana ahora tambien siempre ayer nunca normalmente aqui alli ya todavia despues antes luego en con a por los el este esta esa desde sin para de quiza primero cada pronto entonces solo juntos juntas mucho muy de'.split(' '));
   function movedEs(u, t) { // mismo contenido con un complemento cambiado de sitio
@@ -159,6 +173,7 @@
       users = [canon(u)]; users.push(...unGer(users[0]));
       const de = ctx.de ? nDe(ctx.de).split(' ') : [];
       const set = new Set(de.flatMap(w => pronEs[w] || []));
+      if (de.some(w => /^(morgen|naechste[nrs]?|bald|spaeter|uebermorgen|samstag|sonntag|wochenende|abend)$/.test(w))) users.push(...unFut(users[0]));
       if (set.size) users = [...new Set(users.flatMap(x => dropPron(x.split(' '), set)))];
     }
     let bestT = null, bestD = 99;
@@ -277,9 +292,9 @@
   /* ---------- carga de contenido ---------- */
   const lines = s => (s || '').split('\n').map(x => x.trim()).filter(Boolean);
   const F = l => l.split('|').map(x => x.trim());
-  Z.section = o => { Z.sections.push(Object.assign(o, { units: [] })); };
+  Z.section = o => { Z.sections.push(Object.assign({ id: 's' + (Z.sections.length + 1) }, o, { units: [] })); };
   Z.unit = o => {
-    const u = { n: Z.units.length, t: o.t, goal: o.goal, cards: o.cards || [], words: [], sents: [], drills: [], dlg: null, sec: Z.sections.length - 1 };
+    const u = { n: Z.units.length, id: o.id || 'u' + (Z.units.length + 1), t: o.t, goal: o.goal, cards: o.cards || [], words: [], sents: [], drills: [], dlg: null, sec: Z.sections.length - 1 };
     const add = it => { it.u = u.n; if (Z.items[it.id]) { if (Z.dupes) Z.dupes.push(it.id + ' u' + (u.n + 1)); return it.id; } Z.items[it.id] = it; return it.id; };
     for (const l of lines(o.words)) {
       const [de, pl, es, xde, xes] = F(l), m = de.match(/^(der|die|das) (.+)$/);
@@ -314,14 +329,18 @@
       }
       const base = pres;
       if (pre) { pres = pres.map(f => f + ' ' + pre); inf = pre + inf; }
-      const v = Z.verbs[inf] = { inf, es, pres, perf, part: perf ? perf.split(' ')[1] : '', aux: perf ? perf.split(' ')[0] : '', u: +un - 1 };
+      const v = Z.verbs[inf] = { inf, es, pres, perf, part: perf ? perf.split(' ')[1] : '', aux: perf ? perf.split(' ')[0] : '', uid: 'u' + un, u: +un - 1 };
       base.forEach((f, p) => reg(f, inf, p)); reg(inf, inf, 6); if (v.part) reg(v.part, inf, 7);
     }
   };
-  Z.addPast = s => { for (const l of lines(s)) { const [inf, forms, un] = F(l), f = forms.split(',').map(x => x.trim()); if (Z.verbs[inf]) { Z.verbs[inf].past = f; Z.verbs[inf].pu = +un - 1; } f.forEach((x, p) => reg(x, inf, p)); } };
+  Z.addPast = s => { for (const l of lines(s)) { const [inf, forms, un] = F(l), f = forms.split(',').map(x => x.trim()); if (Z.verbs[inf]) { Z.verbs[inf].past = f; Z.verbs[inf].puid = 'u' + un; } f.forEach((x, p) => reg(x, inf, p)); } };
   function reg(f, inf, p) { const k = nDe(f); (Z.vforms[k] = Z.vforms[k] || []).push({ inf, p, form: f }); }
 
+  /* los id de línea y estación son permanentes: el progreso se guarda con ellos, no con la posición */
+  Z.at = id => Z.units.findIndex(u => u.id === id);
   Z.finish = () => {
+    for (const v of Object.values(Z.verbs)) { const i = Z.at(v.uid); if (i >= 0) v.u = i; if (v.puid) { const k = Z.at(v.puid); v.pu = k < 0 ? 999 : k; } }
+    let h = 7; for (const s of Z.units.map(u => u.id + u.words.length + '.' + u.sents.length + '.' + u.drills.length).join() + Object.keys(Z.items).length) h = (h * 31 + s.charCodeAt(0)) >>> 0; Z.sig = h.toString(36);
     const kn = (s, l) => { for (const v of expand(s)) for (const w of norm(v, l).split(' ')) Z.known[l].add(w); };
     for (const id in Z.items) {
       const it = Z.items[id];

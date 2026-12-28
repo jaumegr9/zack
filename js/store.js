@@ -9,16 +9,20 @@
   const today = () => dayStr(now()), todayN = () => dayNum(today());
   const numToStr = n => { const d = new Date(n * 864e5); return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()); };
 
-  const blank = () => ({ v: 1, app: 'zack', created: today(), xp: 0, best: 0, streak: 0, last: '', days: {}, srs: {}, prog: {}, tests: {}, err: {}, acc: {}, tr: {}, pace: 1, saved: 0, bk: '',
+  const blank = () => ({ v: 2, app: 'zack', created: today(), xp: 0, best: 0, streak: 0, last: '', days: {}, srs: {}, prog: {}, skip: {}, tests: {}, err: {}, acc: {}, tr: {}, pace: 1, saved: 0, bk: '',
     set: { len: 2, goal: 20, rate: 1, voice: '', audio: true, sound: true, theme: 'auto', mute: 0 } });
   let S = blank();
 
   function migrate(o) { // las versiones nuevas solo añaden campos; nunca se borra nada
     const b = blank();
     if (!o || typeof o !== 'object' || o.app !== 'zack') return null;
-    const r = Object.assign({}, b, o); r.set = Object.assign({}, b.set, o.set || {});
-    for (const k of ['days', 'srs', 'prog', 'tests', 'err', 'acc', 'tr']) if (!r[k] || typeof r[k] !== 'object') r[k] = {};
+    const r = Object.assign({}, b, o), from = o.v || 1; r.v = b.v; r.set = Object.assign({}, b.set, o.set || {});
+    for (const k of ['days', 'srs', 'prog', 'skip', 'tests', 'err', 'acc', 'tr']) if (!r[k] || typeof r[k] !== 'object') r[k] = {};
     for (const [a, z] of Object.entries(Z.renamed || {})) for (const k of ['srs', 'err', 'acc']) if (r[k][a] !== undefined && r[k][z] === undefined) { r[k][z] = r[k][a]; delete r[k][a]; }
+    if (from < 2) { // v1 numeraba las estaciones por posición; desde v2 se usan sus id permanentes
+      const re = (x, p) => Object.fromEntries(Object.entries(x).filter(([k]) => /^\d+$/.test(k)).map(([k, v]) => [p + k, v]));
+      r.prog = re(r.prog, 'u'); r.skip = re(r.skip, 'u'); r.tests = re(r.tests, 's');
+    }
     return r;
   }
   /* doble copia: localStorage + IndexedDB */
@@ -93,31 +97,47 @@
 
   /* ---------- camino ---------- */
   const LES = 5;
-  const P = u => S.prog[u + 1] || [0, 0, 0, 0, 0];
+  const uid = u => Z.units[u].id, sid = s => Z.sections[s].id;
+  const P = u => S.prog[uid(u)] || [0, 0, 0, 0, 0];
   const lessonDone = (u, l) => P(u)[l] === 3;
   const unitDone = u => P(u).every(x => x === 3);
-  const secDone = s => Z.sections[s].units.every(unitDone);
-  const tested = s => !!S.tests[s + 1];
-  function setPart(u, l, part) { const p = S.prog[u + 1] = P(u).slice(); p[l] |= part; }
-  function secOpen(s) { return s === 0 || (Z.sections[s - 1] && secDone(s - 1) && tested(s - 1)) || !!S.tests['o' + (s + 1)]; }
-  function unitOpen(u) { const s = Z.units[u].sec, us = Z.sections[s].units; return unitDone(u) || (secOpen(s) && (us[0] === u || unitDone(u - 1))); }
-  function current() { // primer paso pendiente
-    for (let s = 0; s < Z.sections.length; s++) {
-      for (const u of Z.sections[s].units) if (!unitDone(u)) { const l = P(u).findIndex(x => x !== 3); return { u, l, part: P(u)[l] & 1 ? 2 : 1 }; }
-      if (!tested(s)) return { test: s };
-    }
+  const front = () => { for (let u = Z.units.length - 1; u >= 0; u--) if (unitDone(u)) return u; return -1; }; // última estación hecha
+  const lastOf = s => Z.sections[s].units[Z.sections[s].units.length - 1];
+  const secDone = s => front() >= lastOf(s);
+  const tested = s => !!S.tests[sid(s)];
+  const testOf = s => S.tests[sid(s)];
+  const setTest = (s, v) => { S.tests[sid(s)] = v; };
+  const skipped = u => !!S.skip[uid(u)];
+  function setPart(u, l, part) { const p = S.prog[uid(u)] = P(u).slice(); p[l] |= part; S.begun = 1; }
+  function step(u) { const p = P(u), l = p.findIndex(x => x !== 3); return { u, l, part: p[l] & 1 ? 2 : 1 }; }
+  function current() { // siguiente paso: después de lo último hecho; las estaciones nuevas intercaladas quedan abiertas atrás
+    const f = front();
+    if (f >= 0) { const s = Z.units[f].sec; if (f === lastOf(s) && !tested(s)) return { test: s }; }
+    for (let u = f + 1; u < Z.units.length; u++) if (!unitDone(u)) return step(u);
+    for (let u = 0; u < f; u++) if (!unitDone(u)) return step(u);
     return null;
   }
+  function unitOpen(u) { const c = current(); return unitDone(u) || u < front() || !!(c && c.u === u); }
+  function secOpen(s) { return Z.sections[s].units.some(unitOpen); }
+  const markSkipped = (u, iv, day) => { S.prog[uid(u)] = [3, 3, 3, 3, 3]; for (const id of Z.units[u].words) if (!S.srs[id]) S.srs[id] = [iv, 2.3, day(), 1, 0]; };
   function skipSection(s) { // examen superado sin hacer las lecciones: también da por sabidas las anteriores
     const t = todayN(); let k = 0;
     for (let i = 0; i <= s; i++) {
-      for (const u of Z.sections[i].units) if (!unitDone(u)) {
-        S.prog[u + 1] = [3, 3, 3, 3, 3];
-        for (const id of Z.units[u].words) if (!S.srs[id]) S.srs[id] = [10, 2.3, t + 3 + (k++ % 40), 1, 0];
-      }
-      if (!S.tests[i + 1]) S.tests[i + 1] = { ok: 1, p: 100, d: today(), skip: i < s ? 1 : 0 };
+      for (const u of Z.sections[i].units) if (!unitDone(u)) { S.skip[uid(u)] = 1; markSkipped(u, 7, () => t + 2 + Math.floor(k++ / 8)); }
+      if (!tested(i)) setTest(i, { ok: 1, p: 100, d: today(), skip: 1 });
     }
-    if (Z.sections[s + 1]) S.tests['o' + (s + 2)] = 1;
+    S.begun = 1;
+  }
+
+  /* empezar en una estación concreta: las anteriores quedan saltadas, abiertas por si apetece hacerlas */
+  function startAt(u) {
+    const t = todayN(); let k = 0;
+    for (const { n } of Z.units) {
+      if (n < u && !unitDone(n)) { S.skip[uid(n)] = 1; markSkipped(n, 3, () => t + 1 + Math.floor(k++ / 8)); } // se comprueban poco a poco en los repasos
+      if (n >= u && skipped(n)) { delete S.prog[uid(n)]; delete S.skip[uid(n)]; }
+    }
+    Z.sections.forEach((s, i) => { const l = lastOf(i); if (l < u && !tested(i)) setTest(i, { ok: 1, p: 100, d: today(), skip: 1 }); else if (l >= u && tested(i) && testOf(i).skip) delete S.tests[s.id]; });
+    S.begun = 1;
   }
 
   /* ---------- copia de seguridad ---------- */
@@ -125,9 +145,9 @@
   function parseBackup(txt) { let o; try { o = migrate(JSON.parse(String(txt).trim())); } catch (e) { return null; } return o && typeof o.xp === 'number' ? o : null; }
   function replace(o) { try { localStorage.setItem(KEY + '.anterior', JSON.stringify(S)); } catch (e) { /* sin espacio */ } S = o; Z.S = S; save(); return S; }
 
-  Object.assign(Z, { store: { load, save, flush, grade, level, due, streakNow, doneToday, addSession, P, lessonDone, unitDone, secDone, secOpen, unitOpen, tested, setPart, current, skipSection, exportText, parseBackup, replace, LES,
+  Object.assign(Z, { store: { load, save, flush, grade, level, due, streakNow, doneToday, addSession, P, lessonDone, unitDone, secDone, secOpen, unitOpen, tested, testOf, setTest, skipped, front, setPart, current, skipSection, startAt, exportText, parseBackup, replace, LES,
     get S() { return S; }, reset() { replace(blank()); }, blank },
     dayStr, dayNum, numToStr, today, todayN,
-    ses: { save(x) { try { x ? localStorage.setItem(SKEY, JSON.stringify(x)) : localStorage.removeItem(SKEY); } catch (e) { /* sin espacio */ } },
-      load() { try { const x = JSON.parse(localStorage.getItem(SKEY)); return x && Array.isArray(x.q) && x.i < x.q.length && x.q.every(Z.validEx) ? x : null; } catch (e) { return null; } } } });
+    ses: { save(x) { try { if (x) x.sig = Z.sig; x ? localStorage.setItem(SKEY, JSON.stringify(x)) : localStorage.removeItem(SKEY); } catch (e) { /* sin espacio */ } },
+      load() { try { const x = JSON.parse(localStorage.getItem(SKEY)); return x && x.sig === Z.sig && Array.isArray(x.q) && x.i <= x.q.length && x.q.every(Z.validEx) ? x : null; } catch (e) { return null; } } } });
 })(typeof window !== 'undefined' ? window : globalThis);

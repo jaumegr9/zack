@@ -15,7 +15,7 @@
   const total = q => q.reduce((a, x) => a + est(x), 0) * st.S.pace;
   /* ajusta al ritmo de la persona: quita primero lo opcional */
   function fit(q, len) {
-    const max = len === 2 ? 118 : 232;
+    const max = len === 2 ? 114 : 220;
     while (total(q) > max) { let k = -1; q.forEach((x, i) => { if (x.op) k = i; }); if (k < 0) break; q.splice(k, 1); }
     return q;
   }
@@ -132,7 +132,7 @@
     if (have === 3) parts = len === 2 ? [one([1, 2])] : [1, 2];
     else { const miss = [1, 2].filter(p => !(have & p)); parts = len === 2 ? [miss[0]] : miss; }
     let q = parts.flatMap(p => part(u, l, p));
-    if (have === 3) q = q.filter(x => x.k !== 'new' && x.k !== 'card');
+    if (have === 3 && !st.skipped(u)) q = q.filter(x => x.k !== 'new' && x.k !== 'card');
     const r = reviewEx(rev !== undefined ? rev : 0);
     if (len === 5 && parts.length === 1) { // segunda mitad: el resto del tiempo es repaso
       const extra = reviewEx(5, r.map(x => x.id)), prev = part(u, l, 3 - parts[0]).filter(x => !['new', 'card', 'dlg', 'q'].includes(x.k)).slice(-5);
@@ -190,8 +190,24 @@
     return { type: 'test', len: 5, s, skip: !!skip, title: 'Control ' + Z.sections[s].line, sub: Z.sections[s].t, q: q.slice(0, 15) };
   }
 
+  /* ---------- prueba de nivel: bloques de 3 preguntas que suben o bajan de estación ---------- */
+  function levelBlock(u) {
+    const U = Z.units[u], w = pick(U.words.filter(i => I(i).de.length < 18), 6), n = w.find(i => I(i).noun) || w[0], v = w.find(i => i !== n);
+    return [mc(v, 'es-de'), drill(one(U.drills.filter(d => I(d).de.length < 60)), u > 2 && R() < .4), u % 2 ? type(n, 'es-de') : tiles(one(U.sents), 'es-de')].map(x => Object.assign(x, { lu: u }));
+  }
+  function level() { const u = Math.min(2, Z.units.length - 1); return { type: 'level', len: 5, title: 'Prueba de nivel', sub: '', lv: { lo: -1, hi: Z.units.length, u, ok: 0 }, q: levelBlock(u) }; }
+  function levelNext(s, ok) { // se llama tras cada respuesta; añade otro bloque o deja que termine
+    const L = s.lv; if (ok) L.ok++;
+    if (s.i + 1 < s.q.length) return;
+    if (L.ok >= 2) L.lo = L.u; else L.hi = L.u;
+    L.ok = 0;
+    if (L.hi - L.lo <= 1 || s.q.length >= 21) return;
+    const up = L.lo + (L.lo < 5 ? 3 : 4); L.u = L.hi === Z.units.length && up < L.hi ? up : Math.floor((L.lo + L.hi) / 2);
+    s.q.push(...levelBlock(L.u));
+  }
+
   /* ---------- entrenadores ---------- */
-  const reach = () => { const c = st.current(); let m = c ? (c.u !== undefined ? c.u : Z.sections[c.test].units.slice(-1)[0]) : Z.units.length - 1; Object.keys(st.S.prog).forEach(k => { if (st.P(k - 1).some(Boolean)) m = Math.max(m, k - 1); }); return Math.min(m, Z.units.length - 1); };
+  const reach = () => { let m = Math.max(st.front(), 0); const c = st.current(); if (c && c.u > m) m = c.u; return m; };
   Z.reach = reach;
   const wt = k => 1 + 2.5 * (st.S.tr[k] || 0); // más peso a lo que falla
   function weighted(list, key, n) { const a = list.map(x => [Math.pow(R(), 1 / wt(key(x))), x]).sort((x, y) => y[0] - x[0]); return a.slice(0, n).map(x => x[1]); }
@@ -206,7 +222,7 @@
     const tm = mode || 'mix';
     for (const v of vs) {
       if (v.u <= m && (tm === 'mix' || tm === 'pres')) v.pres.forEach((f, p) => all.push({ v: v.inf, t: 'pres', p }));
-      if (v.part && v.u <= Math.max(m, tm === 'perf' ? 39 : 0) && (tm === 'perf' || (tm === 'mix' && m >= 25))) all.push({ v: v.inf, t: 'perf', p: 7 }, { v: v.inf, t: 'perf', p: 7 });
+      if (v.part && v.u <= Math.max(m, tm === 'perf' ? 999 : 0) && (tm === 'perf' || (tm === 'mix' && m >= Z.at('u26')))) all.push({ v: v.inf, t: 'perf', p: 7 }, { v: v.inf, t: 'perf', p: 7 });
       if (v.past && (tm === 'past' || (tm === 'mix' && m >= v.pu))) v.past.forEach((f, p) => all.push({ v: v.inf, t: 'past', p }));
     }
     const seen = {}, q = [];
@@ -268,7 +284,7 @@
   }
   function trCase(len, mode) {
     const m = Math.max(reach(), 8); let cs = ['n', 'a', 'd'], adj = 0;
-    if (mode === 'akk') cs = ['n', 'a']; else if (mode === 'dat') cs = ['a', 'd']; else if (mode === 'adj') adj = 1; else { cs = m >= 20 ? ['n', 'a', 'd'] : ['n', 'a']; adj = m >= 36 ? .4 : 0; }
+    if (mode === 'akk') cs = ['n', 'a']; else if (mode === 'dat') cs = ['a', 'd']; else if (mode === 'adj') adj = 1; else { cs = m >= Z.at('u21') ? ['n', 'a', 'd'] : ['n', 'a']; adj = m >= Z.at('u36') && Z.at('u36') > 0 ? .4 : 0; }
     const q = [], seen = new Set(); let k = 0;
     while (q.length < TR[len] && k++ < 300) { const x = caseEx(q.length, cs, R() < adj, m); if (seen.has(x.de)) continue; seen.add(x.de); q.push(x); }
     return { type: 'case', len, title: 'Casos y terminaciones', q: fit(q, len) };
@@ -282,6 +298,6 @@
     Z.finish(); Z.wordIds = Z.units.flatMap(u => u.words);
     Z.caseNouns = Z.wordIds.filter(i => { const it = I(i), e = it.es.split('/')[0]; return it.noun && !it.plOnly && !weak.test(it.sg) && /^(el|la) [a-záéíóúñü]+$/.test(e.trim()) && !/^el (agua|aula|hambre|arte|alma)/.test(e) && !/(tag|abend|morgen|nacht|woche|monat|jahr|uhr|minute|stunde|januar|zeit|hunger|durst|angst|glueck|wetter|sommer|winter|herbst|fruehling|sonntag|spaß|hilfe|lust|recht|geburtstag|norden|sueden|osten|westen)$/i.test(Z.nDe(it.sg)); });
   };
-  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, trArt, trConj, trCase, est, total, part }, shuf, pick, one });
+  Object.assign(Z, { make: { lesson, review, quick, mistakes, test, level, levelNext, trArt, trConj, trCase, est, total, part }, shuf, pick, one });
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

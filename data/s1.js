@@ -1,7 +1,7 @@
 /* Línea U1 · palabra: alemán | plural | español | ejemplo | traducción  ·  frase: alemán | español | pista  ·  hueco: frase | respuesta | otras | traducción | porqué */
-Z.section({ line: 'U1', t: 'Primeros pasos', d: 'Saludar, presentarte y contar lo que haces', c: '#6fae2e', ink: 1 });
+Z.section({ id: 's1', line: 'U1', t: 'Primeros pasos', d: 'Saludar, presentarte y contar lo que haces', c: '#6fae2e', ink: 1 });
 
-Z.unit({ t: '¡Hola!', goal: 'Saluda y di quién eres',
+Z.unit({ id: 'u1', t: '¡Hola!', goal: 'Saluda y di quién eres',
 cards: [
 { t: 'Yo soy, tú eres', b: `
 El verbo **sein** es a la vez «ser» y «estar». Una preocupación menos.
@@ -86,7 +86,7 @@ Anna|Ich *auch*! Tschüss, Lukas!|¡Yo también! ¡Adiós, Lukas!`, qs: `
 ¿Quién es nueva?|Anna|Lukas|Los dos
 ¿Cómo están Lukas y Anna?|Cansados|Enfermos|Contentos` } });
 
-Z.unit({ t: '¿De dónde eres?', goal: 'Habla de otras personas, países e idiomas',
+Z.unit({ id: 'u2', t: '¿De dónde eres?', goal: 'Habla de otras personas, países e idiomas',
 cards: [
 { t: 'El verbo sein, completo', b: `
 = Persona | sein
@@ -167,7 +167,7 @@ Paul|Freut *mich*!|¡Encantado!`, qs: `
 ¿De dónde es Anna?|De Austria|De España|De Alemania
 ¿Qué idioma habla un poco Marie?|Español|Catalán|Austriaco` } });
 
-Z.unit({ t: 'Números y edad', goal: 'Cuenta hasta cien y di lo que tienes',
+Z.unit({ id: 'u3', t: 'Números y edad', goal: 'Cuenta hasta cien y di lo que tienes',
 cards: [
 { t: 'El verbo haben: tener', b: `
 = Persona | haben
@@ -248,7 +248,7 @@ Paul|Danke! Das *Handy* ist neu.|¡Gracias! El móvil es nuevo.`, qs: `
 ¿Qué le pasa a Anna?|Tiene sed|Tiene hambre|Está cansada
 ¿Cómo empieza el número de Marie?|3-5-8|5-3-8|3-8-5` } });
 
-Z.unit({ t: '¿Qué haces?', goal: 'El presente de los verbos regulares',
+Z.unit({ id: 'u4', t: '¿Qué haces?', goal: 'El presente de los verbos regulares',
 cards: [
 { t: 'El presente regular', b: `
 Quita **-en** al infinitivo y añade la terminación:
@@ -330,7 +330,7 @@ Marie|Gern! Ich habe *Hunger*!|¡Con mucho gusto! ¡Tengo hambre!`, qs: `
 ¿Dónde está Marie?|En casa|En la escuela|Con Lukas
 ¿Qué hace Lukas?|Escucha música y cocina|Estudia español|Juega al fútbol` } });
 
-Z.unit({ t: 'Mi semana', goal: 'Los días y verbos con una e extra',
+Z.unit({ id: 'u5', t: 'Mi semana', goal: 'Los días y verbos con una e extra',
 cards: [
 { t: 'Verbos que añaden una e', b: `
 Si la raíz acaba en **-t** o **-d**, se mete una **e** para poder pronunciarla:

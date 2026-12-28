@@ -5,7 +5,7 @@
   const it = id => Z.items[id];
   let s = null, x = null, state = 0, t0 = 0, sel = null, picked = [], tick = 0, tries = 0;
   const LIM = { 2: 180, 5: 300 };
-  const isTest = () => s.type === 'test';
+  const isTest = () => s.type === 'test' || s.type === 'level';
 
   Z.play = (ses, resume) => {
     s = ses; Z.playing = true;
@@ -17,7 +17,7 @@
   let hidAt = 0, hid = 0;
   document.addEventListener('visibilitychange', () => { if (!s) return; if (document.hidden) { hidAt = Date.now(); Z.audio.stop(); persist(); } else if (hidAt) { hid += Date.now() - hidAt; hidAt = 0; } });
   const el = () => Math.min(isTest() ? 1e9 : 60000, Date.now() - t0 - hid); // el tiempo con la app cerrada o parada no cuenta
-  const persist = () => { if (s) Z.ses.save(s); };
+  const persist = () => { if (s) Z.ses.save(state === 1 ? Object.assign({}, s, { i: s.i + 1, last: null }) : s); }; // ya contestado: al volver sigue en el siguiente
 
   const say = (t, slow) => Z.canHear() && Z.audio.say(t, slow, on => { const b = $('.ex .spk:not(.slow)'); if (b) b.classList.toggle('on', on); });
   const deOf = e => { const o = it(e.id); if (!o) return ''; return o.k === 'w' ? (['tiles', 'gapw'].includes(e.k) || e.x ? Z.show(o.xde) : o.de) : o.k === 's' ? Z.show(o.de) : o.de.replace('___', o.a[0]); };
@@ -36,6 +36,7 @@
     if (first || !$('.ex')) app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar"><i></i></div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`;
     const fb = $('.fb'); if (fb) fb.outerHTML = '<div class="foot"></div>';
     $('.bar i').style.width = Math.max(4, p) + '%';
+    if (s.lv) $('.bar i').style.width = Math.max(4, s.i / 18 * 100) + '%';
     if (!isTest()) $('.cnt').textContent = (s.i + 1) + '/' + s.q.length; else $('.cnt').textContent = mmss(LIM[5] - s.ms / 1000);
     const ex = $('.ex'), n = ex.cloneNode(false); ex.replaceWith(n); n.scrollTop = 0;
     n.innerHTML = (x.rep ? '<span class="tag">Otra vez</span>' : x.rv ? '<span class="tag">Repaso</span>' : '') + V[x.k]();
@@ -47,7 +48,7 @@
     else if (x.k === 'pairs') f.innerHTML = '';
     else if (x.k === 'dlg' && !x.o) f.innerHTML = '<button class="btn" data-a="next">Seguir</button>';
     else if (['art', 'mc', 'gap', 'gapw', 'dlg', 'q', 'conj', 'case', 'lis'].includes(x.k) && x.o) f.innerHTML = x.k === 'lis' ? noHear() : '';
-    else f.innerHTML = `<button class="btn" id="chk" data-a="check" disabled>Comprobar</button>` + (x.k === 'lis' ? noHear() : isTest() || x.k === 'tiles' ? '' : '<button class="link" style="width:100%" data-a="dunno">No lo sé</button>');
+    else f.innerHTML = `<button class="btn" id="chk" data-a="check" disabled>Comprobar</button>` + (x.k === 'lis' ? noHear() : '<button class="link" style="width:100%" data-a="dunno">No lo sé</button>');
   }
   const noHear = () => '<button class="link" style="width:100%" data-a="nohear">Ahora no puedo escuchar</button>';
   const opts = (o, cls) => `<div class="opts ${cls || ''}">${o.map(v => `<button class="opt" data-a="opt" data-v="${esc(v[0])}">${v[1]}</button>`).join('')}</div>`;
@@ -86,9 +87,9 @@
   const gapHtml = (t, dia) => t.split('___').map(p => dia ? esc(p) : gloss(p)).join('<span class="gapbox">&nbsp;</span>');
   const tileBox = () => `<div class="ans" id="ans" aria-label="Tu respuesta"></div><div class="fill"></div><div class="bank">${x.b.map((w, i) => `<button class="tile" data-a="tile" data-v="${i}">${esc(w)}</button>`).join('')}</div>`;
   /* ---------- al aparecer ---------- */
-  const auto = () => setTimeout(() => { if (state === 0) say(x.k === 'new' || x.k === 'mc' || (x.k === 'type' && it(x.id).k === 'w' && !x.x) || x.m === 'mc' ? it(x.id).de : deOf(x.k === 'lis' ? Object.assign({}, x, { x: 1 }) : x)); }, 180);
+  const auto = () => setTimeout(() => { if (s && x && state === 0) say(x.k === 'new' || x.k === 'mc' || (x.k === 'type' && it(x.id).k === 'w' && !x.x) || x.m === 'mc' ? it(x.id).de : deOf(x.k === 'lis' ? Object.assign({}, x, { x: 1 }) : x)); }, 180);
   const focus = () => { const i = $('#inp'); if (i) { i.addEventListener('input', () => { $('#chk').disabled = !i.value.trim(); }); i.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); if (state === 1) U.act.next(); else if (i.value.trim()) U.act.check(); } }); i.focus({ preventScroll: true }); } };
-  const A = { new: auto, mc: () => x.d === 'de-es' && auto(), lis: () => { auto(); focus(); }, tiles: () => x.d === 'de-es' && auto(), type: () => { if (x.d === 'de-es') auto(); focus(); }, gapt: focus, conj: focus, case: focus, dlg: () => setTimeout(() => { if (!x.o && state === 0) say(Z.units[x.u].dlg.lines[x.i].de); }, 200) };
+  const A = { new: auto, mc: () => x.d === 'de-es' && auto(), lis: () => { auto(); focus(); }, tiles: () => x.d === 'de-es' && auto(), type: () => { if (x.d === 'de-es') auto(); focus(); }, gapt: focus, conj: focus, case: focus, dlg: () => setTimeout(() => { if (s && x && x.k === 'dlg' && !x.o && state === 0) say(Z.units[x.u].dlg.lines[x.i].de); }, 200) };
 
   /* ---------- interacción ---------- */
   Object.assign(U.act, {
@@ -157,13 +158,13 @@
     nohear() { if (state) return; st.S.set.mute = Date.now() + 30 * 60000; st.save(); Z.audio.stop(); U.toast('De acuerdo: media hora sin ejercicios de escuchar'); show(); },
     next() { if (!s || (state === 0 && !['new', 'card'].includes(x.k) && !(x.k === 'dlg' && !x.o))) return; if (state === 0) { if (x.k === 'new' && st.level(x.id) < 0) { st.S.srs[x.id] = [0, 2.3, Z.todayN(), 0, 0]; s.learned++; st.save(); } s.ms += el(); } advance(); },
     quit() { if (isTest()) U.open('<h2>¿Dejas el control?</h2><p>El tiempo se queda parado y puedes seguir después.</p><button class="btn" data-a="close">Seguir ahora</button><button class="btn alt" data-a="leave">Salir</button>'); else U.act.leave(); },
-    leave() { s.ms += state ? 0 : el(); if (state) { s.i++; } if (s.i >= s.q.length) { U.close(); return finish(); } persist(); U.close(); end0(); U.toast('Guardado. Puedes seguir donde lo dejaste.'); U.tab = 'ruta'; U.render(); },
+    leave() { s.ms += el(); if (state) { s.i++; } if (s.i >= s.q.length) { U.close(); return finish(); } persist(); U.close(); end0(); U.toast('Guardado. Puedes seguir donde lo dejaste.'); U.tab = 'ruta'; U.render(); },
     again(e) { end0(); const n = st.S.set.len; const q = Z.make.quick(+e.v || n); Z.play(q); },
     home() { end0(); U.tab = 'ruta'; U.render(); }
   });
   const cap = t => /[.!?]$/.test(t) ? t.replace(/^([¿¡]?)(.)/, (m, a, b) => a + b.toUpperCase()) : t;
   const end0 = () => { clearInterval(tick); Z.audio.stop(); s = null; Z.playing = false; };
-  function advance() { s.i++; s.last = null; Z.audio.stop(); const lim = LIM[s.len];
+  function advance() { if (state === 1) s.ms += el(); s.i++; s.last = null; Z.audio.stop(); const lim = LIM[s.len];
     if (!isTest() && s.ms / 1000 > lim - 12 && s.i < s.q.length) return finish(true); // nunca pasa del máximo
     if (!isTest()) { const f = s.ms / 1000 / Math.max(20, s.done0 = (s.done0 || 0) + Z.make.est(x)); // recorta lo opcional si va justo
       let left = s.q.slice(s.i).reduce((a, e) => a + Z.make.est(e), 0) * Math.max(.6, Math.min(2.5, f));
@@ -197,7 +198,7 @@
     if (!isTest() && sp > 700) st.S.pace = Math.max(.7, Math.min(1.8, st.S.pace * .97 + Math.min(3, sp / 1000 / e) * .03));
     const inp = $('#inp'); if (inp) { inp.readOnly = true; inp.blur(); }
     const key = x.id, o = it(key), before = o && st.S.srs[key] ? st.S.srs[key].slice() : null, eb = o && st.S.err[key] ? Object.assign({}, st.S.err[key]) : null;
-    if (o && x.k !== 'pairs') { if (!(isTest() && s.skip && ok)) st.grade(key, ok, !!r.typo || x.k === 'art', s.type === 'err'); }
+    if (o && x.k !== 'pairs') { if (!(isTest() && s.skip && ok)) st.grade(key, ok, !!r.typo || x.k === 'art', s.type === 'err'); if (s.lv && ok && st.S.srs[key] && st.S.srs[key][0] < 7) { st.S.srs[key][0] = 7; st.S.srs[key][2] = Z.todayN() + 7; } }
     const tr = x.k === 'art' ? 'a:' + x.id : x.k === 'conj' ? 'v:' + x.v + ':' + x.t + ':' + x.p : x.k === 'case' ? x.key : '';
     if (tr) st.S.tr[tr] = ok ? Math.max(0, (st.S.tr[tr] || 0) - 1) : Math.min(5, (st.S.tr[tr] || 0) + 2);
     if (ok) { s.ok++; if (!x.rep) s.xp++; } else {
@@ -205,8 +206,10 @@
       if (!isTest() && !r.pairs && (x.rep || 0) < 2) { const c = Object.assign({}, x, { rep: (x.rep || 0) + 1 }); delete c.rv; delete c.op; if (c.o && c.k !== 'art') c.o = Z.shuf(c.o); if (c.b) c.b = Z.shuf(c.b); s.q.push(c); }
     }
     s.last = !ok && r.ak ? { id: key, ak: r.ak, norm: Z.norm(r.mine || '', lang()), srs: before, err: eb, rep: !isTest() && (x.rep || 0) < 2 } : null;
+    if (s.lv) Z.make.levelNext(s, ok);
+    t0 = Date.now(); hid = 0; // leer la corrección también cuenta
     st.save();
-    const sv = Object.assign({}, s, { i: s.i + 1 }); if (sv.i < sv.q.length) Z.ses.save(sv); // si se cierra ahora, sigue en el siguiente
+    persist();
     ok ? Z.audio.ok() : Z.audio.ko();
     if (r.tts && Z.canHear()) setTimeout(() => state === 1 && Z.audio.say(r.tts), ok ? 260 : 420);
     const n = x.rep || 0;
@@ -224,10 +227,11 @@
     clearInterval(tick); if (!s) return; const f = s; Z.audio.stop(); U.close();
     const secs = Math.min(LIM[f.len], f.ms / 1000), ans = f.ok + f.bad; let head = '', sub = '', mood = 'feliz', pass = true;
     f.xp += f.len === 5 ? 6 : 3; if (!f.bad && ans > 5) f.xp += 2;
+    if (f.type === 'level') return levelEnd(f, secs);
     if (f.type === 'test') {
       const p = Math.round(f.ok / f.q.length * 100); pass = p >= 80;
-      if (pass) { f.xp += 10; if (f.skip) st.skipSection(f.s); st.S.tests[f.s + 1] = { ok: 1, p: Math.max(p, (st.S.tests[f.s + 1] || {}).p || 0), d: Z.today() }; }
-      else if (!f.skip) { const o = st.S.tests[f.s + 1]; if (!o) st.S.tests[f.s + 1] = { ok: 0, p, d: Z.today() }; }
+      if (pass) { f.xp += 10; if (f.skip) st.skipSection(f.s); st.setTest(f.s, { ok: 1, p: Math.max(p, ((st.testOf(f.s) || {}).skip ? 0 : (st.testOf(f.s) || {}).p) || 0), d: Z.today() }); }
+      else if (!f.skip) { if (!st.tested(f.s)) st.setTest(f.s, { ok: 0, p, d: Z.today() }); }
       const nx = Z.sections[f.s + 1];
       head = pass ? (f.skip ? '¡Prueba superada!' : '¡Control superado!') : 'Todavía no';
       sub = `${p} % de aciertos. ` + (pass ? (nx ? `Se abre la línea ${nx.line}: ${nx.t}.` : 'Has completado todo el recorrido.') : `Hace falta un 80 %. ${f.skip ? 'Lo mejor es hacer las estaciones de esta línea.' : 'Repasa los fallos y repítelo cuando quieras. Ya puedes seguir adelante.'}`) + (timeUp ? ' Se acabó el tiempo.' : ''); mood = pass ? 'guau' : 'uy';
@@ -249,6 +253,15 @@ ${ms.length ? `<div class="miss"><h3>Quédate con esto</h3><ul>${ms.map(m => `<l
     s = null; Z.playing = false; Z.lastEnd = { type: f.type, secs, n: f.q.length, n0: f.n0, timeUp: !!timeUp, pass };
     Z.audio.win(); if (mood === 'guau') confetti();
   }
+  function levelEnd(f, secs) {
+    const u = Math.min(f.lv.lo + 1, Z.units.length - 1), U = Z.units[u], S = st.S; st.startAt(u); st.addSession(f.xp, secs, f.ok, f.bad); st.save(); Z.ses.save(null);
+    app.innerHTML = `<div class="end">${U_BREZO()}<h1>${u ? 'Empiezas en «' + esc(U.t) + '»' : 'Empezamos por el principio'}</h1><p>${u ? `Línea ${Z.sections[U.sec].line}, estación ${u + 1} de ${Z.units.length}. Te saltas ${U_pl(u)}, pero siguen abiertas por si quieres hacerlas.` : 'Irá rápido: lo que ya te suena te costará muy poco.'}</p>
+<div class="nums"><div><b>${f.ok}/${f.ok + f.bad}</b><span>aciertos</span></div><div><b>${mmss(secs)}</b><span>minutos</span></div><div><b>+${f.xp}</b><span>XP</span></div></div>
+${u ? '<p class="pan" style="margin:0;text-align:left">Las palabras de lo que te saltas irán saliendo en los repasos, unas pocas cada día. Así salen a la luz los huecos, sobre todo de artículos y terminaciones.</p>' : ''}</div>
+<div class="foot" style="display:grid;gap:9px"><button class="btn" data-a="home">Ver mi ruta</button>${u ? `<button class="btn alt" data-a="startat" data-v="${u - 1}">Mejor una estación antes</button>` : ''}</div>`;
+    void S; s = null; Z.playing = false; Z.lastEnd = { type: 'level', secs, u, n0: f.ok + f.bad }; Z.audio.win(); confetti();
+  }
+  const U_BREZO = () => U.brezo('guau'), U_pl = n => U.pl(n, 'estación', 'estaciones');
   function confetti() { const d = document.createElement('div'); d.className = 'confe'; const c = ['#ffcf1f', '#2464e8', '#d92d63', '#0d8a55', '#ff6b1a', '#7b4fd6']; d.innerHTML = [...Array(46)].map(() => `<i style="left:${Math.random() * 100}%;background:${U_(c)};--r:${Math.random() * 900 - 450}deg;animation-delay:${Math.random() * .7}s"></i>`).join(''); document.body.append(d); setTimeout(() => d.remove(), 3400); }
   Z.dbg = () => ({ s, x, state }); // para las pruebas automáticas
 })(window);
