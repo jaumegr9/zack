@@ -1,7 +1,7 @@
 /* Línea U4 · mismo formato que s1.js (ver tools/CONTENIDO.md) */
-Z.section({ line: 'U4', t: 'Día a día', d: 'Tu rutina, tu tiempo libre y tus planes', c: '#f5b800', ink: 1 });
+Z.section({ id: 's4', line: 'U4', t: 'Día a día', d: 'Tu rutina, tu tiempo libre y tus planes', c: '#f5b800', ink: 1 });
 
-Z.unit({ t: '¿Qué sabes hacer?', goal: 'Poder, saber y tener que',
+Z.unit({ id: 'u16', t: '¿Qué sabes hacer?', goal: 'Poder, saber y tener que',
 cards: [
 { t: 'Können: poder y saber', b: `
 **Können** es «poder» y también «saber hacer algo». El otro verbo va en infinitivo, al **final** de la frase:
@@ -85,7 +85,7 @@ Lukas|Gut, ich komme sofort!|¡Vale, voy enseguida!`, qs: `
 ¿Qué hace mal Lukas?|Cantar|Tocar la guitarra|Jugar al fútbol
 ¿Qué pasa el sábado?|Juega el equipo de Lukas|Lukas canta|Marie trabaja` } });
 
-Z.unit({ t: '¿Qué plan tienes?', goal: 'Querer, tener permiso y consejos',
+Z.unit({ id: 'u17', t: '¿Qué plan tienes?', goal: 'Querer, tener permiso y consejos',
 cards: [
 { t: 'Wollen: querer', b: `
 **Wollen** expresa una intención firme. **Möchten** es más suave y educado.
@@ -170,7 +170,7 @@ Anna|Super! Und später gehen wir ins Kino!|¡Genial! ¡Y luego vamos al cine!`,
 ¿Por qué no viene Paul?|Tiene que trabajar|Está enfermo|Tiene un perro
 ¿Qué compra Anna?|Pan y queso|Fruta|Las entradas` } });
 
-Z.unit({ t: '¿Qué hora es?', goal: 'Di la hora y a qué hora haces algo',
+Z.unit({ id: 'u18', t: '¿Qué hora es?', goal: 'Di la hora y a qué hora haces algo',
 cards: [
 { t: 'La hora', b: `
 Se pregunta **Wie spät ist es?** y se contesta en singular: **Es ist…**
@@ -255,7 +255,7 @@ Paul|Gut, ich komme sofort. Bis gleich!|Vale, voy enseguida. ¡Hasta ahora!`, qs
 ¿A qué hora empieza la película?|A las 8:45|A las 9:00|A las 8:30
 ¿Qué hace Paul?|Se ducha|Duerme|Desayuna` } });
 
-Z.unit({ t: 'Mi rutina', goal: 'Verbos que se parten en dos',
+Z.unit({ id: 'u19', t: 'Mi rutina', goal: 'Verbos que se parten en dos',
 cards: [
 { t: 'Verbos separables', b: `
 Muchos verbos llevan un prefijo que se separa y se va al **final** de la frase:
@@ -338,7 +338,7 @@ Lukas|Gut. Tschüss, ich rufe dich an!|Vale. ¡Adiós, te llamo!`, qs: `
 ¿Cuándo empieza el instituto?|A las 8:30|A las 9:30|A las 8:00
 ¿Qué hacen a las dos?|Van a comprar|Ordenan la casa|Ven la tele` } });
 
-Z.unit({ t: '¡Ven a mi fiesta!', goal: 'Invita, pide y propón una fecha',
+Z.unit({ id: 'u20', t: '¡Ven a mi fiesta!', goal: 'Invita, pide y propón una fecha',
 cards: [
 { t: 'El imperativo', b: `
 Para pedir algo a un amigo, quita **du** y la terminación **-st**:

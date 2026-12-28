@@ -1,7 +1,7 @@
 /* Línea U5 · el dativo, las preposiciones y la ciudad (estaciones 21 a 25) */
-Z.section({ line: 'U5', t: 'Por la ciudad', d: 'Moverte, orientarte y decir dónde está cada cosa', c: '#7b4fd6' });
+Z.section({ id: 's5', line: 'U5', t: 'Por la ciudad', d: 'Moverte, orientarte y decir dónde está cada cosa', c: '#7b4fd6' });
 
-Z.unit({ t: '¿Cómo vas?', goal: 'Di en qué vas y adónde',
+Z.unit({ id: 'u21', t: '¿Cómo vas?', goal: 'Di en qué vas y adónde',
 cards: [
 { t: 'El dativo', b: `
 Detrás de algunas palabras, como **mit** (con), el artículo cambia. Ese caso se llama **dativo**.
@@ -26,8 +26,8 @@ words: `
 der Bus|Busse|el autobús|Der Bus kommt um acht.|El autobús {viene/llega} a las ocho.
 mit||con / en (un transporte)|Ich fahre mit dem Bus.|Voy en autobús. // Voy con el autobús.
 der Zug|Züge|el tren|Der Zug ist schnell.|El tren es rápido.
-das Auto|Autos|el coche|Wir fahren mit dem Auto.|Vamos en coche. // Vamos con el coche.
-das Fahrrad|Fahrräder|la bicicleta|Mein Fahrrad ist neu.|Mi bicicleta es nueva.
+die Autobahn|Autobahnen|la autopista / la autovía|Wir fahren auf der Autobahn.|Vamos por la {autopista/autovía}.
+der Stau|Staus|el atasco|Im Zentrum ist oft Stau.|En el centro {a menudo/muchas veces} hay {atasco/atascos}.
 die U-Bahn|U-Bahnen|el metro|Ich fahre mit der U-Bahn.|Voy en metro. // Voy con el metro.
 zu||a (hacia) / a / hacia / demasiado|Gehst du zu Anna?|¿Vas {a casa de/a ver a/adonde} Anna?
 die Stadt|Städte|la ciudad|Die Stadt ist groß.|La ciudad es grande.
@@ -84,7 +84,7 @@ Paul|Doch, aber es ist sehr alt!|¡Sí, pero es muy vieja!`, qs: `
 ¿Adónde quiere ir Anna?|A la estación|A la escuela|Al centro
 ¿Cómo va Paul a la estación?|A pie|En metro|En bicicleta` } });
 
-Z.unit({ t: '¿Te ayudo?', goal: 'Ayuda, da las gracias y di qué te gusta',
+Z.unit({ id: 'u22', t: '¿Te ayudo?', goal: 'Ayuda, da las gracias y di qué te gusta',
 cards: [
 { t: 'A mí, a ti, a él…', b: `
 Los pronombres también tienen dativo. Equivalen a «me, te, le» o «a mí, a ti, a él»:
@@ -112,22 +112,22 @@ ihm||le (a él) / a él / le|Wir helfen ihm.|{Le/Lo} ayudamos [a él].
 gehören||pertenecer / ser de|Das Auto gehört ihm.|El coche {es suyo/es de él/le pertenece/le pertenece a él}.
 danken||dar las gracias / agradecer|Ich danke dir.|Te doy las gracias. // Te lo agradezco.
 ihnen||les (a ellos) / a ellos / a ellas / les|Die Musik gefällt ihnen.|La música les gusta. // Les gusta la música. // {A ellos/A ellas} les gusta la música.
-der Schlüssel|Schlüssel|la llave|Der Schlüssel gehört mir.|La llave es mía. // La llave me pertenece.
+fehlen||faltar / echar de menos|Du fehlst mir.|Te echo de menos. // Me haces falta. // Me faltas.
 schmecken||gustar (una comida) / saber (bien) / estar rico|Schmeckt dir der Kaffee?|¿Te gusta el café? // ¿Está {bueno/rico} el café? // ¿Te gusta este café?
-antworten||responder / contestar|Er antwortet mir nicht.|[Él] no me {responde/contesta}.
+zuhören||escuchar (con atención) / escuchar / atender|Kannst du mir bitte zuhören?|¿{Me puedes escuchar/Puedes escucharme}, por favor? // Por favor, ¿{me puedes escuchar/puedes escucharme}?
 passen||ir bien (convenir) / quedar bien / ir bien / encajar|Passt dir der Montag?|¿Te {va/viene} bien el lunes? // ¿El lunes te {va/viene} bien?
 schenken||regalar|Was schenkst du ihm?|¿Qué le regalas [a él]?
 das Geschenk|Geschenke|el regalo|Das Geschenk ist für dich.|El regalo es para ti.
 der Geburtstag|Geburtstage|el cumpleaños|Heute ist mein Geburtstag.|Hoy es mi cumpleaños.
 zeigen||enseñar (mostrar) / mostrar / enseñar|Ich zeige dir die Stadt.|Te {enseño/muestro} la ciudad.
-die Idee|Ideen|la idea|Die Idee gefällt uns.|La idea nos gusta. // Nos gusta la idea.
+die Blume|Blumen|la flor|Er schenkt ihr Blumen.|[Él] le regala flores [a ella].
 schicken||enviar / mandar|Ich schicke dir die Nummer.|Te {envío/mando} el número.
-glauben||creer|Ich glaube dir nicht.|No te creo.
+folgen||seguir|Folgen Sie mir bitte!|¡{Sígame/Síganme}, por favor! // Por favor, ¡{sígame/síganme}!
 gratulieren||felicitar / dar la enhorabuena|Wir gratulieren dir!|¡Te felicitamos! // ¡Te damos la enhorabuena!
 die Hilfe|Hilfen|la ayuda|Danke für die Hilfe!|¡Gracias por la ayuda! // ¡Gracias por tu ayuda!
-der Nachbar|Nachbarn|el vecino|Mein Nachbar hilft mir oft.|Mi vecino me ayuda {a menudo/muchas veces/mucho}.
-die Nachbarin|Nachbarinnen|la vecina|Die Nachbarin ist sehr nett.|La vecina es muy {simpática/maja/amable}.
-die Leute|pl|la gente|Die Leute sind sehr nett.|La gente es muy {simpática/maja/amable}.
+die Karte|Karten|la tarjeta / la carta (de jugar) / el mapa|Ich schreibe dir eine Karte.|Te escribo una {tarjeta/postal}.
+die Überraschung|Überraschungen|la sorpresa|Das Geschenk ist eine Überraschung.|El regalo es una sorpresa.
+die Nachricht|Nachrichten|el mensaje / la noticia|Ich schicke dir eine Nachricht.|Te {envío/mando} un mensaje.
 wem||a quién (dativo) / a quién / de quién|Wem gehört das Handy?|¿De quién es el móvil? // ¿A quién {le pertenece/pertenece} el móvil?`,
 sents: `
 Kannst du mir bitte helfen?|¿Me puedes ayudar, por favor? // ¿Puedes ayudarme, por favor? // Por favor, ¿{me puedes ayudar/puedes ayudarme}? // ¿Me ayudas, por favor?
@@ -138,7 +138,7 @@ Ich helfe meiner Mutter in der Küche.|Ayudo a mi madre en la cocina. // Le ayud
 Wir danken Ihnen für die Hilfe.|Le damos las gracias por {la/su} ayuda. // Les damos las gracias por {la/su} ayuda. // Le agradecemos {la/su} ayuda. // Les agradecemos {la/su} ayuda.|Con mayúscula, «Ihnen» es «a usted» o «a ustedes».
 Es tut mir leid.|Lo siento. // Lo siento mucho.|Es una frase hecha: literalmente, «me da pena».
 Was schenken wir ihr zum Geburtstag?|¿Qué le regalamos [a ella] por su cumpleaños? // ¿Qué le regalamos [a ella] {para su/para el/por el/de} cumpleaños?|«ihr» puede ser «vosotros», pero aquí es dativo: «a ella».
-Er schickt ihnen eine Nachricht.|[Él] les {envía/manda} un mensaje.|«eine Nachricht» es un mensaje.
+Er schickt ihnen eine Nachricht.|[Él] les {envía/manda} un mensaje.
 Das Auto gehört den Nachbarn.|El coche es de los vecinos. // El coche {pertenece/les pertenece} a los vecinos.
 Schmeckt euch das Brot?|¿Os gusta el pan? // ¿Está {bueno/rico} el pan?
 Ich zeige euch mein Zimmer.|Os {enseño/muestro} mi habitación. // Os {enseño/muestro} mi cuarto.`,
@@ -165,7 +165,7 @@ Lukas|Super, das ist unser Geschenk!|¡Genial, ese es nuestro regalo!`, qs: `
 ¿Qué propone regalar Anna?|Un libro|Un móvil|Música
 ¿De quién es el móvil?|De Marie|De Lukas|De Anna` } });
 
-Z.unit({ t: 'Todo recto', goal: 'Pregunta por un sitio y explica el camino',
+Z.unit({ id: 'u23', t: 'Todo recto', goal: 'Pregunta por un sitio y explica el camino',
 cards: [
 { t: 'Preposiciones con acusativo', b: `
 Cinco preposiciones van siempre con acusativo. Solo cambia el masculino: der pasa a **den**, ein a **einen**.
@@ -207,8 +207,8 @@ nach||después de / a (una ciudad o país) / a|Nach der Schule habe ich Zeit.|De
 seit||desde hace / desde|Ich wohne seit einem Jahr hier.|Vivo aquí desde hace un año. // Hace un año que vivo aquí. // Llevo un año viviendo aquí.
 die Ampel|Ampeln|el semáforo|Die Ampel ist rot.|El semáforo está {rojo/en rojo}.
 die Kreuzung|Kreuzungen|el cruce|Nach der Kreuzung gehst du links.|Después del cruce {vas/giras/tiras} a la izquierda.
-suchen||buscar|Ich suche den Bahnhof.|Busco la estación.
-fragen||preguntar|Wir fragen den Mann.|{Preguntamos/Le preguntamos} al hombre.
+der Weg|Wege|el camino|Ist das der Weg zum Bahnhof?|¿Es {este/ese} el camino {a/hacia/de} la estación? // ¿{Este/Ese} es el camino {a/hacia/de} la estación?
+überqueren||cruzar (una calle) / cruzar / atravesar|Wir überqueren die Straße.|{Cruzamos/Atravesamos} la calle.
 abbiegen||girar / doblar / torcer|Biegen Sie hier links ab!|¡{Gire/Doble/Tuerza} aquí a la izquierda! // ¡{Giren/Doblen/Tuerzan} aquí a la izquierda!
 der Platz|Plätze|la plaza / el sitio|Der Platz ist sehr groß.|La plaza es muy grande.
 die Brücke|Brücken|el puente|Die Brücke ist alt.|El puente es {viejo/antiguo}.
@@ -253,7 +253,7 @@ Marie|Bitte! Hier, der Stadtplan ist für Sie.|¡De nada! Tenga, el plano es par
 ¿Hacia dónde gira Paul en el semáforo?|A la derecha|A la izquierda|Sigue recto
 ¿Por dónde tiene que pasar?|Por el parque|Por el puente|Por la plaza` } });
 
-Z.unit({ t: '¿Dónde está?', goal: 'Sitúa los lugares de la ciudad',
+Z.unit({ id: 'u24', t: '¿Dónde está?', goal: 'Sitúa los lugares de la ciudad',
 cards: [
 { t: '¿Dónde? + dativo', b: `
 Nueve preposiciones de lugar llevan dativo cuando dices **dónde** está algo (**wo?**):
@@ -297,7 +297,7 @@ die Bibliothek|Bibliotheken|la biblioteca|Ich lerne in der Bibliothek.|{Estudio/
 das Theater|Theater|el teatro|Das Theater ist neben dem Rathaus.|El teatro está {al lado del/junto al} ayuntamiento.
 das Gebäude|Gebäude|el edificio|Das Gebäude ist sehr groß.|El edificio es muy grande.
 der Turm|Türme|la torre|Der Turm ist neben der Kirche.|La torre está {al lado de/junto a} la iglesia.
-der Garten|Gärten|el jardín / el huerto|Die Kinder spielen im Garten.|Los niños juegan en el jardín.
+das Stadion|Stadien|el estadio|Wir spielen heute im Stadion.|Hoy jugamos en el estadio.
 der Parkplatz|Parkplätze|el aparcamiento / el parking|Der Parkplatz ist hinter dem Museum.|El {aparcamiento/parking} está detrás del museo.
 parken||aparcar|Wo parkst du das Auto?|¿Dónde aparcas el coche?
 in der Nähe||cerca / cerca de aquí|Ist hier eine Bank in der Nähe?|¿Hay un banco {cerca/cerca de aquí/por aquí cerca/aquí cerca}?
@@ -338,7 +338,7 @@ Anna|Gut, dann gehen wir zu Marie!|¡Bien, pues vamos con Marie!`, qs: `
 ¿Dónde está Lukas?|Dentro del museo|Delante del museo|En el teatro
 ¿Dónde está el ayuntamiento?|Entre la iglesia y el teatro|Detrás del museo|Delante de la iglesia` } });
 
-Z.unit({ t: 'Cada cosa en su sitio', goal: 'Coloca los muebles: dónde y adónde',
+Z.unit({ id: 'u25', t: 'Cada cosa en su sitio', goal: 'Coloca los muebles: dónde y adónde',
 cards: [
 { t: '¿Dónde o adónde?', b: `
 Las nueve preposiciones de lugar cambian de caso según la pregunta:
@@ -359,14 +359,14 @@ in + das se junta: **ins** (ins Bad); an + das: **ans**.
 > Der Stuhl steht an der Wand. | La silla está junto a la pared.
 ! No existe un «poner» para todo. Un vaso se **stellt** y un libro plano se **legt**. Piensa si queda de pie o tumbado.` }],
 words: `
-wohin||adónde / a dónde|Wohin gehst du?|¿{Adónde/A dónde} vas?
-der Schrank|Schränke|el armario|Der Schrank ist sehr groß.|El armario es muy grande.
+die Möbel|pl|los muebles|Die Möbel sind neu.|Los muebles son nuevos.
+der Vorhang|Vorhänge|la cortina|Der Vorhang ist zu lang.|La cortina es demasiado larga.
 stellen||poner (de pie) / poner / colocar|Wohin stellen wir den Schrank?|¿{Dónde/Adónde/En dónde} ponemos el armario? // ¿Dónde colocamos el armario?
 das Regal|Regale|la estantería / el estante|Das Buch steht im Regal.|El libro está en {la estantería/el estante}.
 legen||poner (tumbado) / poner / colocar / dejar|Ich lege das Handy auf den Tisch.|{Pongo/Dejo/Coloco} el móvil {en/sobre/encima de} la mesa.
-das Sofa|Sofas|el sofá|Die Katze liegt auf dem Sofa.|{El gato/La gata} está [tumbado/tumbada] en el sofá.
+die Pflanze|Pflanzen|la planta|Die Pflanze steht am Fenster.|La planta está {junto a/al lado de/en} la ventana.
 sitzen||estar sentado / estar sentada|Wir sitzen auf dem Sofa.|Estamos {sentados/sentadas} en el sofá.
-das Bild|Bilder|el cuadro / la imagen / la foto|Das Bild gefällt mir.|El cuadro me gusta. // Me gusta el cuadro. // La {imagen/foto} me gusta. // Me gusta la {imagen/foto}.
+die Decke|Decken|el techo / la manta|Die Lampe hängt an der Decke.|La lámpara {cuelga/está colgada} del techo. // La lámpara está en el techo.
 die Wand|Wände|la pared|Die Wand ist leer.|La pared está vacía.
 hängen||colgar / estar colgado|Das Bild hängt an der Wand.|El cuadro {cuelga/está colgado/está} {en/de} la pared.
 der Boden|Böden|el suelo|Der Hund liegt auf dem Boden.|El perro está [tumbado] en el suelo.
@@ -375,7 +375,7 @@ das Wohnzimmer|Wohnzimmer|el salón / la sala de estar / el comedor|Das Sofa ste
 das Schlafzimmer|Schlafzimmer|el dormitorio / la habitación|Das Schlafzimmer ist klein.|El dormitorio es pequeño. // {La habitación/La habitación de dormir} es pequeña.
 der Spiegel|Spiegel|el espejo|Der Spiegel hängt im Bad.|El espejo {cuelga/está colgado/está} en el baño.
 der Sessel|Sessel|el sillón / la butaca|Mein Vater sitzt im Sessel.|Mi padre está sentado en {el sillón/la butaca}.
-das Bad|Bäder|el baño / el cuarto de baño|Anna geht ins Bad.|Anna va al {baño/cuarto de baño}.
+die Badewanne|Badewannen|la bañera|Die Badewanne ist voll.|La bañera está llena.
 der Balkon|Balkone|el balcón / la terraza|Wir sitzen auf dem Balkon.|Estamos {sentados/sentadas} en {el balcón/la terraza}.
 die Treppe|Treppen|la escalera / las escaleras|Die Treppe ist neben der Tür.|{La escalera está/Las escaleras están} {al lado de/junto a} la puerta.
 der Keller|Keller|el sótano|Das Fahrrad steht im Keller.|La bicicleta está en el sótano.
@@ -421,6 +421,10 @@ Paul|Nein, er ist leer!|¡No, está vacía!`, qs: `
 ¿Qué hay en la nevera?|Nada|Leche|Pan` } });
 
 Z.addVerbs(`
+fehlen|faltar||hat gefehlt|22
+zu·hören|escuchar con atención||hat zugehört|22
+folgen|seguir||ist gefolgt|22
+überqueren|cruzar||hat überquert|23
 ein·steigen|subir (a un transporte)||ist eingestiegen|21
 aus·steigen|bajar (de un transporte)||ist ausgestiegen|21
 um·steigen|hacer transbordo||ist umgestiegen|21
@@ -429,15 +433,11 @@ gefallen|gustar|gefäll|hat gefallen|22
 gehören|pertenecer||hat gehört|22
 danken|dar las gracias||hat gedankt|22
 schmecken|gustar (una comida)||hat geschmeckt|22
-antworten|responder||hat geantwortet|22
 passen|ir bien||hat gepasst|22
 schenken|regalar||hat geschenkt|22
 zeigen|enseñar, mostrar||hat gezeigt|22
 schicken|enviar||hat geschickt|22
-glauben|creer||hat geglaubt|22
 gratulieren|felicitar||hat gratuliert|22
-suchen|buscar||hat gesucht|23
-fragen|preguntar||hat gefragt|23
 ab·biegen|girar||ist abgebogen|23
 stehen|estar de pie||hat gestanden|24
 liegen|estar tumbado, estar situado||hat gelegen|24

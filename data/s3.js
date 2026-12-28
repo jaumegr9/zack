@@ -1,7 +1,7 @@
 /* Línea U3 · mismo formato que s1.js (ver tools/CONTENIDO.md) */
-Z.section({ line: 'U3', t: 'A la mesa', d: 'Comer, comprar y pedir en un restaurante', c: '#008f85' });
+Z.section({ id: 's3', line: 'U3', t: 'A la mesa', d: 'Comer, comprar y pedir en un restaurante', c: '#008f85' });
 
-Z.unit({ t: '¿Qué necesitas?', goal: 'Di qué compras: el acusativo',
+Z.unit({ id: 'u11', t: '¿Qué necesitas?', goal: 'Di qué compras: el acusativo',
 cards: [
 { t: 'Der se convierte en den', b: `
 Lo que compras, comes o ves es el complemento directo. En alemán va en **acusativo**, y solo cambia el masculino:
@@ -84,7 +84,7 @@ Lukas|Wir haben auch keinen Kaffee …|Tampoco tenemos café…`, qs: `
 ¿Qué hay en casa?|Pan y una manzana|Queso y huevos|Café y pan
 ¿Quién va a comprar?|Lukas|Anna|Los dos` } });
 
-Z.unit({ t: '¿Qué comes?', goal: 'Las comidas y los verbos que cambian',
+Z.unit({ id: 'u12', t: '¿Qué comes?', goal: 'Las comidas y los verbos que cambian',
 cards: [
 { t: 'De e a i: ich esse, du isst', b: `
 Algunos verbos muy usados cambian la vocal, pero solo con **du** y con **er, sie, es**:
@@ -170,7 +170,7 @@ Marie|Super! Das Frühstück ist sehr lecker.|¡Genial! El desayuno está muy ri
 ¿Qué toma Marie?|Té|Café|Zumo
 ¿Qué ha olvidado Paul?|Los cuchillos|Los panecillos|El periódico` } });
 
-Z.unit({ t: 'En el supermercado', goal: 'Pregunta qué hay y cuánto cuesta',
+Z.unit({ id: 'u13', t: 'En el supermercado', goal: 'Pregunta qué hay y cuánto cuesta',
 cards: [
 { t: 'Es gibt: hay', b: `
 **Es gibt** significa «hay» y no cambia: vale para una cosa o para muchas. Lo que hay va siempre en acusativo.
@@ -250,7 +250,7 @@ Anna|Nein, danke. Hier sind zehn Euro.|No, gracias. Aquí tiene diez euros.`, qs
 ¿Cuántos kilos de tomates compra Anna?|Dos|Uno|Seis
 ¿Qué no quiere Anna?|Una bolsa|Manzanas|Tomates` } });
 
-Z.unit({ t: '¿Me conoces?', goal: 'Me, te, lo, nos y más verbos que cambian',
+Z.unit({ id: 'u14', t: '¿Me conoces?', goal: 'Me, te, lo, nos y más verbos que cambian',
 cards: [
 { t: 'Me, te, lo, la…', b: `
 Son los pronombres que reciben la acción (acusativo):
@@ -336,7 +336,7 @@ Lukas|Immer das Gleiche! Ich *frage* ihn.|¡Siempre lo mismo! Le voy a preguntar
 ¿Cómo está la olla?|Sucia|Limpia|Nueva
 ¿Qué hace Paul?|Duerme|Corta la verdura|Lava la olla` } });
 
-Z.unit({ t: 'En el restaurante', goal: 'Pide, di qué te gusta y paga',
+Z.unit({ id: 'u15', t: 'En el restaurante', goal: 'Pide, di qué te gusta y paga',
 cards: [
 { t: 'Ich möchte: quisiera', b: `
 Para pedir con educación se usa **ich möchte** (quisiera, me gustaría):

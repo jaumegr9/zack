@@ -69,13 +69,19 @@
   }
   function home() {
     const [m, t] = phrase(), s = Z.ses.load();
+    if (!st.S.begun && !st.S.xp) return top() + welcome(s);
     return top() + `<div class="scroll"><div class="say"><div style="width:84px;flex:none">${brezo(m)}</div><p class="bub">${t}</p></div>
-${s ? `<button class="resume" data-a="resume"><span style="width:34px">${I.map}</span><span class="grow"><b>Continuar donde lo dejaste</b>${esc(s.title)} · ${s.len} min · vas por ${s.i + 1} de ${s.q.length}</span></button>` : ''}
+${s ? `<button class="resume" data-a="resume"><span style="width:34px">${I.map}</span><span class="grow"><b>Continuar donde lo dejaste</b>${esc(s.title)} · ${s.len} min · vas por ${Math.min(s.i + 1, s.q.length)} de ${s.q.length}</span></button>` : ''}
 ${Z.sections.map(sec).join('')}</div>
 <div class="dock"><button class="btn" data-a="quick" data-v="2">2 min<small>Empezar ya</small></button><button class="btn five" data-a="quick" data-v="5">5 min<small>Empezar ya</small></button></div>`;
   }
+  function welcome(s) {
+    return `<div class="scroll" style="display:flex;flex-direction:column;justify-content:center;gap:15px;text-align:center"><div style="width:150px;margin:0 auto">${brezo('feliz')}</div><h1>¡Hola! Soy Brezo</h1><p>Vamos a buscar tu sitio en la ruta para que no repitas lo que ya sabes. La prueba sube y baja de dificultad según contestes.</p>
+${s ? '<button class="btn" data-a="resume">Seguir con lo que tenías a medias</button>' : ''}<button class="btn ${s ? 'alt' : ''}" data-a="level">Buscar mi nivel<small style="font:600 14px var(--body);opacity:.8">máx. 5 min</small></button><button class="btn alt" data-a="choose">Elegir yo dónde empiezo</button><button class="link" data-a="startat" data-v="0">Empezar por el principio</button></div>`;
+  }
+  function chooseSheet() { open(`<h2>¿Dónde empiezas?</h2><p class="mute">Elige la primera estación que no domines. Las anteriores quedan abiertas.</p><div>${Z.units.map(U => `<button class="les" data-a="startat" data-v="${U.n}"><span class="n" style="background:${Z.sections[U.sec].c};color:${Z.sections[U.sec].ink ? '#221d3d' : '#fff'}">${U.n + 1}</span><span class="grow"><b>${esc(U.t)}</b><span class="mute sm">${esc(U.goal)}</span></span></button>`).join('')}</div>`); }
   function sec(s, i) {
-    const c = st.current(), op = st.secOpen(i), tst = st.S.tests[i + 1], n = s.units.filter(st.unitDone).length;
+    const c = st.current(), op = st.secOpen(i), tst = st.testOf(i), n = s.units.filter(st.unitDone).length;
     const unit = (u, k) => {
       const U = Z.units[u], dn = st.unitDone(u), un = st.unitOpen(u), cur = c && c.u === u, x = X[k];
       return `<button class="stn ${dn ? 'done' : un ? '' : 'lock'} ${cur ? 'cur' : ''}" style="--x:${x};--c:${s.c}" data-a="unit" data-v="${u}"><span class="dot">${dn ? I.ok : un ? '' : ''}</span><span class="tx"><b>${esc(U.t)}</b><span>${esc(U.goal)}</span>${un && !dn ? `<span class="pips">${st.P(u).map(p => `<i class="${p === 3 ? 'f' : p ? 'h' : ''}"></i>`).join('')}</span>` : ''}</span>${cur ? brezo('feliz') : ''}</button>`;
@@ -96,13 +102,13 @@ ${Z.sections.map(sec).join('')}</div>
   function unitSheet(u) {
     const U = Z.units[u], op = st.unitOpen(u), P = st.P(u), c = st.current();
     const nxt = P.findIndex(x => x !== 3);
-    open(`<h2>${esc(U.t)}</h2><p class="mute">${esc(U.goal)}</p>${op ? '' : `<p class="pan" style="margin-bottom:0">Esta estación se abre al terminar las anteriores. ¿Ya sabes esto? Haz la prueba de la línea ${Z.sections[U.sec].line} y sáltatela.</p><button class="btn" data-a="sec" data-v="${U.sec}">Hacer la prueba</button>`}
-<div>${Z.lessonNames.map((n, l) => `<button class="les ${P[l] === 3 ? 'done' : ''} ${op && l === nxt ? 'now' : ''}" data-a="lesson" data-u="${u}" data-l="${l}" ${op && (l <= nxt || nxt < 0) ? '' : 'disabled'}><span class="n">${P[l] === 3 ? I.ok : l + 1}</span><span class="grow"><b>${n}</b><span class="mute sm">${P[l] === 3 ? 'Hecha. Tócala para repetirla' : P[l] ? 'A medias: te falta una parte corta' : l === 4 ? 'Mini diálogo y práctica final' : l === 3 ? 'Construye y escribe frases' : 'Unas ' + Math.round(U.words.length / 3) + ' palabras nuevas'}</span></span></button>`).join('')}</div>
+    open(`<h2>${esc(U.t)}</h2><p class="mute">${esc(U.goal)}</p>${op ? '' : `<p class="pan" style="margin-bottom:0">Esta estación se abre al terminar las anteriores. Si ya sabes lo de antes, puedes saltar directamente hasta aquí.</p><button class="btn" data-a="startat" data-v="${u}">Saltar hasta aquí</button>`}${st.skipped(u) ? `<p class="pan" style="margin-bottom:0">Te la saltaste. Haz las lecciones que quieras o vuelve a poner aquí el inicio de tu ruta.</p><button class="btn alt" data-a="startat" data-v="${u}">Empezar mi ruta aquí</button>` : ''}
+<div>${Z.lessonNames.map((n, l) => `<button class="les ${P[l] === 3 ? 'done' : ''} ${op && l === nxt ? 'now' : ''}" data-a="lesson" data-u="${u}" data-l="${l}" ${op && (l <= nxt || nxt < 0) ? '' : 'disabled'}><span class="n">${P[l] === 3 ? I.ok : l + 1}</span><span class="grow"><b>${n}</b><span class="mute sm">${P[l] === 3 ? (st.skipped(u) ? 'Saltada. Tócala para hacerla' : 'Hecha. Tócala para repetirla') : P[l] ? 'A medias: te falta una parte corta' : l === 4 ? 'Mini diálogo y práctica final' : l === 3 ? 'Construye y escribe frases' : 'Unas ' + Math.round(U.words.length / 3) + ' palabras nuevas'}</span></span></button>`).join('')}</div>
 <div class="duo"><button class="btn alt" data-a="gram" data-v="${u}">Gramática</button><button class="btn alt" data-a="words" data-v="${u}">Palabras</button></div>`);
     void c;
   }
   function secSheet(i) {
-    const s = Z.sections[i], t = st.S.tests[i + 1];
+    const s = Z.sections[i], t = st.testOf(i);
     open(`<div class="row"><span class="badge" style="--c:${s.c};background:${s.c};color:${s.ink ? '#221d3d' : '#fff'}">${s.line}</span><h2>${esc(s.t)}</h2></div><p>${esc(s.d)}</p>
 ${t && t.ok ? '<p>Esta línea ya está superada. Puedes repetir sus estaciones o el control cuando quieras.</p>' : `<p>¿Ya dominas esto? Haz la prueba: 15 preguntas, 5 minutos como máximo y un 80 % para aprobar. Si apruebas, te saltas ${i ? 'las líneas hasta la ' + s.line + ' incluida' : 'esta línea entera'}. Sus palabras irán saliendo en los repasos para comprobar que siguen ahí.</p>`}
 <button class="btn" data-a="skip" data-v="${i}">${t && t.ok ? 'Repetir el control' : 'Hacer la prueba'}</button><button class="btn alt" data-a="close">Ahora no</button>`);
@@ -179,6 +185,7 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
 <p class="mute sm" style="margin:6px 0 10px">Para una voz mejor: Ajustes del iPhone, Accesibilidad, Lectura y selección, Voces, Alemán.</p>${sw('sound', 'Efectos de sonido')}</div>
 <div class="pan"><h3>Aspecto</h3>${seg('theme', [['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Oscuro']])}</div>
 <div class="pan"><h3>Copia de seguridad</h3><p class="mute sm" style="margin-bottom:12px">${st.S.bk ? 'Última copia: ' + st.S.bk.split('-').reverse().join('/') + '. ' : ''}Tu progreso vive solo en este iPhone. Guarda una copia de vez en cuando.</p><button class="btn" data-a="export">Guardar copia</button><div style="height:10px"></div><button class="btn alt" data-a="import">Recuperar copia</button><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div>
+<div class="pan"><h3>Mi nivel</h3><p class="mute sm" style="margin-bottom:12px">Cambia la estación en la que vas. No se borra nada de lo que has aprendido.</p><button class="btn alt" data-a="level">Repetir la prueba de nivel</button><div style="height:10px"></div><button class="btn alt" data-a="choose">Elegir estación</button></div>
 <div class="pan"><h3>Empezar de cero</h3><p class="mute sm" style="margin-bottom:12px">Borra todo el progreso de este dispositivo.</p><button class="btn alt" data-a="reset">Borrar progreso</button></div>
 <p class="mute sm center">Zack ${Z.version || ''} · Hecha para Mr. James</p></div>`;
   }
@@ -205,7 +212,7 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
     const old = Z.ses.load();
     if (!old) return go();
     pend = go;
-    open(`<h2>Tienes una sesión a medias</h2><p>${esc(old.title)}, vas por ${old.i + 1} de ${old.q.length}. Si empiezas otra, lo que ya has contestado se conserva en tus repasos.</p><button class="btn" data-a="resume">Continuarla</button><button class="btn alt" data-a="pend">Empezar otra</button>`);
+    open(`<h2>Tienes una sesión a medias</h2><p>${esc(old.title)}, vas por ${Math.min(old.i + 1, old.q.length)} de ${old.q.length}. Si empiezas otra, lo que ya has contestado se conserva en tus repasos.</p><button class="btn" data-a="resume">Continuarla</button><button class="btn alt" data-a="pend">Empezar otra</button>`);
   }
   const act = {
     close, tab(e) { tab = e.v; render(); },
@@ -233,6 +240,8 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
     async copy() { const t = $('#bktxt'); try { await navigator.clipboard.writeText(t.value); } catch (e) { t.select(); D.execCommand('copy'); } toast('Texto copiado'); },
     reset() { open('<h2>¿Borrar todo?</h2><p>Perderás la racha, los XP y todas las palabras aprendidas. Guarda antes una copia si tienes dudas.</p><button class="btn ko" data-a="doreset">Sí, borrar todo</button><button class="btn" data-a="close">No, conservarlo</button>'); },
     doreset() { st.reset(); Z.ses.save(null); close(); theme(); tab = 'ruta'; render(); toast('Empezamos de cero'); },
+    level() { start(() => Z.make.level()); }, choose() { chooseSheet(); },
+    startat(e) { st.startAt(+e.v); st.save(); close(); tab = 'ruta'; render(); toast('Empiezas en «' + Z.units[+e.v].t + '»'); },
     update() { close(); if (Z.waiting) Z.waiting.postMessage('actualiza'); }
   };
   D.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const f = act[b.dataset.a]; if (f) f(b.dataset, b, e); });

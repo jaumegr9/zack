@@ -2,7 +2,7 @@
 const VERSION = 'zack-1';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/gabarito.woff2', 'fonts/atkinson.woff2',
   'js/core.js', 'js/store.js', 'js/lesson.js', 'js/audio.js', 'js/ui.js', 'js/player.js',
-  'data/s1.js', 'data/s2.js', 'data/s3.js', 'data/s4.js', 'data/s5.js', 'data/s6.js', 'data/s7.js', 'data/s8.js', 'data/verbs.js',
+  'data/s1.js', 'data/s2.js', 'data/s3.js', 'data/s4.js', 'data/s5.js', 'data/s6.js', 'data/s7.js', 'data/s8.js', 'data/s9.js', 'data/s10.js', 'data/s11.js', 'data/s12.js', 'data/verbs.js',
   'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))));

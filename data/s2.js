@@ -1,7 +1,7 @@
 /* Línea U2 */
-Z.section({ line: 'U2', t: 'Mi gente y mis cosas', d: 'Género, plural, negación, preguntas y familia', c: '#d8343b' });
+Z.section({ id: 's2', line: 'U2', t: 'Mi gente y mis cosas', d: 'Género, plural, negación, preguntas y familia', c: '#d8343b' });
 
-Z.unit({ t: 'der, die, das', goal: 'Los tres géneros y tu familia',
+Z.unit({ id: 'u6', t: 'der, die, das', goal: 'Los tres géneros y tu familia',
 cards: [
 { t: 'Tres géneros', b: `
 En alemán hay masculino, femenino y **neutro**. El artículo «el/la» tiene tres formas:
@@ -86,7 +86,7 @@ Paul|Das ist die *Katze*, Marie!|¡Es el gato, Marie!`, qs: `
 ¿Quién es Lea?|La hermana de Anna|La madre de Anna|La hermana de Paul
 ¿Qué confunde Marie?|El gato con un perro|A la madre con la hermana|La casa de Anna` } });
 
-Z.unit({ t: 'Ni uno: ein y kein', goal: 'Un, una y cómo negar bien',
+Z.unit({ id: 'u7', t: 'Ni uno: ein y kein', goal: 'Un, una y cómo negar bien',
 cards: [
 { t: 'ein, eine y kein, keine', b: `
 «Un, una» es **ein** o **eine**. Para negarlo se pone una **k** delante: **kein, keine** («ningún, ninguna»).
@@ -168,7 +168,7 @@ Lukas|Aber sie ist schön!|¡Pero es bonito!`, qs: `
 ¿Qué le falta a Anna?|El sofá y las sillas|La cocina|La cama
 ¿Cómo es el piso?|Bonito, pero no barato|Feo y caro|Grande y barato` } });
 
-Z.unit({ t: 'Más de uno', goal: 'Los plurales y las cosas de clase',
+Z.unit({ id: 'u8', t: 'Más de uno', goal: 'Los plurales y las cosas de clase',
 cards: [
 { t: 'Cinco maneras de hacer plural', b: `
 No basta con añadir una -s. El artículo, eso sí, es siempre **die**.
@@ -251,7 +251,7 @@ Anna|Lukas! Was hast du im Rucksack?|¡Lukas! ¿Qué llevas en la mochila?`, qs:
 ¿Qué le falta a Lukas?|Un cuaderno y bolis|La mochila|El libro
 ¿Cuántas preguntas hay?|Diez|Veinte|Dos` } });
 
-Z.unit({ t: 'El verbo manda', goal: 'El orden de la frase y las preguntas',
+Z.unit({ id: 'u9', t: 'El verbo manda', goal: 'El orden de la frase y las preguntas',
 cards: [
 { t: 'El verbo, siempre segundo', b: `
 En una frase normal el verbo conjugado es el **segundo elemento**. Delante puede ir el sujeto u otra cosa, pero solo una.
@@ -335,7 +335,7 @@ Paul|Dann kommt er am Abend.|Entonces viene por la noche.`, qs: `
 ¿Va Marie a la fiesta?|Sí|No|No lo sabe
 ¿Por qué puede faltar Lukas?|Porque trabaja|Porque está enfermo|Porque estudia` } });
 
-Z.unit({ t: 'Mío, tuyo, suyo', goal: 'Los posesivos: mein, dein, sein, ihr',
+Z.unit({ id: 'u10', t: 'Mío, tuyo, suyo', goal: 'Los posesivos: mein, dein, sein, ihr',
 cards: [
 { t: 'mein, dein, sein, ihr', b: `
 = De quién | Posesivo
