@@ -120,7 +120,7 @@ Emil|Komisch. Meine Oma hat ein Buch. Es ist sehr alt.|Qué raro. Mi abuela tien
 Emil|Im Buch ist ein Name: „Dein Martí“.|En el libro hay un nombre: «Tu Martí».
 Emil|Und auch eine Zahl: 24.|Y también un número: 24.
 Nora|Vierundzwanzig? Was ist das?|¿Veinticuatro? ¿Qué es eso?
-Emil|Das weiß auch meine Oma nicht. Vielleicht weiß es dein Opa.|Eso tampoco lo sabe mi abuela. Quizá lo sepa tu abuelo.`,
+Emil|Das sagt meine Oma nicht. Vielleicht sagt es dein Opa.|Eso no me lo dice mi abuela. Quizá te lo diga tu abuelo.`,
 gloss: `
 Noras = de Nora
 fünfundachtzig = ochenta y cinco
@@ -138,7 +138,7 @@ qs: [
 ['¿Qué dice el abuelo de la mujer?', 'Que no la conoce', 'Que es su hermana', 'Que vive en Barcelona', '«Ich kenne die Frau nicht». Con personas se usa «kennen», no «wissen».'],
 ['¿Por qué sospechamos que miente?', 'Le tiembla la mano', 'Se ríe mucho', 'Habla alemán', '«Seine Hand ist nicht ruhig»: la mano lo delata.'],
 ['Was ist im Buch von Greta?', 'Ein Name und eine Zahl', 'Ein Foto von Nora', 'Viel Geld', '«Dein Martí» y el número 24.'],
-['¿Quién sabe seguro qué significa el 24?', 'Todavía nadie lo ha dicho', 'Greta', 'Emil', 'Greta no lo sabe, y Emil cree que «vielleicht» lo sabe el abuelo.']] },
+['¿Quién sabe seguro qué significa el 24?', 'Todavía nadie lo ha dicho', 'Greta', 'Emil', 'Greta no quiere decirlo, y Emil cree que «vielleicht» lo dirá el abuelo.']] },
 
 { id: 'h-rechnung', u: 'u15', t: 'Zusammen oder getrennt?', d: 'Una primera cita, un restaurante caro y un problema.', intro: 'Lukas invita a Sofie a cenar. En Alemania, al pagar, te preguntan «zusammen oder getrennt?»: ¿todo junto o por separado?',
 text: `
