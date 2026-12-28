@@ -41,8 +41,8 @@ das Fieber|-|la fiebre|Hast du Fieber?|¿Tienes fiebre?
 der Husten|-|la tos|Ich habe seit Montag Husten.|Tengo tos desde el lunes.
 die Erkältung|Erkältungen|el resfriado / el catarro / el constipado|Ich habe eine Erkältung.|Tengo un {resfriado/catarro/constipado}. // Estoy {resfriado/resfriada}.
 das Medikament|Medikamente|el medicamento / la medicina|Das Medikament hilft gut.|{El medicamento/La medicina} {ayuda/va/funciona} bien. // {El medicamento/La medicina} ayuda mucho.
-der Termin|Termine|la cita (médico, oficina) / la cita|Ich habe morgen einen Termin.|Mañana tengo {una cita/cita}.
-schlecht||malo / mala / mal|Mir geht es schlecht.|Estoy mal. // Me encuentro mal. // Me siento mal. // Me va mal.
+die Praxis|Praxen|la consulta (médica) / la consulta|Die Praxis ist heute geschlossen.|La consulta está cerrada hoy.
+die Tablette|Tabletten|la pastilla / el comprimido|Ich muss eine Tablette nehmen.|{Tengo que/Debo} {tomar/tomarme} una pastilla. // Me tengo que tomar una pastilla.
 Gute Besserung||que te mejores / que se mejore|Tschüss und gute Besserung!|¡Adiós y que {te mejores/se mejore}!`,
 sents: `
 Ich bleibe zu Hause, weil ich krank bin. // Weil ich krank bin, bleibe ich zu Hause.|Me quedo en casa porque estoy {enfermo/enferma/malo/mala}.|Detrás de «weil», el verbo va al final: weil ich krank bin.
@@ -106,11 +106,11 @@ meinen||opinar / querer decir / pensar|Was meinst du?|¿Qué {opinas/piensas/cre
 die Meinung|Meinungen|la opinión|Das ist meine Meinung.|{Esa/Esta} es mi opinión. // Es mi opinión.
 wichtig||importante|Die Schule ist wichtig.|{La escuela/El colegio/El instituto} es importante.
 unmöglich||imposible|Das ist unmöglich!|¡{Eso/Esto} es imposible! // ¡Es imposible!
-einverstanden||de acuerdo (conforme) / de acuerdo / conforme|Bist du einverstanden?|¿Estás {de acuerdo/conforme}?
+überzeugt||convencido / convencida|Ich bin nicht überzeugt.|No estoy {convencido/convencida}.
 einfach||fácil / sencillo / sencilla / simple|Deutsch ist nicht einfach.|El alemán no es {fácil/sencillo}.
 schwierig||difícil / complicado / complicada|Die Frage ist sehr schwierig.|La pregunta es muy {difícil/complicada}.
 das Thema|Themen|el tema|Das Thema ist wichtig.|El tema es importante.
-langweilig||aburrido / aburrida|Der Film ist langweilig.|La {película/peli} es aburrida.
+komisch||raro / extraño / rara / extraña / gracioso|Das finde ich komisch.|{Eso/Esto} me parece {raro/extraño}. // Me parece {raro/extraño}.
 das Beispiel|Beispiele|el ejemplo|Haben Sie ein Beispiel?|¿Tiene [usted] un ejemplo? // ¿Tienen [ustedes] un ejemplo?
 der Unterschied|Unterschiede|la diferencia|Was ist der Unterschied?|¿Cuál es la diferencia?
 der Grund|Gründe|la razón / el motivo|Was ist der Grund?|¿Cuál es {la razón/el motivo}?
@@ -196,14 +196,14 @@ der Himmel|-|el cielo|Der Himmel ist blau.|El cielo {es/está} azul.
 das Gewitter|Gewitter|la tormenta|Heute Nacht kommt ein Gewitter.|Esta noche {hay/habrá/viene/llega/va a haber} [una] tormenta.
 kühl||fresco / fresca|Am Abend wird es kühl.|Por la {noche/tarde} refresca. // Por la {noche/tarde} hace fresco.
 der Regenschirm|Regenschirme|el paraguas|Nimm den Regenschirm mit!|¡Llévate el paraguas! // ¡Coge el paraguas!
-der Frühling|Frühlinge|la primavera|Im Frühling ist es schön hier.|En primavera {esto es bonito/aquí se está bien/aquí es bonito/esto está bonito}.
-der Sommer|Sommer|el verano|Der Sommer ist zu kurz.|El verano es demasiado corto.
-der Herbst|Herbste|el otoño|Im Herbst regnet es viel.|En otoño llueve mucho.
-der Winter|Winter|el invierno|Der Winter ist lang.|El invierno es largo.
+der Sturm|Stürme|la tempestad / el temporal / la tormenta|Der Sturm kommt aus dem Süden.|{La tempestad/El temporal/La tormenta} viene del sur.
+der Nebel|-|la niebla|Bei Nebel fahre ich langsam.|Con niebla conduzco {despacio/lento}. // Cuando hay niebla conduzco despacio.
+der Blitz|Blitze|el relámpago / el rayo|Hast du den Blitz gesehen?|¿Has visto el {relámpago/rayo}? // ¿Viste el {relámpago/rayo}?
+die Hitze|-|el calor|Die Hitze ist schrecklich!|¡El calor es {horrible/terrible/espantoso}! // ¡Hace un calor {horrible/terrible/espantoso}!
 nass||mojado / mojada|Meine Schuhe sind nass.|Mis zapatos están mojados. // Tengo los zapatos mojados.
 trocken||seco / seca|Hier ist es sehr trocken.|Aquí {está/es} muy seco. // {Esto/Aquí} es muy seco. // Aquí está todo muy seco.
 der Grad|Grad|el grado|Es sind dreißig Grad.|{Hace/Hay/Estamos a} treinta grados.
-draußen||fuera / afuera|Draußen ist es kalt.|{Fuera/Afuera} hace frío.`,
+die Temperatur|Temperaturen|la temperatura|Die Temperatur fällt in der Nacht.|La temperatura baja {por/durante/en} la noche. // {Por/Durante} la noche baja la temperatura.`,
 sents: `
 Wenn es regnet, bleibe ich zu Hause. // Ich bleibe zu Hause, wenn es regnet.|{Si/Cuando} llueve, me quedo en casa.|La frase con «wenn» ocupa el lugar 1; después va el verbo.
 Wir spielen Fußball, wenn das Wetter gut ist. // Wenn das Wetter gut ist, spielen wir Fußball.|Jugamos al fútbol {si/cuando} hace buen tiempo. // {Si/Cuando} hace buen tiempo, jugamos al fútbol.
@@ -272,7 +272,7 @@ bestehen||aprobar / pasar|Ich will die Prüfung bestehen.|Quiero {aprobar/pasar}
 durchfallen||suspender / catear|Ich will nicht durchfallen!|¡No quiero {suspender/catear}!
 nervös||nervioso / nerviosa|Vor der Prüfung bin ich nervös.|Antes del examen {estoy/me pongo} {nervioso/nerviosa}.
 der Stress|-|el estrés|Ich habe viel Stress.|Tengo mucho estrés. // Estoy muy {estresado/estresada}.
-üben||practicar / ejercitar / entrenar|Du musst jeden Tag üben.|Tienes que practicar {todos los días/cada día}. // Debes practicar {todos los días/cada día}.
+die Übung|Übungen|el ejercicio|Diese Übung ist leicht.|Este ejercicio es {fácil/sencillo}.
 vorbereiten||preparar / prepararse|Ich bereite das Essen vor.|Preparo la comida.
 interessieren||interesar / interesarse|Ich interessiere mich für Musik.|Me interesa la música. // Me intereso por la música.
 freuen||alegrarse / alegrar|Ich freue mich sehr!|¡Me alegro mucho! // ¡Estoy muy {contento/contenta}!
@@ -289,7 +289,7 @@ sents: `
 Ich weiß nicht, ob ich Zeit habe.|No sé si tengo tiempo.|¿Tengo tiempo o no? Es una duda: ob.
 Weißt du, wann die Prüfung ist?|¿Sabes cuándo es el examen?
 Sie fragt, ob du morgen kommst.|[Ella] pregunta si vienes mañana.
-Ich freue mich auf das Wochenende. // Ich freue mich aufs Wochenende.|Tengo ganas de que llegue el fin de semana. // {Tengo [muchas] ganas del/Me hace ilusión el} fin de semana. // Estoy deseando que llegue el fin de semana.|«sich freuen auf» es tener ganas de algo que va a pasar.
+Ich freue mich auf das Wochenende. // Ich freue mich aufs Wochenende.|Tengo ganas de que llegue el fin de semana. // {Tengo ganas del/Tengo muchas ganas del/Me hace ilusión el} fin de semana. // Estoy deseando que llegue el fin de semana.|«sich freuen auf» es tener ganas de algo que va a pasar.
 Fühlst du dich heute besser?|¿Te {sientes/encuentras} mejor hoy?
 Ich interessiere mich für Medizin.|Me interesa la medicina. // Me intereso por la medicina.|En alemán eres tú el sujeto y se usa «für».
 Er bereitet sich auf die Prüfung vor.|[Él] se prepara para el examen. // [Él] {prepara/está preparando} el examen. // [Él] {se está preparando/está preparándose} para el examen.|«sich vorbereiten auf»: el prefijo «vor» va al final.
@@ -349,13 +349,13 @@ words: `
 als||que (al comparar) / que / cuando / como|Ich bin älter als du.|Soy mayor que tú.
 besser||mejor|Heute geht es mir besser.|Hoy estoy mejor. // Hoy me {siento/encuentro} mejor. // Hoy me va mejor.
 mehr||más|Ich brauche mehr Zeit.|Necesito más tiempo.
-lieber||preferentemente (prefiero…) / preferentemente / más a gusto / mejor|Ich trinke lieber Wasser.|Prefiero {beber/tomar} agua. // Prefiero [el] agua.
+klug||listo / inteligente / lista|Das ist eine kluge Frage.|{Es/Esa es/Esta es} una pregunta inteligente.
 am besten||lo mejor / el mejor / la mejor / mejor que nadie|Anna kocht am besten.|Anna es {la que/quien} mejor cocina. // Anna cocina mejor que nadie. // Anna es la que cocina mejor.
 sympathisch||simpático / simpática / majo / maja|Ich finde Lukas sympathisch.|Lukas me {parece/cae} {simpático/bien/majo}. // Me {parece simpático/cae bien/parece majo} Lukas.
 freundlich||amable|Die Lehrerin ist freundlich.|La {profesora/profe} es amable.
 fleißig||trabajador / aplicado / trabajadora / aplicada|Marie ist sehr fleißig.|Marie es muy {trabajadora/aplicada}.
 faul||vago / perezoso / vaga / perezosa|Am Sonntag bin ich faul.|El domingo {soy/estoy} {vago/vaga/perezoso/perezosa}. // Los domingos {soy/estoy} {vago/vaga/perezoso/perezosa}.
-ruhig||tranquilo / tranquila / callado / callada|Unser Hund ist sehr ruhig.|Nuestro perro es muy {tranquilo/callado}. // Nuestro perro está muy {tranquilo/callado}.
+geduldig||paciente|Du musst geduldig sein.|{Tienes que/Debes} {ser paciente/tener paciencia}.
 ernst||serio / seria|Warum bist du so ernst?|¿Por qué estás tan {serio/seria}? // ¿Por qué eres tan {serio/seria}?
 stark||fuerte|Mein Vater ist stark.|Mi padre es fuerte.
 schwach||débil|Ich fühle mich schwach.|Me siento débil. // Me encuentro débil.
@@ -419,7 +419,6 @@ schneien|nevar||hat geschneit|33
 studieren|estudiar en la universidad||hat studiert|34
 bestehen|aprobar||hat bestanden|34
 durch·fallen|suspender|fäll|ist durchgefallen|34
-üben|practicar||hat geübt|34
 vor·bereiten|preparar||hat vorbereitet|34
 interessieren|interesar||hat interessiert|34
 freuen|alegrar||hat gefreut|34
@@ -428,6 +427,6 @@ fühlen|sentir||hat gefühlt|34
 erklären|explicar||hat erklärt|34
 wiederholen|repetir||hat wiederholt|34
 `);
-Z.extraGloss = Object.assign(Z.extraGloss || {}, { ihm: 'a él', ihr: 'vosotros; a ella; su (de ella)', ihnen: 'a usted, a ellos', recht: 'razón (recht haben)', sich: 'se, a sí mismo', dich: 'te, a ti', uns: 'nos, a nosotros', euch: 'os, a vosotros', wehtut: 'duele (wehtun)', weh: 'parte de wehtun (doler)',
+Z.extraGloss = Object.assign(Z.extraGloss || {}, { mach: 'haz (machen)', gib: 'da, dame (geben)', besserung: 'mejoría', vielen: 'muchos; vielen Dank: muchas gracias', dank: 'gracias', pause: 'recreo, pausa', normal: 'normal', aufs: 'al (auf + das)', kluge: 'inteligente', schnellste: 'la más rápida', ihm: 'a él', ihr: 'vosotros; a ella; su (de ella)', ihnen: 'a usted, a ellos', recht: 'razón (recht haben)', sich: 'se, a sí mismo', dich: 'te, a ti', uns: 'nos, a nosotros', euch: 'os, a vosotros', wehtut: 'duele (wehtun)', weh: 'parte de wehtun (doler)',
   aelter: 'mayor, más viejo', juenger: 'más joven, menor', groesser: 'más grande, más alto', kleiner: 'más pequeño, más bajo', staerker: 'más fuerte', schwieriger: 'más difícil', waermer: 'más cálido', ruhiger: 'más tranquilo; tranquilo (masculino)', schnellsten: 'el más rápido (am schnellsten)', heissesten: 'el más caluroso (am heißesten)', kaeltesten: 'el más frío (am kältesten)', liebsten: 'lo que más gusta (am liebsten)', besten: 'el mejor (am besten)', meisten: 'el que más (am meisten)',
   beste: 'mejor', viele: 'muchos, muchas', lieblingsfach: 'asignatura favorita', mathe: 'matemáticas', grammatik: 'gramática', oktober: 'octubre', august: 'agosto', doktor: 'doctor', okay: 'bien, vale', see: 'lago', alles: 'todo', allen: 'todos (dativo)', fast: 'casi', ganz: 'totalmente, entero', wird: 'se pone, será (werden)', beim: 'en el, con el (bei + dem)', kaputt: 'roto', rot: 'rojo', blau: 'azul', weiss: 'sé, sabe (wissen); blanco' });
