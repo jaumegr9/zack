@@ -100,26 +100,26 @@ Puedes quitar «dass». Entonces el verbo vuelve a su segundo lugar:
 ! **wissen** es irregular: ich **weiß**, du **weißt**, er **weiß**, sin -e ni -t en «ich» y «er».` }],
 words: `
 dass||que (une frases) / que|Ich weiß, dass du müde bist.|Sé que estás {cansado/cansada}.
-glauben||creer|Ich glaube dir nicht.|No te creo.
+möglich||posible|Ist das möglich?|¿Es posible [eso/esto]? // ¿{Eso/Esto} es posible?
 denken||pensar|Ich denke oft an dich.|Pienso {a menudo/mucho/muchas veces} en ti.
 meinen||opinar / querer decir / pensar|Was meinst du?|¿Qué {opinas/piensas/crees}? // ¿Qué quieres decir? // ¿Tú qué {opinas/piensas/crees}?
 die Meinung|Meinungen|la opinión|Das ist meine Meinung.|{Esa/Esta} es mi opinión. // Es mi opinión.
 wichtig||importante|Die Schule ist wichtig.|{La escuela/El colegio/El instituto} es importante.
-richtig||correcto / correcta / bien|Die Antwort ist richtig.|La respuesta es correcta. // La respuesta está bien.
-falsch||equivocado / falso / incorrecto / equivocada / falsa / incorrecta / mal|Das ist leider falsch.|{Eso/Esto}, por desgracia, {está mal/es incorrecto/es falso}. // Por desgracia, {eso/esto} {está mal/es incorrecto/es falso}. // Lamentablemente, {eso/esto} {está mal/es incorrecto/es falso}.
+unmöglich||imposible|Das ist unmöglich!|¡{Eso/Esto} es imposible! // ¡Es imposible!
+einverstanden||de acuerdo (conforme) / de acuerdo / conforme|Bist du einverstanden?|¿Estás {de acuerdo/conforme}?
 einfach||fácil / sencillo / sencilla / simple|Deutsch ist nicht einfach.|El alemán no es {fácil/sencillo}.
 schwierig||difícil / complicado / complicada|Die Frage ist sehr schwierig.|La pregunta es muy {difícil/complicada}.
-interessant||interesante|Ich finde das Buch interessant.|El libro me parece interesante. // Me parece interesante el libro. // Encuentro interesante el libro.
+das Thema|Themen|el tema|Das Thema ist wichtig.|El tema es importante.
 langweilig||aburrido / aburrida|Der Film ist langweilig.|La {película/peli} es aburrida.
-die Idee|Ideen|la idea|Das ist eine gute Idee!|¡{Esa/Esta} es una buena idea! // ¡Es una buena idea!
-das Problem|Probleme|el problema|Ich habe ein Problem.|Tengo un problema.
+das Beispiel|Beispiele|el ejemplo|Haben Sie ein Beispiel?|¿Tiene [usted] un ejemplo? // ¿Tienen [ustedes] un ejemplo?
+die Lösung|Lösungen|la solución|Das ist die beste Lösung.|{Esa/Esta} es la mejor solución. // Es la mejor solución.
 der Grund|Gründe|la razón / el motivo|Was ist der Grund?|¿Cuál es {la razón/el motivo}?
 hoffen||esperar (tener esperanza) / esperar|Ich hoffe, du hast Zeit.|Espero que tengas tiempo.
-wissen||saber|Ich will es wissen.|Quiero saberlo. // Lo quiero saber.
+diskutieren||debatir / discutir (debatir) / discutir|Wir diskutieren oft.|{Debatimos/Discutimos} {a menudo/mucho/muchas veces}.
 stimmen||ser cierto / ser verdad / ser correcto|Das stimmt nicht.|{Eso/Esto} no es {cierto/verdad/correcto}. // No es {cierto/verdad}.
-vielleicht||quizá / quizás / tal vez / a lo mejor|Vielleicht kommt er morgen.|Quizá {venga/viene} mañana. // Quizá mañana {venga/viene}.
-leider||por desgracia / desgraciadamente / lamentablemente|Leider habe ich keine Zeit.|{Por desgracia/Desgraciadamente/Lamentablemente}, no tengo tiempo. // Lo siento, no tengo tiempo.
-natürlich||claro / por supuesto / naturalmente / natural|Natürlich komme ich mit!|¡{Claro/Claro que/Por supuesto/Por supuesto que} voy {contigo/con vosotros}! // ¡{Claro que/Por supuesto que} voy! // ¡{Claro/Por supuesto} que {te/os} acompaño!
+egal||da igual / igual|Das ist mir egal.|{Eso/Esto} me da igual. // Me da igual.
+klar||claro / clara|Alles klar?|¿Todo {claro/bien}? // ¿Está todo claro?
+eigentlich||en realidad / realmente|Eigentlich hast du recht.|En realidad tienes razón. // La verdad es que tienes razón.
 sicher||seguro / segura|Bist du sicher?|¿Estás {seguro/segura}?
 dafür||a favor|Wer ist dafür?|¿Quién está a favor?
 dagegen||en contra|Ich bin dagegen.|Estoy en contra.
@@ -281,7 +281,7 @@ erklären||explicar|Kannst du das erklären?|¿Puedes {explicar eso/explicarlo/e
 wiederholen||repetir / repasar|Können Sie das bitte wiederholen?|¿Puede repetir eso, por favor? // ¿Puede repetirlo, por favor? // ¿Lo puede repetir, por favor?
 der Fehler|Fehler|el error / la falta / el fallo|Fehler sind ganz normal.|{Los errores/Los fallos/Las faltas} son {completamente normales/totalmente normales/muy normales/normales}.
 das Ergebnis|Ergebnisse|el resultado|Das Ergebnis kommt am Freitag.|El resultado {llega/viene/sale} el viernes.
-fragen||preguntar|Frag doch den Lehrer!|¡Pregunta al profesor! // ¡Pregúntale al profesor! // ¡Pues {pregunta/pregúntale} al profesor!
+konzentrieren||concentrarse / concentrar|Ich kann mich nicht konzentrieren.|No {puedo concentrarme/me puedo concentrar}. // No consigo concentrarme.
 die Medizin|-|la medicina (carrera) / la medicina|Sie studiert Medizin.|[Ella] estudia {Medicina/la carrera de Medicina}.
 das Semester|Semester|el semestre / el cuatrimestre|Das Semester beginnt im Oktober.|El {semestre/cuatrimestre} empieza en octubre.
 der Erfolg|Erfolge|el éxito|Viel Erfolg morgen!|¡Mucho éxito mañana! // ¡Mucha suerte mañana!`,
@@ -351,7 +351,7 @@ besser||mejor|Heute geht es mir besser.|Hoy estoy mejor. // Hoy me {siento/encue
 mehr||más|Ich brauche mehr Zeit.|Necesito más tiempo.
 lieber||preferentemente (prefiero…) / preferentemente / más a gusto / mejor|Ich trinke lieber Wasser.|Prefiero {beber/tomar} agua. // Prefiero [el] agua.
 am besten||lo mejor / el mejor / la mejor / mejor que nadie|Anna kocht am besten.|Anna es {la que/quien} mejor cocina. // Anna cocina mejor que nadie. // Anna es la que cocina mejor.
-lustig||divertido / gracioso / divertida / graciosa|Dein Bruder ist sehr lustig.|Tu hermano es muy {divertido/gracioso}.
+sympathisch||simpático / simpática / majo / maja|Ich finde Lukas sympathisch.|Lukas me {parece/cae} {simpático/bien/majo}. // Me {parece simpático/cae bien/parece majo} Lukas.
 freundlich||amable|Die Lehrerin ist freundlich.|La {profesora/profe} es amable.
 fleißig||trabajador / aplicado / trabajadora / aplicada|Marie ist sehr fleißig.|Marie es muy {trabajadora/aplicada}.
 faul||vago / perezoso / vaga / perezosa|Am Sonntag bin ich faul.|El domingo {soy/estoy} {vago/vaga/perezoso/perezosa}. // Los domingos {soy/estoy} {vago/vaga/perezoso/perezosa}.
@@ -360,7 +360,7 @@ ernst||serio / seria|Warum bist du so ernst?|¿Por qué estás tan {serio/seria}
 stark||fuerte|Mein Vater ist stark.|Mi padre es fuerte.
 schwach||débil|Ich fühle mich schwach.|Me siento débil. // Me encuentro débil.
 genauso||igual de / igual / tan … como|Du bist genauso groß wie ich.|Eres igual de {alto/alta/grande} que yo. // Eres tan {alto/alta/grande} como yo.
-der Mensch|Menschen|la persona / el ser humano / el hombre|Jeder Mensch macht Fehler.|Todo el mundo comete errores. // {Todas las personas cometen/Todos cometemos/Todos cometen/Cada persona comete/Toda persona comete/Todo ser humano comete} errores.
+die Person|Personen|la persona|Wie viele Personen kommen?|¿Cuántas personas vienen? // ¿Cuánta gente viene?
 der Charakter|Charaktere|el carácter|Sein Charakter ist nicht einfach.|Su carácter no es {fácil/sencillo}. // No tiene un carácter fácil.
 intelligent||inteligente|Der Hund ist intelligent.|El perro es inteligente.
 am liebsten||lo que más me gusta / preferiblemente|Am liebsten höre ich Musik.|Lo que más me gusta es {escuchar/oír} música.
@@ -370,7 +370,7 @@ neugierig||curioso / curiosa|Kinder sind neugierig.|Los niños son curiosos.
 ehrlich||sincero / honesto / sincera / honesta / honrado / honrada|Sei bitte ehrlich!|¡Sé {sincero/sincera/honesto/honesta}, por favor! // ¡Por favor, sé {sincero/sincera/honesto/honesta}!
 schüchtern||tímido / tímida|Als Kind war ich schüchtern.|De {pequeño/pequeña/niño/niña} era {tímido/tímida}. // Cuando era {pequeño/pequeña/niño/niña} era {tímido/tímida}.
 mutig||valiente|Du bist wirklich mutig.|Eres {muy/realmente/verdaderamente} valiente. // De verdad eres valiente. // Eres valiente de verdad.
-jung||joven|Der Arzt ist noch jung.|El {médico/doctor} todavía es joven. // El {médico/doctor} {es todavía/aún es/es aún} joven.`,
+höflich||educado / cortés / educada|Sei bitte höflich!|¡Sé {educado/educada/cortés}, por favor! // ¡Por favor, sé {educado/educada/cortés}!`,
 sents: `
 Anna ist älter als Paul.|Anna es mayor que Paul.
 Du bist genauso groß wie ich. Bist du auch so stark?|Eres igual de {alto/alta} que yo. ¿También eres igual de fuerte? // Eres tan {alto/alta} como yo. ¿También eres tan fuerte?
@@ -409,11 +409,9 @@ Marie|Ja, leider kocht er am besten von uns allen.|Sí, por desgracia es el que 
 
 Z.addVerbs(`
 weh·tun|doler|tue,tust,tut,tun,tut,tun|hat wehgetan|31
-glauben|creer||hat geglaubt|32
 denken|pensar||hat gedacht|32
 meinen|opinar||hat gemeint|32
 hoffen|esperar que||hat gehofft|32
-wissen|saber|weiß,weißt,weiß,wissen,wisst,wissen|hat gewusst|32
 stimmen|ser cierto||hat gestimmt|32
 scheinen|brillar, parecer||hat geschienen|33
 regnen|llover||hat geregnet|33
@@ -425,11 +423,11 @@ durch·fallen|suspender|fäll|ist durchgefallen|34
 vor·bereiten|preparar||hat vorbereitet|34
 interessieren|interesar||hat interessiert|34
 freuen|alegrar||hat gefreut|34
+konzentrieren|concentrar||hat konzentriert|34
 fühlen|sentir||hat gefühlt|34
 erklären|explicar||hat erklärt|34
 wiederholen|repetir||hat wiederholt|34
-fragen|preguntar||hat gefragt|34
 `);
 Z.extraGloss = Object.assign(Z.extraGloss || {}, { ihm: 'a él', ihr: 'vosotros; a ella; su (de ella)', ihnen: 'a usted, a ellos', recht: 'razón (recht haben)', sich: 'se, a sí mismo', dich: 'te, a ti', uns: 'nos, a nosotros', euch: 'os, a vosotros', wehtut: 'duele (wehtun)', weh: 'parte de wehtun (doler)',
   aelter: 'mayor, más viejo', juenger: 'más joven, menor', groesser: 'más grande, más alto', kleiner: 'más pequeño, más bajo', staerker: 'más fuerte', schwieriger: 'más difícil', waermer: 'más cálido', ruhiger: 'más tranquilo; tranquilo (masculino)', schnellsten: 'el más rápido (am schnellsten)', heissesten: 'el más caluroso (am heißesten)', kaeltesten: 'el más frío (am kältesten)', liebsten: 'lo que más gusta (am liebsten)', besten: 'el mejor (am besten)', meisten: 'el que más (am meisten)',
-  meiner: 'mi (dativo femenino)', lieblingsfach: 'asignatura favorita', mathe: 'matemáticas', grammatik: 'gramática', oktober: 'octubre', august: 'agosto', doktor: 'doctor', okay: 'bien, vale', see: 'lago', alles: 'todo', allen: 'todos (dativo)', fast: 'casi', ganz: 'totalmente, entero', wird: 'se pone, será (werden)', beim: 'en el, con el (bei + dem)', kaputt: 'roto', rot: 'rojo', blau: 'azul', weiss: 'sé, sabe (wissen); blanco' });
+  beste: 'mejor', viele: 'muchos, muchas', lieblingsfach: 'asignatura favorita', mathe: 'matemáticas', grammatik: 'gramática', oktober: 'octubre', august: 'agosto', doktor: 'doctor', okay: 'bien, vale', see: 'lago', alles: 'todo', allen: 'todos (dativo)', fast: 'casi', ganz: 'totalmente, entero', wird: 'se pone, será (werden)', beim: 'en el, con el (bei + dem)', kaputt: 'roto', rot: 'rojo', blau: 'azul', weiss: 'sé, sabe (wissen); blanco' });
