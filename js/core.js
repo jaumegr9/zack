@@ -69,7 +69,7 @@
     return df.length === 1 ? df : null;
   }
   function isTypo(u, t, lang, noun) {
-    if (t.length < 4 || u.length < 3) return false;
+    if (t.length < 4 || u.length < 3 || /\d/.test(u + t)) return false;
     const d = Math.min(dist(u, t), lang === 'de' ? dist(one(u), one(t)) : 9);
     if (d > (t.length >= 9 ? 2 : 1)) return false;
     if (Z.known[lang].has(u)) return false;
@@ -211,13 +211,17 @@
     return false;
   }
   function check(target, input, lang, ctx) {
+    const all = Array.isArray(target) ? target : expand(target), r0 = check1(all, input, lang, ctx);
+    if (r0.ok || !/\d/.test(input + all[0])) return r0;
+    const T = all.map(v => cifras(v, lang)), w = cifras(input, lang), vs = [w];
+    if (lang === 'de') { if (/\beins\b/.test(w)) vs.push(...['ein', 'eine', 'einen'].map(v => w.replace(/\beins\b/g, v))); if (/\b(hundert|tausend)/.test(w)) vs.push(w.replace(/\b(hundert|tausend)/g, 'ein$1')); }
+    else if (/uno\b/.test(w)) vs.push(w.replace(/veintiuno\b/g, 'veintiún').replace(/\buno\b/g, 'un'), w.replace(/uno\b/g, 'una'));
+    let r1 = null;
+    for (const v of vs) { const r = check1(T, v, lang, ctx); if (r.ok) return Object.assign(r, { best: all[T.indexOf(r.best)] || r.best }); r1 = r1 || r; }
+    return Object.assign(r1, { best: all[T.indexOf(r1.best)] || r1.best });
+  }
+  function check1(target, input, lang, ctx) {
     ctx = ctx || {};
-    if (/\d/.test(input)) {
-      const w = cifras(input, lang), r = check(target, w, lang, ctx); if (r.ok) return r;
-      const vs = lang === 'de' ? (/\beins\b/.test(w) ? ['ein', 'eine', 'einen'].map(v => w.replace(/\beins\b/g, v)) : /^hundert|\bhundert|^tausend|\btausend/.test(w) ? [w.replace(/\b(hundert|tausend)/g, 'ein$1')] : []) : /uno\b/.test(w) ? [w.replace(/veintiuno\b/g, 'veintiún').replace(/\buno\b/g, 'un'), w.replace(/uno\b/g, 'una')] : [];
-      for (const v of vs) { const q = check(target, v, lang, ctx); if (q.ok) return q; }
-      if (w !== input && !/\d/.test(w)) return r;
-    }
     const all = Array.isArray(target) ? target : expand(target);
     const raw = input.trim(), u = norm(raw, lang), best0 = all[0];
     if (!u) return { ok: false, best: best0, typo: [] };

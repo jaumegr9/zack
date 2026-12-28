@@ -1,5 +1,5 @@
 /* Zack · funciona sin conexión. Al publicar cambios hay que subir VERSION. El progreso no vive aquí: nunca se toca. */
-const VERSION = 'zack-610445aa01';
+const VERSION = 'zack-3eb453cd71';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/gabarito.woff2', 'fonts/atkinson.woff2',
   'js/core.js', 'js/store.js', 'js/lesson.js', 'js/audio.js', 'js/fx.js', 'js/ui.js', 'js/player.js', 'js/stories.js', 'js/sounds.js',
   'data/s1.js', 'data/s2.js', 'data/s3.js', 'data/s4.js', 'data/s5.js', 'data/s6.js', 'data/s7.js', 'data/s8.js', 'data/s9.js', 'data/s10.js', 'data/s11.js', 'data/s12.js', 'data/verbs.js', 'data/stories.js', 'data/sounds.js', 'data/stories2.js',
