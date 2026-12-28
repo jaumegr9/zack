@@ -163,6 +163,7 @@ ${b('orden', '', '<mark>2.º</mark>', 'Orden', 'Pon el verbo en su sitio')}
 ${b('case', '', 'de<mark>m</mark>', 'Casos', 'Artículos y terminaciones')}
 ${b('conj', '', 'du geh<mark>st</mark>', 'Conjugación', 'Presente y pasados')}
 ${b('oido', '', I.spk, 'Oído', 'Entiende sin leer')}
+${Z.sounds ? `<button class="tr w" data-a="sonidos"><span class="ic" lang="de">ü ö ch</span><span><b>Sonidos</b><p>${esc(Z.sounds.sub())}</p></span></button>` : ''}
 ${b('err', 'w', er, 'Mis errores', er ? 'Lo que has fallado, hasta que salga dos veces' : 'Ahora mismo no tienes errores pendientes')}</div></div>`.replace('du geh<mark>st</mark>', '-<mark>st</mark>');
   }
   const MODES = {
@@ -233,7 +234,7 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
   const act = {
     close, tab(e) { tab = e.v; render(); },
     linea(e) { pasa(+e.v, +e.v > linea ? 1 : -1); }, todo() { todo = !todo; render(true); },
-    cuento() { const x = Z.stories.next(); if (x && Z.stories.open) Z.stories.open(x.id); }, cuentos() { Z.stories.open(); },
+    cuento() { const x = Z.stories.next(); if (x && Z.stories.open) Z.stories.open(x.id); }, cuentos() { Z.stories.open(); }, sonidos() { Z.sounds.open(); },
     zack(e, b) { const [a, t] = phrase(); b.querySelectorAll('.bub').forEach(x => x.remove()); b.classList.remove('toca'); void b.offsetWidth; b.classList.add('toca'); b.insertAdjacentHTML('beforeend', `<span class="bub"><b lang="de">${a}</b>${t}</span>`); Z.fx.toc(); Z.audio.say(a); const k = b.lastElementChild; setTimeout(() => k.remove(), 3200); },
     tapa(e, b) { const t = b.nextElementSibling, on = !t.classList.contains('tap'); t.classList.toggle('tap', on); t.querySelectorAll('td:last-child').forEach(x => x.classList.toggle('tp', on)); b.textContent = on ? 'Destápala' : 'Tápala y pruébate'; },
     say(e, b) { Z.audio.say(e.t, !!e.slow, on => b.classList.toggle('on', on)); },
@@ -278,7 +279,7 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
   function fit() { const h = vv ? vv.height : innerHeight, kb = vv && innerHeight - h > 120; D.documentElement.style.setProperty('--vh', kb ? h + 'px' : '100%'); D.body.classList.toggle('kb', !!(kb && D.activeElement && /INPUT|TEXTAREA/.test(D.activeElement.tagName))); if (kb) { scrollTo(0, 0); app.style.top = vv.offsetTop + 'px'; app.style.bottom = 'auto'; } else { app.style.top = ''; app.style.bottom = ''; } }
   if (vv) { vv.addEventListener('resize', fit); vv.addEventListener('scroll', fit); }
 
-  Z.version = '1.0';
+  Z.version = '2.0';
   Object.assign(Z, { ui: { $, esc, I, perro, rol, compu, tint, open, close, toast, render, theme, spk, cardHtml, gen, plural, pl, act, get tab() { return tab; }, set tab(t) { tab = t; } } });
 
   async function boot() {
