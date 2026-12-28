@@ -19,8 +19,6 @@
     cog: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></svg>'
   };
   const perro = Z.fx.perro;
-  /* tono de cada línea: cuatro colores que se turnan */
-  const TONOS = [240, 165, 290, 350], tono = i => TONOS[i % 4];
 
   /* pone color a la gramática: cada artículo con el género de su palabra, y el verbo marcado */
   const DET = /^(d(er|ie|as|en|em|es)|(k|m|d|s)?ein(e|en|em|er|es)?|ihr(e|en|em|er|es)?|unser(e|en|em|er|es)?|eu(er|re|ren|rem|rer)|(dies|jed|welch)(er|e|es|en|em)|im|am|zum|zur|ins|ans|vom|beim)$/;
@@ -59,11 +57,10 @@
   function theme() { const t = st.S.set.theme; D.documentElement.dataset.theme = t === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : t; }
   let linea = -1; // línea que se está mirando en la ruta
   const cur = () => st.current(), curSec = () => { const c = cur(); return !c ? Z.sections.length - 1 : c.test !== undefined ? c.test : Z.units[c.u].sec; };
-  const hue = h => D.documentElement.style.setProperty('--h', h);
   function tint() { const m = $('meta[name=theme-color]'); if (m) requestAnimationFrame(() => { const e = $('.play,.hero') || D.body; m.content = getComputedStyle(e).backgroundColor; }); }
   function render(keep) {
     const sc = $('.scroll'), y = keep && sc ? sc.scrollTop : 0;
-    D.body.classList.remove('kb'); app.className = ''; if (!keep) linea = -1; hue(tono(curSec()));
+    D.body.classList.remove('kb'); app.className = ''; if (!keep) linea = -1;
     app.innerHTML = ({ ruta: home, entrenar: train, progreso: stats, ajustes: sets }[tab])() + nav();
     const n = $('.scroll'); if (y) n.scrollTop = y;
     if (tab === 'ruta') swipe(); tint();
@@ -93,7 +90,7 @@ ${s ? `<button class="resume" data-a="resume"><span class="grow"><b>Continuar do
   }
   const cuento = x => `<button class="resume" style="background:var(--card)" data-a="cuento"><span class="grow"><b>${esc(x.t)}</b>${esc(x.sub || 'Una historia corta para tu nivel')}</span>${I.go}</button>`;
   function welcome(s) {
-    return `<div class="scroll" style="display:flex;flex-direction:column;padding-bottom:12px"><section class="hero" style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:calc(var(--st) + 26px)"><h1 style="font-size:58px">Hallo!<br>Ich bin Zack.</h1><p>Soy un teckel, el perro más largo de Alemania. Conmigo crece todo: tus frases, tus palabras y yo.</p><div class="can" data-a="zack" style="height:190px;margin-top:30px">${perro('feliz', 210).replace('class="perro', 'style="height:180px" class="perro')}</div></section>
+    return `<div class="scroll" style="display:flex;flex-direction:column;padding-bottom:12px"><section class="hero" style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:calc(var(--st) + 26px)"><h1 style="font-size:58px">Hallo!<br>Ich bin Zack.</h1><p>Soy un teckel, el perro más largo de Alemania. Conmigo crece todo: tus frases, tus palabras y yo.</p><div class="can" data-a="zack" style="height:190px;margin-top:30px">${perro('feliz', 128).replace('class="perro', 'style="height:180px" class="perro')}</div></section>
 <div style="display:grid;gap:10px;padding-top:18px;text-align:center"><p style="padding:0 6px 4px">Una prueba corta encuentra tu punto de partida, para no repetir lo que ya sabes.</p>${s ? '<button class="btn" data-a="resume">Seguir con lo que tenías a medias</button>' : ''}<button class="btn ${s ? 'alt' : ''}" data-a="level">Buscar mi nivel, 5 min</button><button class="btn alt" data-a="choose">Elegir yo dónde empiezo</button><button class="link" data-a="startat" data-v="0">Empezar por el principio</button></div></div>`;
   }
   function pasa(k, dir) { // cambia de línea sin perder el sitio
@@ -105,7 +102,7 @@ ${s ? `<button class="resume" data-a="resume"><span class="grow"><b>Continuar do
     let x = 0, y = 0; b.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, { passive: true });
     b.addEventListener('touchend', e => { const t = e.changedTouches[0], dx = t.clientX - x; if (Math.abs(dx) > 70 && Math.abs(t.clientY - y) < 50) { e.preventDefault(); pasa(linea + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); } });
   }
-  function chooseSheet() { open(`<h2>¿Dónde empiezas?</h2><p class="mute">Elige la primera estación que no domines. Las anteriores quedan abiertas.</p><div>${Z.units.map(U => `<button class="les" style="--h:${tono(U.sec)}" data-a="startat" data-v="${U.n}"><span class="n" style="background:var(--stage)">${U.n + 1}</span><span class="grow"><b>${esc(U.t)}</b><span class="mute sm">${esc(U.goal)}</span></span></button>`).join('')}</div>`); }
+  function chooseSheet() { open(`<h2>¿Dónde empiezas?</h2><p class="mute">Elige la primera estación que no domines. Las anteriores quedan abiertas.</p><div>${Z.units.map(U => `<button class="les" data-a="startat" data-v="${U.n}"><span class="n">${U.n + 1}</span><span class="grow"><b>${esc(U.t)}</b><span class="mute sm">${esc(U.goal)}</span></span></button>`).join('')}</div>`); }
   function sec(s, i, dir) {
     const c = cur(), op = st.secOpen(i), tst = st.testOf(i), n = s.units.filter(st.unitDone).length;
     const unit = u => {
@@ -113,7 +110,7 @@ ${s ? `<button class="resume" data-a="resume"><span class="grow"><b>Continuar do
       return `<button class="stn ${dn ? 'done' : un ? '' : 'lock'} ${cu ? 'cur' : ''}" data-a="unit" data-v="${u}"><span class="dot">${dn ? I.ok : ''}</span><span class="tx"><b>${esc(U.t)}</b><span>${esc(U.goal)}${h && !dn ? `. Llevas ${h} de 5` : ''}</span></span></button>`;
     };
     const td = tst && tst.ok, tc = c && c.test === i, ts = st.secDone(i);
-    return `<section class="sec" style="--h:${tono(i)};--dir:${dir || 0}"><button class="sech" data-a="sec" data-v="${i}"><span class="grow"><h2>${esc(s.t)}</h2><p>${esc(s.d)}</p></span><span class="d">${n} de ${s.units.length}</span></button>
+    return `<section class="sec" style="--dir:${dir || 0}"><button class="sech" data-a="sec" data-v="${i}"><span class="grow"><h2>${esc(s.t)}</h2><p>${esc(s.d)}</p></span><span class="d">${n} de ${s.units.length}</span></button>
 <div class="map">${s.units.map(unit).join('')}<button class="stn test ${td ? 'done' : ts || op ? '' : 'lock'} ${tc ? 'cur' : ''}" data-a="test" data-v="${i}"><span class="dot">${td ? I.ok : ''}</span><span class="tx"><b>Control ${s.line}</b><span>${td ? (tst.skip ? 'Superado con una prueba posterior' : 'Superado: ' + tst.p + ' %') : '15 preguntas, 5 minutos como máximo'}</span></span></button></div></section>`;
   }
   function unitSheet(u) {
@@ -182,8 +179,8 @@ ${b('err', 'w', er, 'Mis errores', er ? 'Lo que has fallado, hasta que salga dos
     const seg = (n, col) => `<span style="width:${n / tot * 100}%;background:${col}"></span>`;
     const dificil = Object.keys(S.srs).filter(i => Z.items[i] && Z.items[i].k === 'w' && S.srs[i][4] > 1).sort((p, q) => S.srs[q][4] - S.srs[p][4]).slice(0, 5);
     return `<div class="scroll"><section class="hero" style="padding-bottom:24px"><div style="height:calc(var(--st) + 22px)"></div><p style="font:700 17px var(--disp)">Ya has trabajado</p><h1 style="font-size:64px;margin:2px 0 4px">${seen}</h1><p style="font-size:19px">${seen === 1 ? 'palabra' : 'palabras'}${fr ? ` y ${pl(fr, 'frase', 'frases')}` : ''}. ${c ? `${c === 1 ? 'Una ya está asentada' : c + ' ya están asentadas'}.` : 'Las primeras se asientan en unas semanas de repasos.'}</p></section>
-<div class="pan"><h3>Ahora ya puedes</h3>${lista.length ? `<ul class="wl">${lista.map(u => { const x = Z.items[u.sents[0]]; return `<li style="--h:${tono(u.sec)}">${spk(Z.show(x.de))}<span class="grow"><b>${esc(u.goal)}</b><span class="mute sm" lang="de">${esc(Z.show(x.de))}</span></span></li>`; }).join('')}</ul>${hechas.length > 5 ? `<button class="btn alt" data-a="todo">${todo ? 'Ver menos' : 'Ver las ' + hechas.length}</button>` : ''}` : `<p class="mute">Cuando termines una estación, aquí verás lo que ya sabes hacer en alemán.${salt ? ` De momento te has saltado ${pl(salt, 'estación', 'estaciones')} que ya dominabas.` : ''}</p>`}</div>
-<div class="pan"><h3>Tus palabras</h3><div class="meter">${seg(c, 'var(--ok)')}${seg(b, 'var(--strong)')}${seg(a, 'var(--stage)')}</div><div class="leg"><span><i style="background:var(--stage)"></i>${a} nuevas</span><span><i style="background:var(--strong)"></i>${b} en marcha</span><span><i style="background:var(--ok)"></i>${c} asentadas</span></div><p class="mute sm" style="margin-top:8px">El curso tiene ${tot}.</p></div>
+<div class="pan"><h3>Lo que ya sabes</h3>${lista.length ? `<ul class="wl">${lista.map(u => { const x = Z.items[u.sents[0]]; return `<li>${spk(Z.show(x.de))}<span class="grow"><b>${esc(u.goal)}</b><span class="mute sm" lang="de">${esc(Z.show(x.de))}</span></span></li>`; }).join('')}</ul>${hechas.length > 5 ? `<button class="btn alt" data-a="todo">${todo ? 'Ver menos' : 'Ver las ' + hechas.length}</button>` : ''}` : `<p class="mute">Cuando termines una estación, aquí verás lo que ya sabes hacer en alemán.${salt ? ` De momento te has saltado ${pl(salt, 'estación', 'estaciones')} que ya dominabas.` : ''}</p>`}</div>
+<div class="pan"><h3>Tus palabras</h3><div class="meter">${seg(c, 'var(--acc)')}${seg(b, 'var(--strong)')}${seg(a, 'var(--mute)')}</div><div class="leg"><span><i style="background:var(--mute)"></i>${a} nuevas</span><span><i style="background:var(--strong)"></i>${b} en marcha</span><span><i style="background:var(--acc)"></i>${c} asentadas</span></div><p class="mute sm" style="margin-top:8px">El curso tiene ${tot}.</p></div>
 ${dificil.length ? `<div class="pan"><h3>Las que más se te resisten</h3><ul class="wl">${dificil.map(i => { const x = Z.items[i]; return `<li>${spk(x.de)}<span class="grow"><b>${gen(x)}</b><span class="mute sm">${esc(x.es.split('/')[0])}</span></span></li>`; }).join('')}</ul></div>` : ''}
 <div class="pan"><div class="row" style="margin-bottom:12px;justify-content:space-between"><h3 style="margin:0;text-transform:capitalize">${mes}</h3><span class="row d" style="gap:5px;font-size:17px"><span style="width:22px">${I.fire}</span>${pl(st.streakNow(), 'día seguido', 'días seguidos')}</span></div><div class="cal">${[...'LMXJVSD'].map(x => `<span class="h">${x}</span>`).join('')}${'<span></span>'.repeat(f)}${[...Array(nd)].map((_, i) => { const k = Z.dayStr(new Date(y, m, i + 1, 12)); return `<span class="${S.days[k] && S.days[k].n ? 'y' : ''} ${k === Z.today() ? 't' : ''}">${i + 1}</span>`; }).join('')}</div></div>
 <div class="pan nums"><div><b>${ok + w ? Math.round(ok / (ok + w) * 100) + ' %' : '–'}</b><span>de aciertos</span></div><div><b>${secs < 3600 ? Math.round(secs / 60) + ' min' : (secs / 3600).toFixed(1).replace('.', ',') + ' h'}</b><span>de estudio</span></div><div><b>${S.best}</b><span>mejor racha</span></div></div></div>`;
@@ -282,7 +279,7 @@ ${vs.length ? `<label class="set"><span class="grow">Voz</span><select class="pi
   if (vv) { vv.addEventListener('resize', fit); vv.addEventListener('scroll', fit); }
 
   Z.version = '1.0';
-  Object.assign(Z, { ui: { $, esc, I, perro, rol, compu, tono, tint, hue, open, close, toast, render, theme, spk, cardHtml, gen, plural, pl, act, get tab() { return tab; }, set tab(t) { tab = t; } } });
+  Object.assign(Z, { ui: { $, esc, I, perro, rol, compu, tint, open, close, toast, render, theme, spk, cardHtml, gen, plural, pl, act, get tab() { return tab; }, set tab(t) { tab = t; } } });
 
   async function boot() {
     Z.ready(); await st.load(); Z.S = st.S; theme();

@@ -5,16 +5,16 @@
 
   /* Zack, el teckel. m = humor, L = largo del cuerpo */
   function perro(m, L, parte) {
-    L = L == null ? 70 : L; const X = 34 + L, C = 'var(--pelo)', O = 'var(--oreja)', T = 'var(--fuego)', N = '#2a1410';
-    const ojo = m === 'guau' ? `<path d="M${X + 11} -35q5-7 10 0" fill="none" stroke="${N}" stroke-width="3.400" stroke-linecap="round"/>`
-      : `<g class="ojo"><ellipse cx="${X + 16}" cy="${m === 'piensa' ? -38 : -36}" rx="4.200" ry="5" fill="${N}"/><circle cx="${X + 17.6}" cy="${m === 'piensa' ? -40 : -38}" r="1.500" fill="#fff"/></g>`;
+    L = L == null ? 70 : L; const X = 34 + L, C = 'var(--pelo)', O = 'var(--oreja)', T = 'var(--fuego)', N = 'var(--nariz)';
+    const ojo = m === 'guau' ? `<path d="M${X + 11} -35q5-7 10 0" fill="none" stroke="var(--guino)" stroke-width="3.400" stroke-linecap="round"/>`
+      : `<g class="ojo"><ellipse cx="${X + 16}" cy="-36" rx="5.200" ry="6" fill="#fff"/><circle cx="${X + 17.5}" cy="${m === 'piensa' ? -38.5 : m === 'uy' ? -34 : -36}" r="3.200" fill="#0b0b0c"/></g>`;
     const ceja = m === 'uy' ? `<path d="M${X + 9} -46l9-4" stroke="${O}" stroke-width="3" stroke-linecap="round"/>` : `<ellipse cx="${X + 16}" cy="-46" rx="4.500" ry="2.600" fill="${T}"/>`;
     const boca = { uy: `<path d="M${X + 31} -14q7-4 13 1" fill="none" stroke="${N}" stroke-width="2.800" stroke-linecap="round"/>`, piensa: `<path d="M${X + 32} -15h11" stroke="${N}" stroke-width="2.800" stroke-linecap="round"/>` }[m]
-      || `<path d="M${X + 33} -13c1 13 13 13 12 0z" fill="#e8556f"/><path d="M${X + 27} -17q9 7 24 1" fill="none" stroke="${N}" stroke-width="2.800" stroke-linecap="round"/>`;
+      || `<path d="M${X + 33} -13c1 13 13 13 12 0z" fill="var(--acc)"/><path d="M${X + 27} -17q9 7 24 1" fill="none" stroke="${N}" stroke-width="2.800" stroke-linecap="round"/>`;
     const pata = (x, k) => `<path d="M${x} 14v18" stroke="${k % 2 ? C : O}" stroke-width="13" stroke-linecap="round"/><path d="M${x} 35h6" stroke="${T}" stroke-width="10" stroke-linecap="round"/>`;
     const ang = m === 'piensa' ? -9 : m === 'uy' ? 7 : 0;
     const tras = `<path class="cola" d="M18 -2C4 -6 0 -20 4 -34" fill="none" stroke="${C}" stroke-width="8" stroke-linecap="round"/>${pata(33, 2)}`;
-    const cabeza = `<path d="M${X - 6} 14q14 0 18-16" fill="none" stroke="${T}" stroke-width="9" stroke-linecap="round"/><g transform="rotate(${ang} ${X} -10)"><path d="M${X} 0L${X + 8} -30" stroke="${C}" stroke-width="27" stroke-linecap="round"/><path d="M${X - 9} -5q12 8 24 -1" fill="none" stroke="#2f6bff" stroke-width="7" stroke-linecap="round"/>
+    const cabeza = `<path d="M${X - 6} 14q14 0 18-16" fill="none" stroke="${T}" stroke-width="9" stroke-linecap="round"/><g transform="rotate(${ang} ${X} -10)"><path d="M${X} 0L${X + 8} -30" stroke="${C}" stroke-width="27" stroke-linecap="round"/><path d="M${X - 9} -5q12 8 24 -1" fill="none" stroke="var(--acc)" stroke-width="7" stroke-linecap="round"/>
 <path d="M${X + 6} -57C${X + 22} -57 ${X + 27} -46 ${X + 34} -40L${X + 52} -33C${X + 62} -29 ${X + 60} -14 ${X + 48} -14H${X + 14}C${X - 14} -14 ${X - 16} -57 ${X + 6} -57Z" fill="${C}"/><path d="M${X + 24} -14C${X + 30} -25 ${X + 46} -27 ${X + 59} -23C${X + 59} -17 ${X + 54} -14 ${X + 48} -14Z" fill="${T}"/>
 ${boca}<ellipse cx="${X + 56}" cy="-32" rx="6.500" ry="5.200" fill="${N}"/><ellipse cx="${X + 54.5}" cy="-34" rx="1.800" ry="1.100" fill="#fff" opacity=".7"/>${ojo}${ceja}<path class="oreja" d="M${X + 2} -54C${X - 16} -56 ${X - 22} -30 ${X - 18} -14C${X - 15} -2 ${X + 2} -4 ${X + 5} -18C${X + 8} -32 ${X + 12} -50 ${X + 2} -54Z" fill="${O}"/></g>`;
     const box = parte === 'tras' ? [-6, 46] : parte === 'cara' ? [X - 28, 94] : [-6, X + 72];
@@ -22,7 +22,7 @@ ${boca}<ellipse cx="${X + 56}" cy="-32" rx="6.500" ry="5.200" fill="${N}"/><elli
     return `<svg class="perro ${m}" viewBox="${box[0]} -76 ${box[1]} 118" aria-hidden="true">${parte === 'cara' ? `${pata(X - 8, 4)}<path d="M${X - 28} 4H${X}" stroke="${C}" stroke-width="34"/><circle cx="${X}" cy="4" r="17" fill="${C}"/>${pata(X - 20, 3)}${cabeza}`
       : parte === 'tras' ? `${tras}<path d="M20 4H40" stroke="${C}" stroke-width="34"/><circle cx="20" cy="4" r="17" fill="${C}"/>${pata(22, 1)}` : `${tras}${pata(X - 8, 4)}${lomo}${pata(22, 1)}${pata(X - 20, 3)}${cabeza}`}</svg>`;
   }
-  const RAYO = '<svg viewBox="0 0 22 26" fill="#ffc93c"><path d="M13 0L1 15h8l-2 11L21 9h-9z"/></svg>';
+  const RAYO = '<svg viewBox="0 0 22 26" fill="var(--acc)"><path d="M13 0L1 15h8l-2 11L21 9h-9z"/></svg>';
 
   /* mueve elementos desde donde estaban hasta donde están ahora */
   const rects = els => new Map([...els].map(e => [e, e.getBoundingClientRect()]));

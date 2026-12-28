@@ -4,7 +4,7 @@
   const Z = G.Z, st = Z.store, U = Z.ui, $ = U.$, esc = U.esc, I = U.I, app = $('#app');
   const it = id => Z.items[id];
   let s = null, x = null, state = 0, t0 = 0, sel = null, picked = [], tick = 0, tries = 0;
-  const F = Z.fx, secOf = () => { const u = s.u !== undefined && s.type === 'lesson' ? s.u : s.type === 'test' ? -1 : (it((s.q.find(e => e.id && it(e.id)) || {}).id) || {}).u; const c = st.current(); return s.type === 'test' ? s.s : s.type === 'lesson' ? Z.units[u].sec : c ? (c.test !== undefined ? c.test : Z.units[c.u].sec) : 0; };
+  const F = Z.fx;
   const humor = m => { const c = $('.bar .cara'); if (c) c.outerHTML = F.perro(m, 0, 'cara').replace('class="perro', 'class="cara perro'); };
   const LIM = { 2: 180, 5: 300 };
   const isTest = () => s.type === 'test' || s.type === 'level';
@@ -35,7 +35,7 @@
     if (!x) return finish();
     persist(); state = 0; sel = null; picked = []; tries = 0; t0 = Date.now(); hid = 0; hidAt = 0;
     const p = s.i / s.q.length * 100, first = !$('.ph');
-    if (first || !$('.ex')) { app.className = 'play'; U.hue(U.tono(secOf())); app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar" aria-label="Zack crece según avanzas">${F.perro('feliz', 0, 'tras').replace('class="perro', 'class="tras perro')}<i></i>${F.perro('feliz', 0, 'cara').replace('class="perro', 'class="cara perro')}</div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`; U.tint(); }
+    if (first || !$('.ex')) { app.className = 'play'; app.innerHTML = `<div class="ph"><button class="x" data-a="quit" aria-label="Salir">${I.x}</button><div class="bar" role="progressbar" aria-label="Zack crece según avanzas">${F.perro('feliz', 0, 'tras').replace('class="perro', 'class="tras perro')}<i></i>${F.perro('feliz', 0, 'cara').replace('class="perro', 'class="cara perro')}</div><span class="cnt"></span></div><div class="ex"></div><div class="foot"></div>`; U.tint(); }
     app.classList.remove('r-ok', 'r-ko'); humor('feliz');
     const fb = $('.fb'); if (fb) fb.outerHTML = '<div class="foot"></div>';
     $('.bar').style.setProperty('--p', (s.lv ? Math.min(1, s.i / 18) : p / 100).toFixed(3));
@@ -48,7 +48,7 @@
   function foot() {
     const f = $('.foot'); if (!f) return;
     if (x.k === 'new' || x.k === 'card') f.innerHTML = `<button class="btn" data-a="next">${x.k === 'card' ? 'Entendido' : 'Seguir'}</button>`;
-    else if (x.k === 'pairs') f.innerHTML = '';
+    else if (x.k === 'pairs' || x.k === 'art') f.innerHTML = '';
     else if (x.k === 'dlg' && !x.o) f.innerHTML = '<button class="btn" data-a="next">Seguir</button>';
     else if (['art', 'mc', 'gap', 'gapw', 'dlg', 'q', 'conj', 'case', 'lis'].includes(x.k) && x.o) f.innerHTML = x.k === 'lis' ? noHear() : '';
     else f.innerHTML = `<button class="btn" id="chk" data-a="check" disabled>Comprobar</button>` + (x.k === 'lis' ? noHear() : '<button class="link" style="width:100%" data-a="dunno">No lo sé</button>');
@@ -267,7 +267,7 @@
     const seen = new Set(), ms = f.miss.filter(m => m.sol && !seen.has(m.sol) && seen.add(m.sol)).slice(0, 8);
     const nw = [...new Set(f.q.filter(e => e.k === 'new').map(e => e.id))], done1 = f.type === 'lesson' && st.unitDone(f.u);
     app.className = 'play'; app.innerHTML = `<div class="end"><section class="hero">${done1 ? '' : ''}<h1>${head}</h1>${sub ? `<p>${sub}</p>` : ''}<div class="can">${F.perro(mood, 120 + Math.round((ans ? f.ok / ans : 1) * 110))}</div></section><div class="lista">
-${done1 ? `<div><h3>Ahora ya puedes</h3><p style="font-size:18px">${esc(Z.units[f.u].goal)}.</p></div>` : ''}
+${done1 ? `<div><h3>Lo que ya sabes</h3><p style="font-size:18px">${esc(Z.units[f.u].goal)}.</p></div>` : ''}
 ${ms.length ? `<div class="miss"><h3>Míralo otra vez</h3><ul>${ms.map(m => `<li><span class="grow"><b>${m.sol}</b><span class="mute">${esc(m.es || '')}</span>${m.why ? `<p class="sm" style="margin-top:4px">${m.why}</p>` : ''}</span></li>`).join('')}</ul></div>` : ''}
 ${nw.length ? `<div><h3>Te llevas ${U.pl(nw.length, 'palabra', 'palabras')}</h3><ul class="wl">${nw.map(i => `<li>${U.spk(it(i).de)}<span class="grow"><b>${U.gen(it(i))}</b><span class="mute">${esc(shortEs(it(i)))}</span></span></li>`).join('')}</ul></div>` : ''}
 <div class="dato" style="flex-wrap:wrap"><span><b>${ans ? Math.round(f.ok / ans * 100) : 100} %</b> de aciertos</span><span><b>${mmss(secs)}</b> min</span><span><b>+<span id="xp">${f.xp}</span></b> XP${r.goal ? ', objetivo hecho' : ''}</span></div>${r.up ? `<div class="row d" style="font-size:19px"><span style="width:30px">${I.fire.replace('<svg', '<svg width="30"')}</span>${S.streak === 1 ? 'Primer día seguido' : S.streak + ' días seguidos'}</div>` : ''}</div></div>
@@ -278,7 +278,7 @@ ${nw.length ? `<div><h3>Te llevas ${U.pl(nw.length, 'palabra', 'palabras')}</h3>
   }
   function levelEnd(f, secs) {
     const u = Math.min(f.lv.lo + 1, Z.units.length - 1), U1 = Z.units[u], S = st.S; st.startAt(u); st.addSession(f.xp, secs, f.ok, f.bad); st.save(); Z.ses.save(null);
-    app.className = 'play'; U.hue(U.tono(U1.sec)); app.innerHTML = `<div class="end"><section class="hero"><h1>${u ? 'Empiezas en «' + esc(U1.t) + '»' : 'Empezamos por el principio'}</h1><p>${u ? `Línea ${Z.sections[U1.sec].line}, estación ${u + 1} de ${Z.units.length}. Te saltas ${U.pl(u, 'estación', 'estaciones')}, pero siguen abiertas por si quieres hacerlas.` : 'Irá rápido: lo que ya te suena te costará muy poco.'}</p><div class="can">${F.perro('guau', 90 + u * 5)}</div></section><div class="lista">
+    app.className = 'play'; app.innerHTML = `<div class="end"><section class="hero"><h1>${u ? 'Empiezas en «' + esc(U1.t) + '»' : 'Empezamos por el principio'}</h1><p>${u ? `Línea ${Z.sections[U1.sec].line}, estación ${u + 1} de ${Z.units.length}. Te saltas ${U.pl(u, 'estación', 'estaciones')}, pero siguen abiertas por si quieres hacerlas.` : 'Irá rápido: lo que ya te suena te costará muy poco.'}</p><div class="can">${F.perro('guau', 90 + u * 5)}</div></section><div class="lista">
 <div class="dato"><span><b>${f.ok} de ${f.ok + f.bad}</b> aciertos</span><span><b>${mmss(secs)}</b> min</span></div>
 ${u ? '<p>Las palabras de lo que te saltas irán saliendo en los repasos, unas pocas cada día. Así aparece lo que falte, sobre todo artículos y terminaciones.</p>' : ''}</div></div>
 <div class="foot" style="display:grid;gap:9px"><button class="btn" data-a="home">Ver mi ruta</button>${u ? `<button class="btn alt" data-a="startat" data-v="${u - 1}">Mejor una estación antes</button>` : ''}</div>`;
