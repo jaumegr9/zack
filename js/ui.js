@@ -53,8 +53,8 @@
   /* ---------- ruta ---------- */
   const X = [48, 48, 104, 104, 48, 48];
   function top() {
-    const d = st.S.days[Z.today()], x = d ? d.x : 0, g = st.S.set.goal, p = Math.min(100, x / g * 100), r = st.streakNow();
-    return `<div class="top"><span class="chip" aria-label="Racha: ${pl(r, 'día', 'días')}" ${st.doneToday() ? '' : 'style="opacity:.6"'}>${I.fire}${r}</span><div class="goal ${p >= 100 ? 'full' : p > 40 ? 'half' : ''}"><i style="width:${p}%"></i><b>${p >= 100 ? '¡Objetivo cumplido! ' + x + ' XP' : x + ' de ' + g + ' XP hoy'}</b></div></div>`;
+    const d = st.S.days[Z.today()], x = d ? d.x : 0, g = st.S.set.goal, p = Math.min(100, x / g * 100), r = st.streakNow(), gt = p >= 100 ? '¡Objetivo cumplido! ' + x + ' XP' : x + ' de ' + g + ' XP hoy';
+    return `<div class="top"><span class="chip" aria-label="Racha: ${pl(r, 'día', 'días')}" ${st.doneToday() ? '' : 'style="opacity:.6"'}>${I.fire}${r}</span><div class="goal"><i style="width:${p}%"></i><b>${gt}</b><b class="over" aria-hidden="true" style="clip-path:inset(0 ${100 - p}% 0 0)">${gt}</b></div></div>`;
   }
   function phrase() {
     const S = st.S, due = st.due().length, r = st.streakNow(), c = st.current(), h = new Date().getHours();

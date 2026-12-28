@@ -262,6 +262,6 @@ ${u ? '<p class="pan" style="margin:0;text-align:left">Las palabras de lo que te
     void S; s = null; Z.playing = false; Z.lastEnd = { type: 'level', secs, u, n0: f.ok + f.bad }; Z.audio.win(); confetti();
   }
   const U_BREZO = () => U.brezo('guau'), U_pl = n => U.pl(n, 'estación', 'estaciones');
-  function confetti() { const d = document.createElement('div'); d.className = 'confe'; const c = ['#ffcf1f', '#2464e8', '#d92d63', '#0d8a55', '#ff6b1a', '#7b4fd6']; d.innerHTML = [...Array(46)].map(() => `<i style="left:${Math.random() * 100}%;background:${U_(c)};--r:${Math.random() * 900 - 450}deg;animation-delay:${Math.random() * .7}s"></i>`).join(''); document.body.append(d); setTimeout(() => d.remove(), 3400); }
+  function confetti() { const d = document.createElement('div'); d.className = 'confe'; const c = ['#ffcf1f', '#2464e8', '#d92d63', '#0d8a55', '#ff6b1a', '#7b4fd6']; d.innerHTML = [...Array(46)].map(() => `<i style="left:${Math.random() * 100}%;background:${U_(c)};--r:${Math.random() * 900 - 450}deg;animation-delay:${Math.random() * .7}s"></i>`).join(''); document.body.append(d); const bye = () => { d.remove(); removeEventListener('click', bye, true); }; addEventListener('click', bye, true); setTimeout(bye, 3400); }
   Z.dbg = () => ({ s, x, state }); // para las pruebas automáticas
 })(window);
