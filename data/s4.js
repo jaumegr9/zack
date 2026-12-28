@@ -28,14 +28,14 @@ können||poder / saber (hacer algo)|Wir können gut tanzen.|Sabemos bailar bien.
 das Hobby|Hobbys|el hobby / la afición / el pasatiempo|Mein Hobby ist Musik.|Mi {hobby/afición/pasatiempo} es la música.
 singen||cantar|Anna und Marie singen gern.|A Anna y [a] Marie les gusta cantar.
 die Gitarre|Gitarren|la guitarra|Lukas spielt Gitarre.|Lukas toca la guitarra.
-leider||por desgracia / desgraciadamente / lamentablemente|Leider habe ich keine Zeit.|{Por desgracia/Desgraciadamente/Lamentablemente} no tengo tiempo. // Lo siento, no tengo tiempo.
+das Videospiel|Videospiele|el videojuego|Das Videospiel ist neu.|El videojuego es nuevo.
 das Lied|Lieder|la canción|Das Lied ist sehr schön.|La canción es muy bonita.
 malen||pintar / dibujar|Die Kinder malen gern.|A los niños les gusta {pintar/dibujar}.
 der Film|Filme|la película|Der Film ist zu lang.|La película es demasiado larga.
 das Klavier|Klaviere|el piano|Kannst du Klavier spielen?|¿Sabes tocar el piano? // ¿Puedes tocar el piano?
 müssen||tener que / deber|Wir müssen jetzt gehen.|{Tenemos que/Debemos} irnos ahora. // Ahora {tenemos que/debemos} irnos. // {Tenemos que/Debemos} ir ahora. // Ahora nos tenemos que ir. // Nos tenemos que ir ahora. // Ahora tenemos que ir.
 üben||practicar / ensayar|Wir üben das Lied.|{Practicamos/Ensayamos} la canción.
-das Foto|Fotos|la foto|Das Foto ist schön.|La foto es bonita.
+das Instrument|Instrumente|el instrumento|Spielst du ein Instrument?|¿Tocas [tú] {un/algún} instrumento?
 fotografieren||fotografiar / hacer fotos / sacar fotos|Mein Vater fotografiert gern.|A mi padre le gusta {hacer fotos/fotografiar/sacar fotos}.
 das Spiel|Spiele|el juego / el partido|Das Spiel ist am Samstag.|El {partido/juego} es el sábado.
 gewinnen||ganar (un juego) / ganar|Wir gewinnen immer!|¡Siempre ganamos!
@@ -44,7 +44,7 @@ die Mannschaft|Mannschaften|el equipo|Meine Mannschaft spielt heute.|Mi equipo j
 der Ball|Bälle|la pelota / el balón|Wo ist der Ball?|¿Dónde está {la pelota/el balón}?
 schlecht||mal / malo / mala|Ich singe sehr schlecht.|Canto muy mal.
 der Verein|Vereine|el club / la asociación|Mein Verein ist klein.|Mi {club/asociación} es {pequeño/pequeña}.
-wandern||hacer senderismo / caminar por la montaña / ir de excursión|Im Sommer wandern wir oft.|En verano {hacemos senderismo a menudo/hacemos a menudo senderismo/hacemos mucho senderismo}. // En verano muchas veces hacemos senderismo.
+wandern||hacer senderismo / caminar por la montaña / ir de excursión|Meine Eltern wandern gern.|A mis padres les gusta {hacer senderismo/caminar por la montaña/ir de excursión/andar por la montaña}.
 klettern||escalar / trepar|Marie kann gut klettern.|Marie {sabe escalar/escala/trepa/puede escalar} bien.
 laut||alto (volumen) / ruidoso / ruidosa / fuerte / en voz alta|Die Musik ist zu laut.|La música está {demasiado/muy} {alta/fuerte}.
 leise||bajo (volumen) / en voz baja / silencioso / silenciosa|Die Musik ist sehr leise.|La música está muy {baja/floja}.
@@ -114,10 +114,10 @@ der Plan|Pläne|el plan / el plano|Der Plan ist gut.|El plan es bueno. // El pla
 das Kino|Kinos|el cine|Das Kino ist teuer.|El cine es caro.
 feiern||celebrar / hacer una fiesta|Am Samstag feiern wir.|El sábado {lo celebramos/hacemos una fiesta/celebramos/estamos de fiesta}.
 bald||pronto / dentro de poco|Bald haben wir Zeit.|Pronto {tenemos/tendremos} tiempo.
-die Idee|Ideen|la idea|Die Idee ist sehr gut.|La idea es muy buena.
-die Party|Partys|la fiesta|Die Party ist am Freitag.|La fiesta es el viernes.
+der Spaziergang|Spaziergänge|el paseo|Wir machen einen Spaziergang.|{Damos/Hacemos} un paseo.
+der Zoo|Zoos|el zoo / el zoológico|Der Zoo ist heute offen.|El zoo está abierto hoy. // Hoy el zoo está abierto. // Hoy está abierto el zoo.
 das Konzert|Konzerte|el concierto|Das Konzert ist heute.|El concierto es hoy. // Hoy es el concierto.
-bleiben||quedarse / permanecer|Wir bleiben heute zu Hause.|Hoy nos quedamos en casa.
+der Besuch|Besuche|la visita|Heute haben wir Besuch.|Hoy tenemos {visita/visitas/invitados}.
 die Karte|Karten|la entrada (de cine, concierto…) / la entrada / la tarjeta|Die Karte kostet zehn Euro.|La entrada cuesta diez euros.
 dürfen||tener permiso / poder (permiso)|Dürfen wir bleiben?|¿Podemos quedarnos? // ¿Nos podemos quedar?
 rauchen||fumar|Meine Eltern rauchen nicht.|Mis padres no fuman.
@@ -135,16 +135,16 @@ die Freizeit|-|el tiempo libre|Was machst du in der Freizeit?|¿Qué haces en tu
 später||más tarde / después / luego|Ich komme später.|{Vengo/Voy/Iré} {más tarde/luego/después}. // {Luego/Más tarde/Después} {vengo/voy/iré}.
 das Geschenk|Geschenke|el regalo|Das Geschenk ist für dich.|El regalo es para ti.`,
 sents: `
-Was willst du heute machen?|¿Qué quieres hacer hoy?
-Ich will ins Kino gehen.|Quiero ir al cine.
-Wollen wir ein Picknick machen?|¿Hacemos un picnic? // ¿Quieres que hagamos un picnic? // ¿Queremos hacer un picnic? // ¿Vamos a hacer un picnic?|Así se propone un plan: «Wollen wir…?».
-Marie will zu Hause bleiben.|Marie {quiere quedarse/se quiere quedar} en casa.
-Darf ich dich etwas fragen?|¿Puedo preguntarte algo? // ¿Te puedo preguntar algo? // ¿Puedo hacerte una pregunta?
-Hier darfst du nicht rauchen.|Aquí no puedes fumar. // Aquí no se puede fumar.
+Was {willst/möchtest} du heute machen?|¿Qué quieres hacer hoy?
+Ich {will/möchte} ins Kino gehen.|Quiero ir al cine.
+Wollen wir ein Picknick machen? // Machen wir ein Picknick?|¿Hacemos un picnic? // ¿Quieres que hagamos un picnic? // ¿Queremos hacer un picnic? // ¿Vamos a hacer un picnic?|Así se propone un plan: «Wollen wir…?».
+Marie {will/möchte} zu Hause bleiben.|Marie {quiere quedarse/se quiere quedar} en casa.
+{Darf/Kann} ich dich etwas fragen?|¿Puedo preguntarte algo? // ¿Te puedo preguntar algo? // ¿Puedo hacerte una pregunta?
+Hier {darfst/kannst} du nicht rauchen.|Aquí no puedes fumar. // Aquí no se puede fumar.
 Du sollst mehr Wasser trinken.|{Deberías/Debes/Tienes que} beber más agua.
-Dürft ihr heute lange bleiben?|¿Podéis quedaros mucho [tiempo] hoy? // ¿Os podéis quedar mucho [tiempo] hoy? // ¿Hoy {podéis quedaros/os podéis quedar} {mucho tiempo/hasta tarde}? // ¿Podéis quedaros hasta tarde hoy?
+{Dürft/Könnt} ihr heute lange bleiben?|¿Podéis quedaros mucho [tiempo] hoy? // ¿Os podéis quedar mucho [tiempo] hoy? // ¿Hoy {podéis quedaros/os podéis quedar} {mucho tiempo/hasta tarde}? // ¿Podéis quedaros hasta tarde hoy?
 Im Sommer wollen wir oft grillen.|En verano queremos hacer barbacoas a menudo. // En verano queremos hacer {barbacoa a menudo/muchas barbacoas/barbacoas muchas veces/a menudo barbacoas}.
-Paul soll die Karten kaufen.|Paul {tiene que/debe/debería} comprar las entradas.|sollen: alguien le ha encargado que lo haga.
+Paul {soll/muss} die Karten kaufen.|Paul {tiene que/debe/debería} comprar las entradas.|sollen: alguien le ha encargado que lo haga.
 Ich muss ein Geschenk kaufen.|{Tengo que/Debo} comprar un regalo.
 Der Ausflug ist eine gute Idee.|La excursión es una buena idea.`,
 drills: `
@@ -152,7 +152,7 @@ Ich ___ nach Hause gehen. (wollen)|will|wolle/willt|Quiero irme a casa.|En singu
 ___ du ins Kino gehen? (wollen)|Willst|Wollst/Will|¿Quieres ir al cine?|Con «du»: du willst.
 Paul ___ feiern. (wollen)|will|willt/wollt|Paul quiere celebrarlo.|er will es igual que ich will, sin -t.
 ___ wir grillen?|Wollen|Will/Müssen|¿Hacemos una barbacoa?|Para proponer un plan: «Wollen wir…?».
-Ich ___ einen Kaffee, bitte.|möchte|will/kann|Quisiera un café, por favor.|Para pedir con educación, möchten en lugar de wollen.
+Ich ___ eine Pizza, bitte.|möchte|will/kann|Quisiera una pizza, por favor.|Para pedir con educación, möchten en lugar de wollen.
 ___ ich hier warten? (dürfen)|Darf|Dürf/Darfst|¿Puedo esperar aquí?|dürfen cambia en singular: ich darf.
 Hier ___ du nicht rauchen.|darfst|musst/sollst|Aquí tienes prohibido fumar.|Prohibición: «nicht dürfen». «Du musst nicht» sería «no hace falta».
 Du ___ nicht kommen.|musst|darfst/kannst|No hace falta que vengas.|«nicht müssen» es que no hay obligación.
@@ -201,15 +201,15 @@ halb||medio / media / y media (hora anterior)|Es ist halb zwei.|Es la una y medi
 um||a las (hora) / a la|Ich komme um acht Uhr.|{Vengo/Voy/Llego/Iré/Vendré} a las ocho.
 das Viertel|Viertel|el cuarto (de hora) / el cuarto|Es ist Viertel nach drei.|Son las tres y cuarto.
 die Stunde|Stunden|la hora (60 minutos)|Eine Stunde ist zu kurz.|Una hora es {demasiado/muy} poco. // Una hora es demasiado corta.
-die Minute|Minuten|el minuto|Warte eine Minute, bitte!|¡Espera un minuto, por favor!
+die Minute|Minuten|el minuto|Eine Stunde hat sechzig Minuten.|Una hora tiene sesenta minutos.
 beginnen||empezar / comenzar|Wann beginnt der Film?|¿Cuándo empieza la película? // ¿A qué hora empieza la película?
-am Morgen||por la mañana / de la mañana|Am Morgen trinke ich Kaffee.|Por la mañana {bebo/tomo} café. // Por las mañanas {bebo/tomo} café.
+gerade||ahora mismo / en este momento / justo ahora|Ich dusche gerade.|{Me estoy duchando/Estoy duchándome/Me ducho} [ahora mismo/ahora/en este momento/justo ahora]. // {Ahora mismo/Ahora/En este momento/Justo ahora} {me estoy duchando/estoy duchándome/me ducho}.
 der Mittag|Mittage|el mediodía|Am Mittag essen wir Suppe.|{Al/A} mediodía {comemos/tomamos} sopa.
-der Abend|Abende|la noche (antes de dormir) / la tarde-noche|Der Abend ist lang.|La {noche/tarde} es larga.
+die Sekunde|Sekunden|el segundo|Das dauert zehn Sekunden.|{Eso/Esto} {dura/tarda} diez segundos. // Son diez segundos.
 dauern||durar / tardar|Wie lange dauert das Spiel?|¿Cuánto dura el {partido/juego}? // ¿Cuánto tiempo dura el {partido/juego}?
-der Nachmittag|Nachmittage|la tarde|Am Nachmittag lerne ich.|Por la tarde {estudio/aprendo}. // Por las tardes {estudio/aprendo}.
+die Mitternacht|-|la medianoche|Es ist schon Mitternacht!|¡Ya es medianoche! // ¡Ya son las doce de la noche!
 der Vormittag|Vormittage|la mañana (de 9 a 12) / la media mañana|Am Vormittag habe ich Schule.|Por la mañana tengo {clase/colegio/instituto}. // Por las mañanas tengo {clase/colegio/instituto}.
-die Nacht|Nächte|la noche (para dormir)|Die Nacht ist kalt.|La noche {es/está} fría.
+das Ende|Enden|el final / el fin|Der Film hat kein Ende!|¡La película {no tiene fin/no tiene final/no acaba nunca/no se acaba nunca/no se acaba}!
 bis||hasta|Wir arbeiten bis zwei Uhr.|Trabajamos hasta las dos.
 der Wecker|Wecker|el despertador|Der Wecker ist sehr laut.|El despertador {es muy ruidoso/suena muy fuerte/está muy alto/suena muy alto}.
 duschen||ducharse|Duschst du am Morgen?|¿Te duchas por la mañana? // ¿Te duchas por las mañanas?
@@ -225,7 +225,7 @@ Es ist halb neun. // Es ist acht Uhr dreißig.|Son las ocho y media.|Falta media
 Es ist Viertel vor sieben.|Son las siete menos cuarto. // Es un cuarto para las siete.
 Der Laden öffnet um zehn Uhr.|La tienda abre a las diez.
 Ich habe von acht bis zwei Schule.|Tengo {clase/colegio/instituto} de ocho a dos. // Tengo {clase/colegio/instituto} desde las ocho hasta las dos.
-Wann beginnt das Konzert? // Um wie viel Uhr beginnt das Konzert?|¿Cuándo empieza el concierto? // ¿A qué hora empieza el concierto?
+Wann beginnt das Konzert? // Um wie viel Uhr beginnt das Konzert? // Wann fängt das Konzert an? // Um wie viel Uhr fängt das Konzert an?|¿Cuándo empieza el concierto? // ¿A qué hora empieza el concierto?
 Am Abend lese ich gern.|Por la {noche/tarde} me gusta leer. // Por las {noches/tardes} me gusta leer.
 Das Spiel dauert neunzig Minuten.|El {partido/juego} dura noventa minutos.
 Paul kommt nie pünktlich.|Paul nunca {llega/viene} {puntual/a la hora}. // Paul no {llega/viene} nunca {puntual/a la hora}.
@@ -245,7 +245,7 @@ Ich dusche ___ Tag.|jeden|jede/jeder|Me ducho todos los días.|«Tag» es mascul
 In der ___ schlafe ich.|Nacht|Abend/Morgen|Por la noche duermo.|«In der» solo va con «Nacht», que es femenino. Con las demás se usa «am».`,
 dlg: { title: 'Paul llega tarde', lines: `
 Marie|Paul, wo bist du? Es ist *halb* neun!|Paul, ¿dónde estás? ¡Son las ocho y media!
-Paul|Halb neun? Der Film beginnt um *neun*.|¿Las ocho y media? La película empieza a las nueve.
+Paul|Wirklich? Der Film beginnt um *neun*.|¿De verdad? La película empieza a las nueve.
 Marie|Nein, *um* Viertel vor neun!|¡No, a las nueve menos cuarto!
 Paul|Oh nein! Ich *dusche* noch!|¡Ay, no! ¡Aún me estoy duchando!
 Marie|Du bist nie *pünktlich*!|¡Nunca eres puntual!
@@ -283,37 +283,37 @@ einkaufen||hacer la compra / ir de compras / comprar|Am Samstag gehen wir einkau
 der Alltag|-|el día a día / la rutina / la vida cotidiana|Mein Alltag ist langweilig.|Mi {día a día/rutina/vida cotidiana} es {aburrido/aburrida}.
 wieder||otra vez / de nuevo|Paul schläft wieder.|Paul duerme {otra vez/de nuevo}. // Paul vuelve a dormir.
 anrufen||llamar (por teléfono) / telefonear / llamar|Kannst du mich anrufen?|¿Puedes llamarme? // ¿Me puedes llamar?
-anfangen||empezar / comenzar|Wann fängt die Schule an?|¿Cuándo {empieza/empiezan} {la escuela/el colegio/las clases/la clase/el instituto}? // ¿A qué hora {empieza/empiezan} {la escuela/el colegio/las clases/la clase/el instituto}?
+anfangen||empezar / comenzar|Wir können jetzt anfangen.|Podemos {empezar/comenzar} ahora. // Ahora podemos {empezar/comenzar}. // Ya podemos {empezar/comenzar}.
 aufhören||parar / terminar / dejar de|Wir hören um acht Uhr auf.|{Paramos/Terminamos/Acabamos} a las ocho.
-der Fernseher|Fernseher|el televisor / la televisión / la tele|Der Fernseher ist zu laut.|{La televisión está/El televisor está} demasiado {alta/alto/fuerte}.
+die Waschmaschine|Waschmaschinen|la lavadora|Die Waschmaschine ist sehr alt.|La lavadora es muy {vieja/antigua}.
 fernsehen||ver la tele / ver la televisión|Am Abend will ich fernsehen.|Por la {noche/tarde} quiero ver la {tele/televisión}. // Esta {noche/tarde} quiero ver la {tele/televisión}.
 putzen||limpiar|Wir putzen das Bad.|Limpiamos el baño.
 aufräumen||ordenar / recoger (una habitación)|Du musst die Küche aufräumen.|{Tienes que/Debes} {ordenar/recoger} la cocina.
 die Wäsche|-|la ropa sucia / la colada / la ropa (para lavar)|Ich wasche die Wäsche.|{Lavo la ropa/Hago la colada/Lavo la ropa sucia/Pongo la lavadora/Lavo la colada}.
 mitkommen||venir con alguien / acompañar / venir también|Wollt ihr mitkommen?|¿Queréis venir [conmigo/con nosotros/con nosotras]? // ¿Queréis {acompañarme/acompañarnos}? // ¿Os queréis venir? // ¿Queréis veniros?
 danach||después / luego / después de eso|Danach gehe ich nach Hause.|{Después/Luego} {voy/me voy} a casa.
-abholen||recoger (a alguien) / pasar a buscar|Ich hole dich um neun ab.|{Te recojo/Paso a buscarte/Te paso a buscar/Voy a buscarte/Te voy a buscar/Paso a recogerte/Paso a por ti/Voy a recogerte/Te voy a recoger} a las nueve.
+abholen||recoger (a alguien) / pasar a buscar|Kannst du Anna abholen?|¿Puedes {recoger/ir a buscar/pasar a buscar/ir a recoger} a Anna?
 der Müll|-|la basura|Wer bringt den Müll raus?|¿Quién saca la basura?
 einschlafen||dormirse / quedarse dormido / quedarse dormida|Ich kann nicht einschlafen.|No puedo dormirme. // No me puedo dormir. // No consigo dormirme. // No puedo dormir.
-normalerweise||normalmente|Normalerweise frühstücke ich nicht.|Normalmente no desayuno.
+selten||rara vez / pocas veces / raramente|Ich sehe selten fern.|{Rara vez/Pocas veces/Raramente/Casi nunca} veo la {tele/televisión}. // Veo la {tele/televisión} {rara vez/pocas veces/raramente}. // Veo poco la {tele/televisión}.
 ausgehen||salir (de fiesta) / salir|Wir wollen heute ausgehen.|Hoy queremos salir.
 zurückkommen||volver / regresar|Wann kommst du zurück?|¿Cuándo {vuelves/regresas}? // ¿A qué hora {vuelves/regresas}?
 aufmachen||abrir|Kannst du die Tür aufmachen?|¿Puedes abrir la puerta?
-zumachen||cerrar|Ich mache das Fenster zu.|Cierro la ventana.
+zumachen||cerrar|Kannst du das Fenster zumachen?|¿Puedes cerrar la ventana?
 ausmachen||apagar|Kannst du das Licht ausmachen?|¿Puedes apagar la luz?
 langweilig||aburrido / aburrida|Der Film ist sehr langweilig.|La película es muy aburrida.`,
 sents: `
 Ich stehe um sieben Uhr auf.|Me levanto a las siete.|aufstehen se separa: «auf» se va al final.
 Wann stehst du am Wochenende auf?|¿{Cuándo/A qué hora} te levantas {el fin de semana/los fines de semana}?
 Anna ruft mich jeden Tag an.|Anna me llama {todos los días/cada día}.
-Kommst du auch mit?|¿{Vienes tú también/Tú también vienes/También vienes/Vienes también/Te vienes también/Te apuntas también}?
+Kommst du auch mit? // Kommst du auch?|¿{Vienes tú también/Tú también vienes/También vienes/Vienes también/Te vienes también/Te apuntas también}?
 Wir kaufen am Samstag ein.|{Hacemos la compra/Vamos de compras/Vamos a hacer la compra/Vamos a comprar/Compramos} {el sábado/los sábados}.
-Der Film fängt um neun an.|La película empieza a las nueve.
+Der Film fängt um neun [Uhr] an. // Der Film beginnt um neun [Uhr].|La película empieza a las nueve.
 Paul muss sein Zimmer aufräumen.|Paul {tiene que/debe} {ordenar/recoger} su {habitación/cuarto}.|Con un verbo modal, el separable no se separa.
 Machst du bitte das Fenster zu?|¿Cierras la ventana, por favor? // ¿Puedes cerrar la ventana, por favor?
 Mein Vater sieht jeden Abend fern.|Mi padre ve la {tele/televisión} {todas las noches/cada noche/todas las tardes}.
 Ich hole euch um acht Uhr ab.|{Os recojo/Paso a buscaros/Os paso a buscar/Voy a buscaros/Os voy a buscar/Paso a recogeros/Voy a recogeros/Paso a por vosotros} a las ocho.
-Ich will heute nicht ausgehen.|Hoy no quiero salir.
+Ich {will/möchte} heute nicht ausgehen.|Hoy no quiero salir.
 Marie schläft immer sofort ein.|Marie siempre se {duerme/queda dormida} {enseguida/inmediatamente/de inmediato}.`,
 drills: `
 Ich stehe früh ___.|auf|an/ein|Me levanto temprano.|aufstehen: el prefijo «auf» va al final.
@@ -373,7 +373,7 @@ der März|-|marzo|Im März habe ich Geburtstag.|En marzo es mi cumpleaños. // {
 toll||genial / estupendo / estupenda / fantástico / fantástica|Die Party ist toll!|¡La fiesta {es/está} {genial/estupenda/fantástica}! // ¡La fiesta mola!
 vorbeikommen||pasarse (por un sitio) / pasar a ver|Kannst du heute vorbeikommen?|¿Puedes {pasarte/pasar} hoy? // ¿Te puedes pasar hoy?
 der Mai|-|mayo|Im Mai ist es schön.|En mayo {se está bien/hace bueno/hace buen tiempo/hace bonito/todo es bonito}.
-zusammen||juntos / juntas|Wir kochen zusammen.|Cocinamos {juntos/juntas}.
+hoffentlich||ojalá / espero que / con suerte|Hoffentlich kommst du!|¡{Ojalá/Espero que} vengas!
 der Juni|-|junio|Im Juni fängt der Sommer an.|En junio empieza el verano.
 der Spaß|-|la diversión|Viel Spaß!|¡{Que te diviertas/Que lo pases bien/Que os divirtáis/Que lo paséis bien/Que te lo pases bien/Que os lo paséis bien/Pásalo bien/Pasadlo bien/Diviértete/Divertíos}! // ¡Mucha diversión!
 ruhig||tranquilo / tranquila|Sei bitte ruhig!|¡{Estate tranquilo/Estate tranquila/Cállate/Silencio/Estate quieto/Estate quieta/Tranquilo/Tranquila}, por favor! // ¡Por favor, {estate tranquilo/estate tranquila/cállate}!
@@ -437,7 +437,6 @@ wollen|querer|will,willst,will,wollen,wollt,wollen||17
 dürfen|tener permiso|darf,darfst,darf,dürfen,dürft,dürfen||17
 sollen|deber|soll,sollst,soll,sollen,sollt,sollen||17
 feiern|celebrar||hat gefeiert|17
-bleiben|quedarse||ist geblieben|17
 rauchen|fumar||hat geraucht|17
 grillen|hacer una barbacoa||hat gegrillt|17
 beginnen|empezar||hat begonnen|18
@@ -470,7 +469,7 @@ auf·passen|tener cuidado||hat aufgepasst|20
 `);
 Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   im: 'en el, en (mes, estación)', ins: 'al, a la (neutro)', um: 'a las (hora)', nach: 'a; después de; y (hora)', vor: 'antes de; menos (hora)',
-  man: 'se, uno (impersonal)', mehr: 'más', schade: 'qué pena', auto: 'coche', raus: 'afuera', gute: 'buena', so: 'tan, tanto',
+  man: 'se, uno (impersonal)', hause: 'casa', neunzig: 'noventa', sechzig: 'sesenta', mehr: 'más', wirklich: 'de verdad', schade: 'qué pena', auto: 'coche', raus: 'afuera', gute: 'buena', so: 'tan, tanto',
   an: 'prefijo de verbo (anrufen, anfangen)', ab: 'prefijo de verbo (abholen)', auf: 'prefijo de verbo (aufstehen, aufmachen)', ein: 'un; prefijo de verbo (einkaufen)', aus: 'de; prefijo de verbo (ausgehen)', mit: 'con; prefijo de verbo (mitkommen)', fern: 'prefijo de verbo (fernsehen)', zurueck: 'de vuelta (zurückkommen)',
   jeden: 'cada', jeder: 'cada', gleich: 'ahora mismo, enseguida', mitnehmen: 'llevarse', licht: 'luz', tuer: 'puerta', fenster: 'ventana', moment: 'momento', heiss: 'caliente',
   komm: 'ven (kommen)', ruf: 'llama (anrufen)', nimm: 'toma, coge (nehmen)', iss: 'come (essen)', sei: 'sé, estate (sein)', pass: 'cuidado (aufpassen)', bring: 'trae (bringen)', lies: 'lee (lesen)', sprich: 'habla (sprechen)', warte: 'espera; espero (warten)'

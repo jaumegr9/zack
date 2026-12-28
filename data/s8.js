@@ -1,7 +1,7 @@
 /* Línea U8 · mismo formato que s1.js */
-Z.section({ line: 'U8', t: 'Rumbo al futuro', d: 'Ropa, piso, trabajo y planes, con todo lo aprendido', c: '#ff7a2f', ink: 1 });
+Z.section({ id: 's8', line: 'U8', t: 'Rumbo al futuro', d: 'Ropa, piso, trabajo y planes, con todo lo aprendido', c: '#ff7a2f', ink: 1 });
 
-Z.unit({ t: '¿Qué me pongo?', goal: 'Describe la ropa con colores',
+Z.unit({ id: 'u36', t: '¿Qué me pongo?', goal: 'Describe la ropa con colores',
 cards: [
 { t: 'El adjetivo tras ein', b: `
 Delante de un nombre, el adjetivo lleva una terminación. Como **ein** no aclara el género, lo enseña el adjetivo:
@@ -84,7 +84,7 @@ Anna|Ja, perfekt. Ich nehme ihn!|Sí, perfecto. ¡Me lo llevo!`, qs: `
 ¿Qué busca Anna?|Un jersey|Un abrigo|Una falda
 ¿De qué color se lo lleva?|Rojo|Azul|Negro` } });
 
-Z.unit({ t: 'Se alquila piso', goal: 'Busca piso y describe dónde vives',
+Z.unit({ id: 'u37', t: 'Se alquila piso', goal: 'Busca piso y describe dónde vives',
 cards: [
 { t: 'El adjetivo tras der, die, das', b: `
 Aquí el artículo ya marca el género, así que el adjetivo se relaja: solo **-e** o **-en**.
@@ -168,7 +168,7 @@ Lea|Du kannst am ersten Mai *einziehen*.|Puedes instalarte el uno de mayo.`, qs:
 ¿Cuánto cuesta la habitación?|400 euros|140 euros|500 euros
 ¿Cuántas personas viven ya allí?|Dos|Una|Tres` } });
 
-Z.unit({ t: 'Currículum', goal: 'Trabajo, causas y lo que tuviste que hacer',
+Z.unit({ id: 'u38', t: 'Currículum', goal: 'Trabajo, causas y lo que tuviste que hacer',
 cards: [
 { t: 'deshalb y trotzdem', b: `
 **deshalb** es «por eso» y **trotzdem** es «aun así». Ocupan el primer lugar de su frase, así que detrás va el **verbo** y luego el sujeto.
@@ -249,7 +249,7 @@ Lukas|Ja, *deshalb* bin ich heute hier!|¡Sí, por eso estoy hoy aquí!`, qs: `
 ¿Qué experiencia tiene Lukas?|Unas prácticas|Ninguna|Cinco años de trabajo
 ¿Qué le resultaba cansado?|Madrugar|El jefe|Viajar` } });
 
-Z.unit({ t: 'El mundo que viene', goal: 'Habla del futuro y de lo que harías',
+Z.unit({ id: 'u39', t: 'El mundo que viene', goal: 'Habla del futuro y de lo que harías',
 cards: [
 { t: 'werden: el futuro', b: `
 **werden** en segundo lugar y el infinitivo **al final**: así se hace el futuro.
@@ -333,7 +333,7 @@ Paul|Das ist wichtig. Ich helfe dir!|Eso es importante. ¡Te ayudo!`, qs: `
 ¿Qué quiere construir Paul?|Robots|Casas|Coches
 ¿A qué quiere dedicarse Marie?|A algo por el clima|A cocinar|A limpiar casas` } });
 
-Z.unit({ t: 'Sueños y metas', goal: 'Cuenta tus sueños y cierra el nivel A2',
+Z.unit({ id: 'u40', t: 'Sueños y metas', goal: 'Cuenta tus sueños y cierra el nivel A2',
 cards: [
 { t: '¿Dónde va el verbo?', b: `
 Todo el orden de palabras que has visto, en una tabla:

@@ -23,7 +23,7 @@ Con «un», «ningún» y los posesivos pasa lo mismo: solo cambia el masculino,
 > Wir haben keinen Zucker. | No tenemos azúcar.
 ! Con **sein** no hay complemento directo: Das ist **ein** Apfel, no «das ist einen Apfel».` }],
 words: `
-brauchen||necesitar|Wir brauchen Brot.|Necesitamos pan.
+backen||hacer (en el horno) / hornear|Wir backen einen Kuchen.|{Hacemos/Horneamos} {un pastel/una tarta/un bizcocho}.
 das Brot|Brote|el pan|Das Brot ist gut.|El pan {es bueno/está bueno}.
 der Käse|-|el queso|Ich kaufe den Käse.|Compro el queso.
 die Milch|-|la leche|Ich trinke gern Milch.|Me gusta {beber/tomar} leche. // Me gusta la leche.
@@ -33,7 +33,7 @@ frisch||fresco / fresca|Das Brot ist frisch.|El pan {es/está} fresco. // El pan
 der Kaffee|Kaffees|el café|Mein Vater trinkt viel Kaffee.|Mi padre {bebe/toma} mucho café.
 der Zucker|-|el azúcar|Haben wir Zucker?|¿Tenemos azúcar?
 das Fleisch|-|la carne|Anna kauft kein Fleisch.|Anna no compra carne.
-der Fisch|Fische|el pescado / el pez|Der Fisch ist frisch.|El pescado {es/está} fresco.
+die Zitrone|Zitronen|el limón|Ich brauche eine Zitrone.|Necesito un limón.
 holen||ir a buscar / ir a por / traer|Ich hole den Kaffee.|{Voy a buscar/Voy a por/Traigo/Voy por} el café.
 das Gemüse|-|la verdura / las verduras|Das Gemüse ist frisch.|La verdura {es/está} fresca. // Las verduras {son/están} frescas.
 das Obst|-|la fruta|Wir kaufen oft Obst.|Compramos fruta a menudo. // Muchas veces compramos fruta. // Compramos mucha fruta.
@@ -115,7 +115,7 @@ nehmen||tomar / coger|Ich nehme einen Kaffee.|{Tomo/Me tomo/Cojo/Tomaré/Quiero}
 die Suppe|Suppen|la sopa|Die Suppe ist kalt.|La sopa está fría.
 der Salat|Salate|la ensalada / la lechuga|Der Salat ist frisch.|La {ensalada/lechuga} {es/está} fresca.
 der Teller|Teller|el plato|Wo ist mein Teller?|¿Dónde está mi plato?
-manchmal||a veces|Manchmal koche ich Suppe.|A veces {hago/cocino/preparo} sopa.
+genug||suficiente / bastante|Wir haben genug Brot.|Tenemos {suficiente/bastante} pan. // Tenemos pan {suficiente/bastante/de sobra}.
 geben||dar|Ihr gebt immer viel.|Siempre dais mucho.
 frühstücken||desayunar|Wir frühstücken zu Hause.|Desayunamos en casa.
 das Brötchen|Brötchen|el panecillo|Ich esse ein Brötchen.|{Como/Me como} un panecillo.
@@ -132,7 +132,7 @@ das Abendessen|Abendessen|la cena|Lukas macht das Abendessen.|Lukas {hace/prepar
 der Schinken|Schinken|el jamón|Ich kaufe den Schinken.|Compro el jamón.
 die Wurst|Würste|la salchicha / el embutido|Die Wurst ist lecker.|La salchicha está {rica/buena/deliciosa}. // El embutido está {rico/bueno}.
 die Tasse|Tassen|la taza|Die Tasse ist schön.|La taza es bonita.
-dann||luego / entonces / después|Wir essen, dann lernen wir.|Comemos, luego {estudiamos/aprendemos}. // Comemos y {luego/después} {estudiamos/aprendemos}.
+satt||lleno (sin hambre) / llena / satisfecho / satisfecha|Danke, ich bin satt.|Gracias, estoy {lleno/llena/satisfecho/satisfecha}.
 vergessen||olvidar / olvidarse|Wir vergessen immer das Salz.|Siempre {olvidamos la sal/nos olvidamos la sal/nos olvidamos de la sal/se nos olvida la sal}.`,
 sents: `
 Was isst du gern?|¿Qué te gusta comer?
@@ -191,11 +191,11 @@ Entre la cantidad y el producto no se pone nada. Olvida el «de»:
 words: `
 es gibt||hay|Es gibt heute Fisch.|Hoy hay pescado.
 der Supermarkt|Supermärkte|el supermercado|Wo ist der Supermarkt?|¿Dónde está el supermercado?
-teuer||caro / cara|Das ist zu teuer.|{Eso/Esto} es demasiado caro. // Es demasiado caro. // Es muy caro.
-billig||barato / barata|Der Reis ist billig.|El arroz es barato.
+der Kunde|Kunden|el cliente|Der Kunde bezahlt das Brot.|El cliente paga el pan.
+der Verkäufer|Verkäufer|el vendedor / el dependiente|Der Verkäufer ist sehr nett.|El {vendedor/dependiente} es muy {amable/simpático/majo}.
 die Flasche|Flaschen|la botella|Ich kaufe eine Flasche Wasser.|Compro una botella de agua.
 bezahlen||pagar|Wir bezahlen das Essen.|Pagamos la comida.
-das Geld|-|el dinero|Ich habe kein Geld.|No tengo dinero.
+die Münze|Münzen|la moneda|Ich habe nur eine Münze.|Solo tengo una moneda. // Tengo solo una moneda.
 der Markt|Märkte|el mercado|Der Markt ist am Samstag.|El mercado es el sábado. // El mercado es los sábados.
 das Kilo|Kilos|el kilo|Das Kilo kostet drei Euro.|El kilo cuesta tres euros.
 etwas||algo / un poco|Brauchst du etwas?|¿Necesitas algo?
@@ -277,20 +277,20 @@ Igual van **waschen** (du wäschst) y **laufen** (du läufst, er läuft).
 words: `
 mich||me / a mí|Verstehst du mich?|¿Me entiendes? // ¿Me comprendes?
 dich||te / a ti|Ich sehe dich nicht.|No te veo.
-suchen||buscar|Ich suche meine Tasse.|Busco mi taza.
+rufen||llamar (en voz alta) / llamar a gritos|Wir rufen den Hund.|Llamamos al perro.
 schlafen||dormir|Meine Eltern schlafen noch.|Mis padres {todavía duermen/duermen todavía/aún duermen/todavía están durmiendo/aún están durmiendo/siguen durmiendo}.
-kennen||conocer|Kennst du Marie?|¿Conoces a Marie?
+stören||molestar|Stören wir euch?|¿Os molestamos?
 der Kühlschrank|Kühlschränke|la nevera / el frigorífico / el refrigerador|Der Kühlschrank ist neu.|La nevera es nueva. // El frigorífico es nuevo.
 ihn||lo (a él) / lo / le / a él|Wer kennt ihn?|¿Quién {lo/le} conoce?
 fahren||ir (en vehículo) / conducir / ir en coche|Wir fahren nach Hause.|{Vamos/Nos vamos} a casa. // {Vamos/Nos vamos} a casa en coche.
-lieben||amar / querer a alguien|Wir lieben unsere Kinder.|{Queremos/Amamos} a nuestros hijos.
+der Ofen|Öfen|el horno / la estufa|Der Ofen ist kalt.|El horno está frío.
 der Topf|Töpfe|la olla / la cazuela|Der Topf ist zu klein.|La {olla/cazuela} es demasiado pequeña.
 das Rezept|Rezepte|la receta|Ich suche ein Rezept.|Busco una receta.
-fragen||preguntar|Wir fragen meine Mutter.|{Le preguntamos/Preguntamos} a mi madre.
+das Kochbuch|Kochbücher|el libro de cocina|Das Kochbuch ist sehr alt.|El libro de cocina es muy {viejo/antiguo}.
 uns||nos / a nosotros|Paul sieht uns nicht.|Paul no nos ve.
 treffen||encontrarse con / quedar con / encontrar|Heute treffen wir Lukas.|Hoy {quedamos/nos encontramos/hemos quedado} con Lukas. // Hoy {vemos/encontramos} a Lukas.
 die Pfanne|Pfannen|la sartén|Die Pfanne ist neu.|La sartén es nueva.
-verstehen||entender / comprender|Wir verstehen das nicht.|No lo {entendemos/comprendemos}. // No {entendemos/comprendemos} {eso/esto}. // {Eso/Esto} no lo {entendemos/comprendemos}.
+mischen||mezclar|Wir mischen Milch und Eier.|Mezclamos leche y huevos.
 euch||os / a vosotros|Ich verstehe euch nicht.|No os {entiendo/comprendo}.
 schneiden||cortar|Wir schneiden das Gemüse.|Cortamos {la verdura/las verduras}.
 laufen||correr / caminar / andar|Wir laufen gern.|Nos gusta {correr/caminar/andar}.
@@ -423,7 +423,7 @@ Paul|Und ein Eis *für* uns zwei, bitte!|¡Y un helado para los dos, por favor!`
 ¿Qué piden para compartir?|Un helado|Unas patatas fritas|Un agua` } });
 
 Z.addVerbs(`
-brauchen|necesitar||hat gebraucht|11
+backen|hacer en el horno||hat gebacken|11
 holen|ir a buscar||hat geholt|11
 essen|comer|esse,isst,isst,essen,esst,essen|hat gegessen|12
 nehmen|tomar, coger|nimm|hat genommen|12
@@ -434,14 +434,12 @@ lesen|leer|lies|hat gelesen|12
 vergessen|olvidar|vergiss|hat vergessen|12
 bezahlen|pagar||hat bezahlt|13
 verkaufen|vender||hat verkauft|13
-suchen|buscar||hat gesucht|14
+rufen|llamar en voz alta||hat gerufen|14
+stören|molestar||hat gestört|14
+mischen|mezclar||hat gemischt|14
 schlafen|dormir|schläf|hat geschlafen|14
-kennen|conocer||hat gekannt|14
 fahren|ir en vehículo, conducir|fähr|ist gefahren|14
-lieben|querer, amar||hat geliebt|14
-fragen|preguntar||hat gefragt|14
 treffen|encontrarse con|triff|hat getroffen|14
-verstehen|entender||hat verstanden|14
 schneiden|cortar||hat geschnitten|14
 laufen|correr, caminar|läuf|ist gelaufen|14
 waschen|lavar|wäsch|hat gewaschen|14
@@ -455,5 +453,5 @@ schmecken|saber (sabor)||hat geschmeckt|15
 Z.extraGloss = Object.assign(Z.extraGloss || {}, {
   den: 'el (masculino, acusativo)', einen: 'un (masculino, acusativo)', keinen: 'ningún, no… (masculino, acusativo)', meinen: 'mi (masculino, acusativo)',
   zu: 'demasiado; a', sehr: 'muy', noch: 'todavía, más', nur: 'solo', zusammen: 'juntos', lange: 'mucho tiempo', abend: 'noche, tarde', wann: 'cuándo',
-  pizza: 'la pizza', gleiche: 'mismo', haette: 'tendría (haben)', verkaeufer: 'vendedor', oh: 'oh'
+  pizza: 'la pizza', gleiche: 'mismo', haette: 'tendría (haben)', guten: 'buenos, buenas', hause: 'casa', oh: 'oh'
 });

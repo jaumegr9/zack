@@ -1,7 +1,7 @@
 /* Línea U6 · el pasado: Perfekt y Präteritum de sein y haben; viajes y vacaciones (estaciones 26 a 30) */
-Z.section({ line: 'U6', t: 'De viaje', d: 'Contar lo que has hecho, visto y vivido', c: '#1472e6' });
+Z.section({ id: 's6', line: 'U6', t: 'De viaje', d: 'Contar lo que has hecho, visto y vivido', c: '#1472e6' });
 
-Z.unit({ t: '¿Qué has hecho?', goal: 'Cuenta tu fin de semana en pasado',
+Z.unit({ id: 'u26', t: '¿Qué has hecho?', goal: 'Cuenta tu fin de semana en pasado',
 cards: [
 { t: 'El Perfekt', b: `
 Para contar algo pasado, el alemán hablado usa el **Perfekt**: **haben** + participio. Se parece a «he comprado», pero el participio va **al final**.
@@ -86,7 +86,7 @@ Marie|Hast du *schon* den Koffer gepackt?|¿Ya has hecho la maleta?`, qs: `
 ¿Qué ha hecho Lukas el sábado?|Estudiar|Ir a una fiesta|Hacer la maleta
 ¿Adónde va a viajar Lukas?|A Viena|A Berlín|A Madrid` } });
 
-Z.unit({ t: 'En el hotel', goal: 'Participios irregulares y vocabulario de hotel',
+Z.unit({ id: 'u27', t: 'En el hotel', goal: 'Participios irregulares y vocabulario de hotel',
 cards: [
 { t: 'Participios en -en', b: `
 Muchos verbos muy usados acaban en **-en** y a veces cambian la vocal. Se aprenden de memoria, como «hecho» o «escrito»:
@@ -172,7 +172,7 @@ Paul|Oh! Sie haben mir sehr *geholfen*!|¡Oh! ¡Me ha ayudado mucho!`, qs: `
 ¿Por qué no ha dormido Paul?|Por el ruido del aire acondicionado|Porque la cama es incómoda|Por una fiesta
 ¿Dónde está la llave?|En la recepción|En la habitación|En la maleta` } });
 
-Z.unit({ t: 'Mar y montaña', goal: 'Cuenta adónde has ido de vacaciones',
+Z.unit({ id: 'u28', t: 'Mar y montaña', goal: 'Cuenta adónde has ido de vacaciones',
 cards: [
 { t: 'Perfekt con sein', b: `
 Algunos verbos no usan «haben», sino **sein**. Son los de **ir de un sitio a otro** o cambiar de estado:
@@ -257,7 +257,7 @@ Paul|Dann reisen wir jetzt zusammen!|¡Pues ahora viajamos juntos!`, qs: `
 ¿Dónde ha dormido Paul?|En la playa|En el hotel|En una barca
 ¿Qué ha hecho Anna?|Quedarse en casa|Ir a una isla|Nadar en el mar` } });
 
-Z.unit({ t: 'Trenes y maletas', goal: 'Más participios y líos de viaje',
+Z.unit({ id: 'u29', t: 'Trenes y maletas', goal: 'Más participios y líos de viaje',
 cards: [
 { t: 'Verbos separables', b: `
 Con los separables, el **-ge-** se mete **entre** el prefijo y el verbo, todo junto:
@@ -344,7 +344,7 @@ Anna|Oh nein! Dann nehmen wir ein Taxi.|¡Oh, no! Pues cogemos un taxi.`, qs: `
 ¿Qué ha olvidado Anna?|El pasaporte|El billete|La maleta
 ¿Por qué Paul no puede ir en coche?|Ha perdido la llave|El coche es viejo|No tiene tiempo` } });
 
-Z.unit({ t: '¿Cómo era?', goal: 'Di cómo era, dónde estabas y qué tenías',
+Z.unit({ id: 'u30', t: '¿Cómo era?', goal: 'Di cómo era, dónde estabas y qué tenías',
 cards: [
 { t: 'war y hatte', b: `
 Con **sein** y **haben** casi nadie usa el Perfekt. Se prefiere una forma corta, el **Präteritum**:

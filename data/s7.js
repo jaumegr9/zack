@@ -1,7 +1,7 @@
 /* Línea U7 · mismo formato que s1.js */
-Z.section({ line: 'U7', t: 'Lo que pienso', d: 'Salud, opiniones, tiempo, estudios y comparar', c: '#d8408f' });
+Z.section({ id: 's7', line: 'U7', t: 'Lo que pienso', d: 'Salud, opiniones, tiempo, estudios y comparar', c: '#d8408f' });
 
-Z.unit({ t: '¿Qué te duele?', goal: 'Habla de tu salud y explica por qué',
+Z.unit({ id: 'u31', t: '¿Qué te duele?', goal: 'Habla de tu salud y explica por qué',
 cards: [
 { t: 'weil: el verbo, al final', b: `
 **weil** significa «porque». Detrás de «weil», el verbo conjugado se va al final de su frase, y siempre hay una coma delante.
@@ -80,7 +80,7 @@ Lukas|Vielen Dank, Frau Doktor!|¡Muchas gracias, doctora!`, qs: `
 ¿Qué le duele a Lukas?|La garganta|La cabeza|La espalda
 ¿Por qué duerme mal?|Porque tiene tos|Porque trabaja mucho|Porque tiene frío` } });
 
-Z.unit({ t: 'Creo que…', goal: 'Da tu opinión con dass',
+Z.unit({ id: 'u32', t: 'Creo que…', goal: 'Da tu opinión con dass',
 cards: [
 { t: 'dass: que', b: `
 **dass** es el «que» que une dos frases. Igual que con «weil», el verbo conjugado va al final.
@@ -160,7 +160,7 @@ Lukas|*Natürlich*! Sie ist von mir.|¡Claro! Es mía.`, qs: `
 ¿Qué opina Lukas de los móviles?|Está en contra|Está a favor|Le da igual
 ¿Cuándo los permitiría Lukas?|En el recreo|En los exámenes|Nunca` } });
 
-Z.unit({ t: 'Si hace sol', goal: 'Habla del tiempo y pon condiciones',
+Z.unit({ id: 'u33', t: 'Si hace sol', goal: 'Habla del tiempo y pon condiciones',
 cards: [
 { t: 'wenn: si y cuando', b: `
 **wenn** significa «si» (condición) y también «cuando» (algo que se repite o que pasará). El verbo va al final.
@@ -240,7 +240,7 @@ Anna|Dann koche ich eine Suppe!|¡Entonces hago una sopa!`, qs: `
 ¿Qué quieren hacer si hace sol?|Ir al lago|Cocinar|Jugar al fútbol
 ¿Qué tiempo hará mañana?|Estará nublado|Nevará|Hará mucho calor` } });
 
-Z.unit({ t: 'Antes del examen', goal: 'Estudios, dudas y verbos con mich',
+Z.unit({ id: 'u34', t: 'Antes del examen', goal: 'Estudios, dudas y verbos con mich',
 cards: [
 { t: 'ob: si (no lo sé)', b: `
 Para una duda de sí o no, el «si» español es **ob**. El verbo va al final.
@@ -321,7 +321,7 @@ Paul|Dann viel *Erfolg*!|¡Pues mucho éxito!`, qs: `
 ¿Cómo se siente Paul?|Nervioso|Enfermo|Tranquilo
 ¿Qué quiere estudiar Anna?|Medicina|Música|Todavía no lo sabe` } });
 
-Z.unit({ t: 'Más que nadie', goal: 'Compara personas, cosas y gustos',
+Z.unit({ id: 'u35', t: 'Más que nadie', goal: 'Compara personas, cosas y gustos',
 cards: [
 { t: 'Más… que: -er als', b: `
 No hay palabra para «más»: el adjetivo añade **-er**, y «que» es **als**.
