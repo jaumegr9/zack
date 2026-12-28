@@ -141,7 +141,7 @@ Hast du kein Handy?|¿No tienes móvil?
 Das ist nicht der Lehrer.|{Ese/Este/Eso/Esto} no es el profesor.
 Ist das eine Katze oder ein Hund?|¿{Eso/Esto} es un gato o un perro? // ¿Es un gato o un perro?
 Das Zimmer hat ein Fenster und eine Tür.|{La habitación/El cuarto} tiene una ventana y una puerta.
-Er arbeitet heute nicht.|[Él] hoy no trabaja. // Hoy [él] no trabaja. // [Él] no trabaja hoy.
+Er arbeitet heute nicht.|{Él/} hoy no trabaja. // Hoy [él] no trabaja. // [Él] no trabaja hoy.
 Das Sofa ist schön, aber sehr teuer.|El sofá es bonito, pero muy caro.
 Ich verstehe kein Deutsch.|No {entiendo/comprendo} [el] alemán. // No {entiendo/comprendo} nada de alemán.
 Brauchst du eine Lampe?|¿Necesitas una lámpara?`,
@@ -223,7 +223,7 @@ Wie viele Sprachen sprichst du?|¿Cuántos idiomas hablas? // ¿Cuántas lenguas
 Die Wörter sind lang und schwer.|Las palabras son largas y difíciles.
 Hast du Bücher zu Hause?|¿Tienes libros en casa?
 Die Lehrerinnen fragen viel.|Las profesoras preguntan mucho.
-Er braucht Hefte und Stifte.|[Él] necesita {cuadernos/libretas} y {lápices/bolis/bolígrafos}.
+Er braucht Hefte und Stifte.|{Él/} necesita {cuadernos/libretas} y {lápices/bolis/bolígrafos}.
 Sind die Antworten richtig?|¿Son correctas las respuestas? // ¿Las respuestas son correctas? // ¿Están bien las respuestas?
 Wir haben keine Fragen.|No tenemos preguntas. // No tenemos ninguna pregunta.
 Die Stühle sind alt, aber schön.|Las sillas son {viejas/antiguas}, pero bonitas.
@@ -383,7 +383,7 @@ der Fisch|Fische|el pez / el pescado|Unser Fisch heißt Nemo.|Nuestro pez se lla
 verheiratet||casado / casada|Mein Bruder ist verheiratet.|Mi hermano está casado.
 jung||joven|Deine Mutter ist sehr jung.|Tu madre es muy joven.
 lustig||divertido / divertida / gracioso / graciosa|Euer Onkel ist lustig.|Vuestro tío es {divertido/gracioso}.
-der Mensch|Menschen|la persona / el ser humano / el hombre|Er ist ein guter Mensch.|[Él] es una buena persona.`,
+der Mensch|Menschen|la persona / el ser humano / el hombre|Er ist ein guter Mensch.|{Él/} es una buena persona.`,
 sents: `
 Meine Schwester und ihr Freund wohnen in Berlin.|Mi hermana y su novio viven en Berlín. // Mi hermana y su amigo viven en Berlín.
 Wie heißt dein Bruder?|¿Cómo se llama tu hermano?
@@ -394,7 +394,7 @@ Anna und ihr Bruder lernen zusammen.|Anna y su hermano {estudian/aprenden} junto
 Wo wohnt eure Tante?|¿Dónde vive vuestra tía?|«euer» pierde una e al añadir terminación: eure.
 Ist das Ihr Auto, Frau Weber?|¿{Este/Ese} es su coche, señora Weber? // ¿Es su coche, señora Weber? // ¿Es {este/ese} su coche, señora Weber?|«Ihr» con mayúscula es «su» de usted.
 Meine Eltern sind verheiratet.|Mis padres están casados.
-Er liebt seine Katze.|[Él] {quiere/ama/adora} a su {gato/gata}.
+Er liebt seine Katze.|{Él/} {quiere/ama/adora} a su {gato/gata}.
 Dein Hund ist sehr lustig.|Tu perro es muy {divertido/gracioso}.
 Annas Vater ist mein Lehrer.|El padre de Anna es mi profesor.`,
 drills: `

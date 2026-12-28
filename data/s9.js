@@ -42,17 +42,17 @@ böse||malvado / malo / mala / malvada / enfadado / enfadada|Die Hexe war nicht 
 arm||pobre|Der Mann war sehr arm.|El hombre era muy pobre.
 reich||rico / rica|Die Königin war reich.|La reina era rica.
 sterben||morir / morirse|In dem Film sterben alle.|En la {película/peli} {mueren todos/todos mueren/se mueren todos}.
-der Held|Helden|el héroe|Er war ein richtiger Held.|[Él] {era/fue} {un verdadero héroe/un auténtico héroe/todo un héroe/un héroe de verdad}.
+der Held|Helden|el héroe|Er war ein richtiger Held.|{Él/} {era/fue} {un verdadero héroe/un auténtico héroe/todo un héroe/un héroe de verdad}.
 kämpfen||luchar / pelear|Der Prinz kämpfte gegen den Wolf.|El príncipe {luchó/luchaba/peleó/peleaba} contra el lobo.
 verschwinden||desaparecer|Die Hexe verschwand plötzlich.|La bruja desapareció de {repente/pronto}.
 das Gold|-|el oro|Sie fanden viel Gold.|Encontraron mucho oro.
 der Schatz|Schätze|el tesoro|Wo ist der Schatz?|¿Dónde está el tesoro?
 retten||salvar / rescatar|Die Prinzessin rettete den Prinzen.|La princesa {salvó/rescató} al príncipe.
 schließlich||finalmente / al final / por último|Schließlich fanden sie den Schatz.|{Finalmente/Al final/Por último} encontraron el tesoro.
-das Herz|Herzen|el corazón|Sie hatte ein gutes Herz.|[Ella] tenía {buen corazón/un buen corazón}.`,
+das Herz|Herzen|el corazón|Sie hatte ein gutes Herz.|{Ella/} tenía {buen corazón/un buen corazón}.`,
 sents: `
 Es war einmal ein König.|{Érase/Había/Érase que se era} una vez un rey.|Así empiezan todos los cuentos: «Es war einmal…».
-Er lebte allein in einem großen Schloss.|[Él] {vivía/vivió} solo en un {gran castillo/castillo grande/gran palacio/palacio grande}.
+Er lebte allein in einem großen Schloss.|{Él/} {vivía/vivió} solo en un {gran castillo/castillo grande/gran palacio/palacio grande}.
 Eines Tages kam eine Hexe.|Un día {vino/llegó/apareció} una bruja.
 Die Prinzessin ging in den Wald.|La princesa {fue/se fue/iba} al bosque.
 Dort sah sie einen Wolf.|Allí [ella] vio un lobo.|«sah» viene de «sehen», y en «er» y «sie» no lleva terminación.
@@ -110,14 +110,14 @@ Todos los modales en pasado llevan **-te** y pierden la diéresis:
 ! **mochte** es «me gustaba» y **möchte**, con puntos, es «quisiera».` }],
 words: `
 geboren||nacido / nacida|Ich bin in Barcelona geboren.|Nací en Barcelona. // He nacido en Barcelona.
-die Geburt|Geburten|el nacimiento / el parto|Sie war bei der Geburt dabei.|[Ella] {estuvo/estaba} en el {parto/nacimiento}. // [Ella] estuvo presente en el {parto/nacimiento}.
+die Geburt|Geburten|el nacimiento / el parto|Sie war bei der Geburt dabei.|{Ella/} {estuvo/estaba} en el {parto/nacimiento}. // [Ella] estuvo presente en el {parto/nacimiento}.
 aufwachsen||criarse / crecer|Kinder wollen frei aufwachsen.|Los niños quieren {crecer/criarse} {libres/en libertad/libremente}.
 heiraten||casarse / casarse con|Sie heiraten im Mai.|Se casan en mayo.
 die Hochzeit|Hochzeiten|la boda|Die Hochzeit war im Sommer.|La boda fue en verano.
 die Jugend|-|la juventud|In meiner Jugend tanzte ich viel.|En mi juventud {bailaba/bailé} mucho.
 erwachsen||adulto / mayor / adulta|Meine Kinder sind schon erwachsen.|Mis hijos ya son {adultos/mayores}.
 erinnern||recordar / acordarse|Ich erinnere mich gut an ihn.|{Me acuerdo bien de/Lo recuerdo bien a/Recuerdo bien a/Me acuerdo mucho de} él. // Lo recuerdo bien. // Le recuerdo bien.
-die Vergangenheit|-|el pasado|Er spricht nie über die Vergangenheit.|[Él] nunca habla {del/sobre el} pasado. // [Él] no habla nunca {del/sobre el} pasado.
+die Vergangenheit|-|el pasado|Er spricht nie über die Vergangenheit.|{Él/} nunca habla {del/sobre el} pasado. // [Él] no habla nunca {del/sobre el} pasado.
 die Großeltern|pl|los abuelos|Meine Großeltern leben in Wien.|Mis abuelos viven en Viena.
 das Baby|Babys|el bebé|Das Baby schläft endlich.|Por fin duerme el bebé. // El bebé por fin {duerme/se ha dormido}.
 das Spielzeug|Spielzeuge|el juguete|Das war mein liebstes Spielzeug.|{Ese/Este/Eso} era mi juguete {favorito/preferido}. // Era mi juguete {favorito/preferido}.
@@ -194,12 +194,12 @@ Siempre con dativo: **sich** etwas **vorstellen** (imaginarse), **wünschen** (d
 words: `
 das Gefühl|Gefühle|el sentimiento / la sensación|Das ist ein schönes Gefühl.|{Es/Esa es/Esta es} una sensación {bonita/agradable}. // {Es/Ese es/Este es} un sentimiento {bonito/agradable}. // Es una {bonita/bella} sensación. // Es un bonito sentimiento.
 ärgern||enfadar / enfadarse / molestar|Warum ärgerst du dich?|¿Por qué te enfadas?
-wütend||furioso / enfadado / furiosa / enfadada / cabreado / cabreada|Er ist wütend auf mich.|[Él] está {furioso/enfadado/cabreado} conmigo.
+wütend||furioso / enfadado / furiosa / enfadada / cabreado / cabreada|Er ist wütend auf mich.|{Él/} está {furioso/enfadado/cabreado} conmigo.
 zufrieden||satisfecho / contento / satisfecha / contenta|Bist du mit der Note zufrieden?|¿Estás {contento/contenta/satisfecho/satisfecha} con la nota?
 weinen||llorar|Das Baby weint die ganze Nacht.|El bebé llora toda la noche.
 enttäuscht||decepcionado / decepcionada|Ich bin ein bisschen enttäuscht.|Estoy un poco {decepcionado/decepcionada}.
 überrascht||sorprendido / sorprendida|Wir waren alle überrascht.|Todos {estábamos sorprendidos/nos sorprendimos/nos quedamos sorprendidos}.
-lächeln||sonreír|Sie lächelt immer.|[Ella] siempre sonríe. // [Ella] siempre está sonriendo.
+lächeln||sonreír|Sie lächelt immer.|{Ella/} siempre sonríe. // [Ella] siempre está sonriendo.
 die Sorge|Sorgen|la preocupación|Ich mache mir Sorgen.|Estoy {preocupado/preocupada}. // Me preocupo.
 beeilen||darse prisa / apresurarse|Wir müssen uns beeilen!|¡{Tenemos que/Debemos} darnos prisa! // ¡Nos tenemos que dar prisa!
 beruhigen||calmar / tranquilizar / calmarse / tranquilizarse|Musik beruhigt mich.|La música me {calma/tranquiliza/relaja}.
@@ -215,19 +215,19 @@ langweilen||aburrir / aburrirse|Der Film langweilt mich.|La {película/peli} me 
 einsam||solo (sin compañía) / solitario / sola / solitaria|Ohne dich bin ich einsam.|Sin ti {estoy/me siento} {solo/sola}.
 verliebt||enamorado / enamorada|Lukas ist in Marie verliebt.|Lukas está enamorado de Marie.
 eifersüchtig||celoso / celosa|Sei nicht eifersüchtig!|¡No seas {celoso/celosa}! // ¡No {tengas celos/te pongas celoso/te pongas celosa}!
-die Wut|-|la rabia / la ira / la furia|Er war rot vor Wut.|[Él] estaba rojo de {rabia/ira/furia}.
+die Wut|-|la rabia / la ira / la furia|Er war rot vor Wut.|{Él/} estaba rojo de {rabia/ira/furia}.
 die Träne|Tränen|la lágrima|Ich sehe Tränen in deinen Augen.|Veo lágrimas en tus ojos.`,
 sents: `
 Ich ärgere mich oft über meinen Bruder.|{A menudo/Muchas veces} me enfado con mi hermano. // Me enfado {a menudo/mucho/muchas veces} con mi hermano.
 Heute freue ich mich sehr.|Hoy {me alegro mucho/estoy muy contento/estoy muy contenta/me siento muy contento/me siento muy contenta}.
-Er ist wütend, weil er sich geärgert hat.|[Él] está {furioso/enfadado/cabreado} porque {se ha enfadado/se enfadó/se ha molestado/se molestó}.|«sich» se adelanta junto a «er», y «hat» cierra la frase.
+Er ist wütend, weil er sich geärgert hat.|{Él/} está {furioso/enfadado/cabreado} porque {se ha enfadado/se enfadó/se ha molestado/se molestó}.|«sich» se adelanta junto a «er», y «hat» cierra la frase.
 Ich wasche mir die Hände.|Me lavo las manos.|Ya hay complemento directo, «die Hände», así que el pronombre va en dativo: mir.
 Kannst du dir das vorstellen?|¿{Puedes imaginártelo/Te lo puedes imaginar/Puedes imaginarte eso/Te puedes imaginar eso/Te lo imaginas}?
 Beeil dich, wir kommen zu spät!|¡Date prisa, {llegamos/vamos a llegar/llegaremos/que llegamos/que vamos a llegar} tarde!
 Wir haben uns gestern gelangweilt.|Ayer nos {aburrimos/hemos aburrido}.
 Ich wünsche mir mehr Zeit für dich.|{Me gustaría tener/Deseo/Desearía tener/Deseo tener/Quisiera tener/Desearía/Quisiera} más tiempo para ti.
 Hast du dich bei ihr entschuldigt?|¿Le {has pedido/pediste} {perdón/disculpas} [a ella]? // ¿Te {has disculpado/disculpaste} con ella?|«pedirle perdón a alguien» es «sich bei … entschuldigen».
-Sie weint, weil sie sich einsam fühlt.|[Ella] llora porque se siente sola.
+Sie weint, weil sie sich einsam fühlt.|{Ella/} llora porque se siente sola.
 Warum hast du so schlechte Laune?|¿Por qué estás de tan mal humor?
 Kinder, ihr müsst euch beruhigen!|¡Niños, {tenéis que/debéis} {calmaros/tranquilizaros}! // ¡Niños, os tenéis que {calmar/tranquilizar}!`,
 drills: `
@@ -294,7 +294,7 @@ vermissen||echar de menos / extrañar|Ich vermisse dich sehr.|Te echo mucho de m
 verschieden||diferente / distinto / distinta|Wir sind sehr verschieden.|Somos muy {diferentes/distintos/distintas}.
 zuverlässig||de confianza / fiable / de fiar / responsable|Marie ist immer zuverlässig.|Marie siempre es {de confianza/fiable/de fiar/responsable}. // Siempre se puede confiar en Marie.
 die Eigenschaft|Eigenschaften|la cualidad / la característica|Welche Eigenschaft ist dir wichtig?|¿Qué {cualidad/característica} {es importante para ti/te importa/te parece importante}?
-der Typ|Typen|el tipo / el tío|Er ist ein komischer Typ.|[Él] es un {tipo raro/tío raro/tipo extraño/tío extraño}.
+der Typ|Typen|el tipo / el tío|Er ist ein komischer Typ.|{Él/} es un {tipo raro/tío raro/tipo extraño/tío extraño}.
 versprechen||prometer|Ich verspreche es dir.|Te lo prometo.`,
 sents: `
 Das ist der Junge, der Gitarre spielt.|{Ese/Este} es el chico que toca la guitarra. // Es el chico que toca la guitarra.|«der Junge» es masculino y sujeto: der.
@@ -308,7 +308,7 @@ Wir haben uns im Sommer kennengelernt.|Nos conocimos en verano. // Nos hemos con
 Ich vermisse die Freunde, die in Berlin leben.|Echo de menos a los amigos que viven en Berlín. // Extraño a los amigos que viven en Berlín.
 Vertraust du Menschen, die oft lügen?|¿Confías en {personas/la gente/gente/las personas} que {mienten/miente} {a menudo/mucho/muchas veces}?
 Das Paar, das neben uns wohnt, streitet immer.|La pareja que vive {al lado/a nuestro lado/al lado de nosotros/junto a nosotros} siempre {discute/está discutiendo/se pelea}.
-Sie hat versprochen, dass sie nicht mehr lügt.|[Ella] {ha prometido/prometió} que ya no {mentirá/miente/mentiría/va a mentir} [más]. // [Ella] {ha prometido/prometió} que no {mentirá/mentiría/va a mentir} más.|Detrás del verbo «prometer», el «que» sí es «dass».`,
+Sie hat versprochen, dass sie nicht mehr lügt.|{Ella/} {ha prometido/prometió} que ya no {mentirá/miente/mentiría/va a mentir} [más]. // [Ella] {ha prometido/prometió} que no {mentirá/mentiría/va a mentir} más.|Detrás del verbo «prometer», el «que» sí es «dass».`,
 drills: `
 Das ist der Freund, ___ mir hilft.|der|dass/die|Es el amigo que me ayuda.|«der Freund» es masculino y aquí es quien ayuda: der.
 Ich habe eine Schwester, ___ in Berlin lebt.|die|der/dass|Tengo una hermana que vive en Berlín.|«Schwester» es femenino: die.
@@ -369,8 +369,8 @@ die Figur|Figuren|el personaje / la figura|Diese Figur mag ich am liebsten.|{Est
 das Video|Videos|el vídeo|Das Video dauert zwei Minuten.|El vídeo dura dos minutos.
 der Kanal|Kanäle|el canal|Ihr Kanal ist sehr beliebt.|Su canal es muy popular.
 abonnieren||suscribirse a / suscribirse|Willst du meinen Kanal abonnieren?|¿{Quieres suscribirte/Te quieres suscribir} a mi canal?
-teilen||compartir / dividir|Er teilt oft lustige Videos.|[Él] {a menudo/muchas veces} comparte vídeos {graciosos/divertidos}. // [Él] comparte {a menudo/muchas veces/muchos} vídeos {graciosos/divertidos}.
-veröffentlichen||publicar|Sie will einen Roman veröffentlichen.|[Ella] quiere publicar una novela.
+teilen||compartir / dividir|Er teilt oft lustige Videos.|{Él/} {a menudo/muchas veces} comparte vídeos {graciosos/divertidos}. // [Él] comparte {a menudo/muchas veces/muchos} vídeos {graciosos/divertidos}.
+veröffentlichen||publicar|Sie will einen Roman veröffentlichen.|{Ella/} quiere publicar una novela.
 die Werbung|-|la publicidad / los anuncios / el anuncio|Es gibt zu viel Werbung.|Hay {demasiada publicidad/demasiados anuncios}.
 der Kommentar|Kommentare|el comentario|Lies die Kommentare nicht!|¡No leas los comentarios!
 beliebt||popular / querido / querida|Die Serie ist bei Jugendlichen beliebt.|La serie es popular entre los jóvenes. // La serie gusta a los jóvenes.

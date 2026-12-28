@@ -1,7 +1,7 @@
 /* Línea U12 · mismo formato que s1.js (ver tools/CONTENIDO.md) */
-Z.section({ id: 's12', line: 'U12', t: 'Con voz propia', d: 'Opina, argumenta y prepárate para el B1', c: '#b8327a' });
+Z.section({ line: 'U12', t: 'Con voz propia', d: 'Opina, argumenta y prepárate para el B1', c: '#b8327a' });
 
-Z.unit({ id: 'u56', t: 'La gente que me rodea', goal: 'Con quien, para el que, en la que…',
+Z.unit({ t: 'La gente que me rodea', goal: 'Con quien, para el que, en la que…',
 cards: [
 { t: 'Relativos en dativo', b: `
 Ya conoces der, die y das como «que». En dativo cambian así:
@@ -84,7 +84,7 @@ Lukas|Dann komm mit! Sie brauchen Leute.|¡Pues ven! Necesitan gente.`, qs: `
 ¿Quién es la mujer con la que habló Lukas?|La vecina nueva|Su hermana|Una compañera de trabajo
 ¿A quién ayuda la asociación?|A personas mayores|A niños|A turistas` } });
 
-Z.unit({ id: 'u57', t: 'Inventos y máquinas', goal: 'Lo que fue hecho: la pasiva en pasado',
+Z.unit({ t: 'Inventos y máquinas', goal: 'Lo que fue hecho: la pasiva en pasado',
 cards: [
 { t: 'Wurde gebaut: fue construido', b: `
 En pasiva importa lo que ocurre, no quién lo hace. En pasado se usa **wurde** + participio al final:
@@ -166,7 +166,7 @@ Paul|Stimmt. Gehen wir einen Kaffee trinken?|Es verdad. ¿Vamos a tomar un café
 ¿Qué aparato miran?|Un ordenador|Un teléfono|Un robot
 ¿Qué le pasa al móvil de Paul?|No tiene batería|Se lo han robado|Está roto` } });
 
-Z.unit({ id: 'u58', t: 'Cuerpo y mente', goal: 'O… o, ni… ni, cuanto más… más',
+Z.unit({ t: 'Cuerpo y mente', goal: 'O… o, ni… ni, cuanto más… más',
 cards: [
 { t: 'Conectores en pareja', b: `
 Van siempre de dos en dos:
@@ -248,7 +248,7 @@ Paul|Einverstanden, ich fange morgen an.|De acuerdo, empiezo mañana.`, qs: `
 ¿Cuál es el problema de Paul?|El estrés|El tabaco|Una alergia
 ¿Qué le recomienda el médico?|Hacer ejercicio|Tomar pastillas|Dormir más` } });
 
-Z.unit({ id: 'u59', t: 'Yo opino que…', goal: 'Argumenta a favor y en contra',
+Z.unit({ t: 'Yo opino que…', goal: 'Argumenta a favor y en contra',
 cards: [
 { t: 'Dar tu opinión', b: `
 Para opinar sin repetir siempre «ich finde»:
@@ -330,7 +330,7 @@ Lukas|Gut, damit hast du mich überzeugt!|Vale, ¡con eso me has convencido!`, q
 ¿Qué opina Lukas al principio?|Está en contra|Está a favor|Le da igual
 ¿Qué propone Marie?|Autobuses gratis|Más aparcamientos|Ir en bicicleta` } });
 
-Z.unit({ id: 'u60', t: '¡Listo para el B1!', goal: 'Repasa todo y prepara el examen',
+Z.unit({ t: '¡Listo para el B1!', goal: 'Repasa todo y prepara el examen',
 cards: [
 { t: 'El verbo, en su sitio', b: `
 Todo lo que has aprendido sobre el orden cabe en una tabla:

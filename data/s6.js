@@ -59,7 +59,7 @@ Nein, ich habe noch nicht gebucht.|No, {todavía/aún} no he reservado.
 Marie hat viel getanzt.|Marie {ha bailado/bailó} mucho.
 Letzte Woche haben wir einen Ausflug gemacht.|La semana pasada {hicimos una excursión/fuimos de excursión/hemos hecho una excursión/hemos ido de excursión}.
 Habt ihr gestern gearbeitet?|¿{Trabajasteis/Habéis trabajado} ayer?
-Er hat nichts gesagt.|[Él] no {ha dicho/dijo} nada.|«nichts» es «nada» y no lleva otra negación: nada de «nicht nichts».
+Er hat nichts gesagt.|{Él/} no {ha dicho/dijo} nada.|«nichts» es «nada» y no lleva otra negación: nada de «nicht nichts».
 Die Leute haben laut gelacht.|La gente {se ha reído/se rio/se reía/ha reído/rio} {a carcajadas/fuerte/en voz alta/muy fuerte}.
 Ich habe den Koffer noch nicht gepackt.|{Todavía/Aún} no he hecho la maleta.
 Letztes Jahr haben wir ein Haus gemietet.|El año pasado {alquilamos/hemos alquilado} una casa.`,
@@ -146,7 +146,7 @@ Anna hat drei Postkarten geschrieben.|Anna {ha escrito/escribió} tres postales.
 Ich habe mit dem Mann an der Rezeption gesprochen.|{He hablado/Hablé} con el {hombre/señor} de [la] recepción.
 Wir haben ein Doppelzimmer genommen.|{Hemos cogido/Cogimos/Hemos tomado/Tomamos/Hemos elegido/Elegimos} una habitación doble.
 Habt ihr das Schwimmbad schon gesehen?|¿{Habéis visto ya/Ya habéis visto/Habéis visto} la piscina? // ¿Habéis visto la piscina ya?
-Er hat mir mit dem Koffer geholfen.|[Él] me {ha ayudado/ayudó} con la maleta.
+Er hat mir mit dem Koffer geholfen.|{Él/} me {ha ayudado/ayudó} con la maleta.
 Das Zimmer ist sauber, aber das Bett ist nicht bequem.|La habitación está limpia, pero la cama no es cómoda.
 Wer hat gewonnen?|¿Quién {ha ganado/ganó}?`,
 drills: `
@@ -201,8 +201,8 @@ der Strand|Strände|la playa|Wir sind zum Strand gegangen.|{Hemos ido/Fuimos} a 
 reisen||viajar|Ich bin nach Berlin gereist.|{He viajado/Viajé} a Berlín.
 fliegen||volar / ir en avión|Wir fliegen nach Madrid.|{Volamos/Vamos en avión} a Madrid.
 der Berg|Berge|la montaña / el monte|Der Berg ist sehr schön.|La montaña es muy bonita. // El monte es muy bonito.
-springen||saltar|Er springt ins Wasser.|[Él] salta al agua. // [Él] se tira al agua.
-tauchen||bucear|Er taucht gern im Meer.|[A él] le gusta bucear en el mar.
+springen||saltar|Er springt ins Wasser.|{Él/} salta al agua. // [Él] se tira al agua.
+tauchen||bucear|Er taucht gern im Meer.|{A él/} le gusta bucear en el mar.
 passieren||pasar (ocurrir) / ocurrir / suceder / pasar|Das ist mir auch passiert.|{Eso/Esto} también me {ha pasado/pasó} [a mí]. // A mí también me {ha pasado/pasó} [eso/esto]. // A mí me {ha pasado/pasó} también.
 der See|Seen|el lago|Wir haben im See gebadet.|{Nos hemos bañado/Nos bañamos} en el lago.
 die Insel|Inseln|la isla|Die Insel ist klein, aber schön.|La isla es pequeña, pero bonita.
@@ -290,7 +290,7 @@ einpacken||meter en la maleta / empaquetar / envolver|Hast du das Handtuch einge
 der Sitzplatz|Sitzplätze|el asiento / la plaza|Der Sitzplatz ist frei.|El asiento está libre.
 verpassen||perder (un tren, un autobús) / perder|Ich habe den Bus verpasst.|{He perdido/Perdí/Se me ha escapado/Se me escapó} el autobús.
 bekommen||recibir / conseguir|Hast du meine Postkarte bekommen?|¿{Has recibido/Recibiste/Te ha llegado/Te llegó} mi postal?
-erzählen||contar (una historia) / contar / narrar|Er hat uns alles erzählt.|[Él] {nos lo ha contado/nos lo contó/nos ha contado/nos contó} todo.
+erzählen||contar (una historia) / contar / narrar|Er hat uns alles erzählt.|{Él/} {nos lo ha contado/nos lo contó/nos ha contado/nos contó} todo.
 das Gepäck|-|el equipaje|Das Gepäck ist noch nicht da.|El equipaje {todavía/aún} no {está/está aquí/ha llegado}.
 zurückgeben||devolver|Hast du den Schlüssel zurückgegeben?|¿{Has devuelto/Devolviste} la llave?
 ankommen||llegar|Wann kommen wir an?|¿Cuándo llegamos? // ¿A qué hora llegamos?
@@ -298,7 +298,7 @@ abfahren||salir (un tren, un coche) / salir / partir|Der Zug ist schon abgefahre
 auspacken||deshacer (la maleta) / deshacer la maleta / desempaquetar|Hast du schon ausgepackt?|¿{Ya has deshecho/Has deshecho ya/Has deshecho} {la maleta/las maletas/el equipaje}?
 mitnehmen||llevarse / llevar (consigo) / llevar|Wir haben das Zelt mitgenommen.|{Nos hemos llevado/Nos llevamos/Hemos llevado/Llevamos} la tienda [de campaña].
 kennenlernen||conocer (por primera vez) / conocer|Ich habe Marie in Wien kennengelernt.|{Conocí/He conocido} a Marie en Viena.
-kontrollieren||revisar / controlar / comprobar|Er hat mein Ticket kontrolliert.|[Él] {ha revisado/revisó/ha controlado/controló/ha comprobado/comprobó} mi billete. // [Él] me {ha revisado/revisó} el billete.
+kontrollieren||revisar / controlar / comprobar|Er hat mein Ticket kontrolliert.|{Él/} {ha revisado/revisó/ha controlado/controló/ha comprobado/comprobó} mi billete. // [Él] me {ha revisado/revisó} el billete.
 das Gleis|Gleise|la vía / el andén|Der Zug fährt von Gleis drei ab.|El tren sale {de la vía/del andén} tres.
 die Verspätung|Verspätungen|el retraso|Der Zug hat Verspätung.|El tren {tiene/lleva/viene con} retraso.
 das Ticket|Tickets|el billete / la entrada|Hast du das Ticket?|¿Tienes {el billete/la entrada}?
@@ -316,11 +316,11 @@ Wir haben Anna vom Bahnhof abgeholt.|{Hemos recogido/Recogimos/Hemos ido a busca
 Letztes Jahr haben wir Berlin besucht.|El año pasado {visitamos/hemos visitado} Berlín.
 Wo hast du ihn kennengelernt?|¿Dónde lo {conociste/has conocido}? // ¿Dónde le {conociste/has conocido}?
 Mein Vater hat viel fotografiert.|Mi padre {ha hecho/hizo/ha sacado/sacó} muchas fotos. // Mi padre {ha fotografiado/fotografió} mucho.|Los verbos en -ieren no llevan «ge-».
-Sie hat ihren Rucksack verloren.|[Ella] {ha perdido/perdió} su mochila.
+Sie hat ihren Rucksack verloren.|{Ella/} {ha perdido/perdió} su mochila.
 Der Bus ist ohne uns abgefahren.|El autobús {ha salido/salió/se ha ido/se fue} sin {nosotros/nosotras}.
 Habt ihr die Koffer schon ausgepackt?|¿{Ya habéis deshecho/Habéis deshecho ya/Habéis deshecho} las maletas? // ¿Habéis deshecho las maletas ya?
 Zum Glück haben wir das Ticket gefunden.|{Por suerte/Afortunadamente} {hemos encontrado/encontramos} {el billete/la entrada}. // Menos mal que {hemos encontrado/encontramos} {el billete/la entrada}.
-Er hat mir von der Reise erzählt.|[Él] me {ha hablado/habló} del viaje. // [Él] me {ha contado/contó} {el viaje/cosas del viaje/cómo fue el viaje}.|«erzählen von» es contar cosas de algo.`,
+Er hat mir von der Reise erzählt.|{Él/} me {ha hablado/habló} del viaje. // [Él] me {ha contado/contó} {el viaje/cosas del viaje/cómo fue el viaje}.|«erzählen von» es contar cosas de algo.`,
 drills: `
 Der Zug ist ___. (ankommen)|angekommen|geankommen/ankommen|El tren ha llegado.|El «ge» va en medio: an + ge + kommen.
 Ich habe Paul ___. (abholen)|abgeholt|geabholt/abholt|He recogido a Paul.|El «ge» va entre el prefijo y la raíz: ab-ge-holt.

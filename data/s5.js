@@ -33,7 +33,7 @@ zu||a (hacia) / a / hacia / demasiado|Gehst du zu Anna?|¿Vas {a casa de/a ver a
 die Stadt|Städte|la ciudad|Die Stadt ist groß.|La ciudad es grande.
 der Bahnhof|Bahnhöfe|la estación (de tren) / la estación|Wir gehen zum Bahnhof.|Vamos a la estación.
 das Zentrum|Zentren|el centro|Das Zentrum ist sehr schön.|El centro es muy {bonito/hermoso}.
-von||de / desde|Er kommt von der Arbeit.|[Él] viene {del trabajo/de trabajar}.
+von||de / desde|Er kommt von der Arbeit.|{Él/} viene {del trabajo/de trabajar}.
 die Haltestelle|Haltestellen|la parada|Wo ist die Haltestelle?|¿Dónde está la parada?
 die Fahrkarte|Fahrkarten|el billete (de transporte) / el billete|Ich kaufe eine Fahrkarte.|Compro un billete.
 zu Fuß||a pie / andando / caminando|Ich gehe zu Fuß.|Voy {a pie/andando/caminando}.
@@ -120,7 +120,7 @@ schenken||regalar|Was schenkst du ihm?|¿Qué le regalas [a él]?
 die Freude|Freuden|la alegría|Musik macht mir Freude.|La música me {da alegría/alegra/hace feliz}.
 der Glückwunsch|Glückwünsche|la felicitación / la enhorabuena|Herzlichen Glückwunsch zum Geburtstag!|¡{Feliz cumpleaños/Muchas felicidades por tu cumpleaños/Felicidades por tu cumpleaños/Muchas felicidades/Felicidades}!
 zeigen||enseñar (mostrar) / mostrar / enseñar|Ich zeige dir die Stadt.|Te {enseño/muestro} la ciudad.
-die Blume|Blumen|la flor|Er schenkt ihr Blumen.|[Él] le regala flores [a ella].
+die Blume|Blumen|la flor|Er schenkt ihr Blumen.|{Él/} le regala flores [a ella].
 leihen||prestar / dejar (prestado)|Kannst du mir Geld leihen?|¿{Me puedes prestar/Puedes prestarme/Me puedes dejar/Puedes dejarme/Me prestas/Me dejas} dinero?
 folgen||seguir|Folgen Sie mir bitte!|¡{Sígame/Síganme}, por favor! // Por favor, ¡{sígame/síganme}!
 gratulieren||felicitar / dar la enhorabuena|Wir gratulieren dir!|¡Te felicitamos! // ¡Te damos la enhorabuena!
@@ -138,7 +138,7 @@ Ich helfe meiner Mutter in der Küche.|Ayudo a mi madre en la cocina. // Le ayud
 Wir danken Ihnen für die Hilfe.|Le damos las gracias por {la/su} ayuda. // Les damos las gracias por {la/su} ayuda. // Le agradecemos {la/su} ayuda. // Les agradecemos {la/su} ayuda.|Con mayúscula, «Ihnen» es «a usted» o «a ustedes».
 Es tut mir leid.|Lo siento. // Lo siento mucho.|Es una frase hecha: literalmente, «me da pena».
 Was schenken wir ihr zum Geburtstag?|¿Qué le regalamos [a ella] por su cumpleaños? // ¿Qué le regalamos [a ella] {para su/para el/por el/de} cumpleaños?|«ihr» puede ser «vosotros», pero aquí es dativo: «a ella».
-Er schickt ihnen eine Nachricht.|[Él] les {envía/manda} un mensaje.
+Er schickt ihnen eine Nachricht.|{Él/} les {envía/manda} un mensaje.
 Das Auto gehört den Nachbarn.|El coche es de los vecinos. // El coche {pertenece/les pertenece} a los vecinos.
 Schmeckt euch das Brot?|¿Os gusta el pan? // ¿Está {bueno/rico} el pan?
 Ich zeige euch mein Zimmer.|Os {enseño/muestro} mi habitación. // Os {enseño/muestro} mi cuarto.`,
@@ -278,7 +278,7 @@ Para «estar», el alemán precisa la postura: **stehen** (de pie) y **liegen** 
 ! «En» tiene dos versiones: dentro es **in**; encima es **auf**. El libro en la mesa: **auf** dem Tisch.` }],
 words: `
 die Post|-|Correos / la oficina de correos / el correo|Wo ist die Post?|¿Dónde está {Correos/la oficina de correos}?
-neben||al lado de / junto a|Er wohnt neben der Schule.|[Él] vive {al lado de la escuela/al lado del colegio/al lado del instituto/junto a la escuela/junto al colegio/junto al instituto}.
+neben||al lado de / junto a|Er wohnt neben der Schule.|{Él/} vive {al lado de la escuela/al lado del colegio/al lado del instituto/junto a la escuela/junto al colegio/junto al instituto}.
 vor||delante de / antes de / hace (tiempo)|Das Taxi wartet vor dem Haus.|El taxi espera {delante de/frente a} la casa.
 hinter||detrás de|Der Park ist hinter dem Bahnhof.|El parque está detrás de la estación.
 stehen||estar de pie / estar (de pie) / estar|Wir stehen vor der Tür.|Estamos {delante de/en/ante} la puerta. // Estamos de pie {delante de/ante} la puerta.
@@ -291,7 +291,7 @@ unter||debajo de / bajo|Die Katze ist unter dem Bett.|{El gato/La gata} está de
 über||por encima de / sobre / encima de|Die Lampe hängt über dem Tisch.|La lámpara {cuelga/está colgada/está} {encima de/sobre/por encima de} la mesa.
 an||junto a / en (al lado de) / a|Paul wartet an der Haltestelle.|Paul espera en la parada.
 liegen||estar tumbado / estar situado / estar (tumbado o situado) / estar|Der Hund liegt unter dem Tisch.|El perro está [tumbado] debajo de la mesa.
-das Krankenhaus|Krankenhäuser|el hospital|Sie arbeitet im Krankenhaus.|[Ella] trabaja en el hospital. // [Ella] trabaja en un hospital.
+das Krankenhaus|Krankenhäuser|el hospital|Sie arbeitet im Krankenhaus.|{Ella/} trabaja en el hospital. // [Ella] trabaja en un hospital.
 das Rathaus|Rathäuser|el ayuntamiento|Das Rathaus ist am Platz.|El ayuntamiento está en la plaza.
 die Bibliothek|Bibliotheken|la biblioteca|Ich lerne in der Bibliothek.|{Estudio/Aprendo} en la biblioteca.
 das Theater|Theater|el teatro|Das Theater ist neben dem Rathaus.|El teatro está {al lado del/junto al} ayuntamiento.
@@ -313,7 +313,7 @@ Hinter der Schule ist ein Park.|Detrás {de la escuela/del colegio/del instituto
 Die Kinder sind im Garten.|Los niños están en el jardín.
 Was liegt unter dem Stuhl?|¿Qué hay debajo de la silla? // ¿Qué está debajo de la silla?
 Barcelona liegt am Meer.|Barcelona está {junto al/en el/a orillas del} mar. // Barcelona tiene mar.|«das Meer» es el mar.
-Sie wohnt über uns.|[Ella] vive {encima de nosotros/encima de nosotras/encima nuestro/sobre nosotros}.
+Sie wohnt über uns.|{Ella/} vive {encima de nosotros/encima de nosotras/encima nuestro/sobre nosotros}.
 An der Ampel steht die Polizei.|En el semáforo está la policía. // La policía está en el semáforo.`,
 drills: `
 Das Auto steht vor ___ Haus.|dem|das/der|El coche está delante de la casa.|¿Dónde está? Con dativo: das Haus pasa a dem Haus.

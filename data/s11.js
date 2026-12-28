@@ -1,7 +1,7 @@
 /* Línea U11 · mismo formato que s1.js (ver tools/CONTENIDO.md) */
-Z.section({ id: 's11', line: 'U11', t: 'Lo que pasa en el mundo', d: 'Imprevistos, noticias y tu primer trabajo', c: '#0e8f6e' });
+Z.section({ line: 'U11', t: 'Lo que pasa en el mundo', d: 'Imprevistos, noticias y tu primer trabajo', c: '#0e8f6e' });
 
-Z.unit({ id: 'u51', t: 'Ya había pasado', goal: 'Cuenta qué pasó antes y qué después',
+Z.unit({ t: 'Ya había pasado', goal: 'Cuenta qué pasó antes y qué después',
 cards: [
 { t: 'Plusquamperfekt', b: `
 Es nuestro «había hecho»: algo anterior a otro momento del pasado. Se forma como el Perfekt, pero con **hatte** o **war**:
@@ -83,7 +83,7 @@ Marie|Nein. Jemand hatte mein Handy gestohlen!|No. ¡Alguien me había robado el
 ¿Por qué perdió Marie el tren?|Por una avería|Se durmió|Por un robo
 ¿Por qué no llamó a su jefe?|Le habían robado el móvil|No tenía su número|No tenía batería` } });
 
-Z.unit({ id: 'u52', t: 'Aunque llueva', goal: 'Mientras, aunque y viajes que se tuercen',
+Z.unit({ t: 'Aunque llueva', goal: 'Mientras, aunque y viajes que se tuercen',
 cards: [
 { t: 'Während: mientras', b: `
 **Während** une dos cosas que ocurren a la vez. Manda el verbo al final:
@@ -164,7 +164,7 @@ Mann|Ja. Füllen Sie das aus, während Sie warten.|Sí. Rellene esto mientras es
 ¿Por qué no sale el tren de Anna?|Por una huelga|Por una avería|Por la nieve
 ¿Cuánto cuesta cambiar el billete?|Nada|Ocho euros|Veinte euros` } });
 
-Z.unit({ id: 'u53', t: 'Busco trabajo', goal: 'Para, para que, en vez de y sin',
+Z.unit({ t: 'Busco trabajo', goal: 'Para, para que, en vez de y sin',
 cards: [
 { t: 'Um… zu o damit', b: `
 Las dos expresan finalidad. Cuenta los sujetos para elegir:
@@ -246,7 +246,7 @@ Anna|Bis morgen! Wir müssen sofort anfangen!|¡Hasta mañana! ¡Tenemos que emp
 ¿Qué le preocupa a Anna?|No tener experiencia|Tener malas notas|No saber alemán
 ¿Hasta cuándo hay plazo?|Hasta mañana|Hasta el viernes|Hasta hoy` } });
 
-Z.unit({ id: 'u54', t: 'Las noticias', goal: 'El genitivo, wegen y trotz',
+Z.unit({ t: 'Las noticias', goal: 'El genitivo, wegen y trotz',
 cards: [
 { t: 'El genitivo', b: `
 Es nuestro «de» de posesión o relación, muy usado en noticias y textos formales:
@@ -330,7 +330,7 @@ Paul|Gut. Dann lese ich ihren Bericht heute Abend.|Bien. Entonces leeré su repo
 ¿Qué ha leído Paul?|Solo el titular|Todo el artículo|Nada
 ¿Por qué suben los precios, según dicen?|Por la guerra|Por las elecciones|Por la huelga` } });
 
-Z.unit({ id: 'u55', t: 'La entrevista', goal: 'Pregunta con educación',
+Z.unit({ t: 'La entrevista', goal: 'Pregunta con educación',
 cards: [
 { t: 'Preguntas indirectas', b: `
 Suenan más amables que una pregunta directa. El verbo pasa al **final**:

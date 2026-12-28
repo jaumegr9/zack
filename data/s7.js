@@ -29,7 +29,7 @@ der Hals|Hälse|el cuello / la garganta|Tut dir der Hals weh?|¿Te duele {la gar
 der Bauch|Bäuche|la barriga / la tripa / el vientre / el estómago|Mir tut der Bauch weh.|Me duele {la barriga/la tripa/el estómago/el vientre}.
 der Rücken|Rücken|la espalda|Mir tut der Rücken weh.|Me duele la espalda.
 wehtun||doler / hacer daño|Meine Füße tun weh.|Me duelen los pies.
-das Bein|Beine|la pierna|Sie hat lange Beine.|[Ella] tiene {las piernas largas/piernas largas}.
+das Bein|Beine|la pierna|Sie hat lange Beine.|{Ella/} tiene {las piernas largas/piernas largas}.
 der Fuß|Füße|el pie|Mein Fuß tut weh.|Me duele el pie.
 der Arm|Arme|el brazo|Mir tut der Arm weh.|Me duele el brazo.
 die Hand|Hände|la mano|Gib mir bitte die Hand.|Dame la mano, por favor. // Por favor, dame la mano.
@@ -46,11 +46,11 @@ die Tablette|Tabletten|la pastilla / el comprimido|Ich muss eine Tablette nehmen
 Gute Besserung||que te mejores / que se mejore|Tschüss und gute Besserung!|¡Adiós y que {te mejores/se mejore}!`,
 sents: `
 Ich bleibe zu Hause, weil ich krank bin. // Weil ich krank bin, bleibe ich zu Hause.|Me quedo en casa porque estoy {enfermo/enferma/malo/mala}.|Detrás de «weil», el verbo va al final: weil ich krank bin.
-Er kommt nicht, weil er Fieber hat.|[Él] no viene porque tiene fiebre.
+Er kommt nicht, weil er Fieber hat.|{Él/} no viene porque tiene fiebre.
 Mir tut der Kopf weh. // Mein Kopf tut weh.|Me duele la cabeza.
 Wir gehen nicht, weil es kalt ist.|No vamos porque hace frío.
 Tut dir der Bauch weh? // Tut dein Bauch weh?|¿Te duele {la barriga/la tripa/el estómago/el vientre}?
-Sie geht zum Arzt, weil sie Husten hat.|[Ella] va al {médico/doctor} porque tiene tos.
+Sie geht zum Arzt, weil sie Husten hat.|{Ella/} va al {médico/doctor} porque tiene tos.
 Mir tun die Beine weh. // Meine Beine tun weh.|Me duelen las piernas.|«die Beine» es plural: tun, no tut.
 Warum bist du so müde?|¿Por qué estás tan {cansado/cansada}?
 Weil ich nicht viel geschlafen habe.|Porque no he dormido mucho. // Porque no dormí mucho.|El verbo conjugado, «habe», cierra la frase.
@@ -123,7 +123,7 @@ eigentlich||en realidad / realmente|Eigentlich hast du recht.|En realidad tienes
 sicher||seguro / segura|Bist du sicher?|¿Estás {seguro/segura}?
 dafür||a favor|Wer ist dafür?|¿Quién está a favor?
 dagegen||en contra|Ich bin dagegen.|Estoy en contra.
-die Wahrheit|Wahrheiten|la verdad|Er sagt immer die Wahrheit.|[Él] siempre dice la verdad.`,
+die Wahrheit|Wahrheiten|la verdad|Er sagt immer die Wahrheit.|{Él/} siempre dice la verdad.`,
 sents: `
 Ich glaube, dass er zu Hause ist. // Ich glaube, er ist zu Hause.|Creo que [él] está en casa.
 Es ist wichtig, dass du viel schläfst.|Es importante que duermas mucho.|Donde el español usa subjuntivo, aquí basta el presente.
@@ -134,7 +134,7 @@ Ich denke, dass das eine gute Idee ist. // Ich denke, das ist eine gute Idee.|{P
 Es stimmt, dass der Film langweilig ist.|Es {cierto/verdad} que la {película/peli} es aburrida.
 Vielleicht hast du recht.|Quizá {tengas/tienes} razón.|«Tener razón» se dice «recht haben».
 Wir wissen, dass ihr keine Zeit habt.|Sabemos que no tenéis tiempo.
-Er sagt, dass er kein Problem hat. // Er sagt, er hat kein Problem.|[Él] dice que no tiene ningún problema. // [Él] dice que no tiene problemas.
+Er sagt, dass er kein Problem hat. // Er sagt, er hat kein Problem.|{Él/} dice que no tiene ningún problema. // [Él] dice que no tiene problemas.
 Meiner Meinung nach ist das falsch. // Das ist meiner Meinung nach falsch.|En mi opinión, {eso/esto} {está mal/es falso/es incorrecto}.|«meiner Meinung nach» es una expresión fija; el verbo va justo detrás.
 Bist du dafür oder dagegen?|¿Estás a favor o en contra?`,
 drills: `
@@ -282,17 +282,17 @@ wiederholen||repetir / repasar|Können Sie das bitte wiederholen?|¿Puede repeti
 der Fehler|Fehler|el error / la falta / el fallo|Fehler sind ganz normal.|{Los errores/Los fallos/Las faltas} son {completamente normales/totalmente normales/muy normales/normales}.
 das Ergebnis|Ergebnisse|el resultado|Das Ergebnis kommt am Freitag.|El resultado {llega/viene/sale} el viernes.
 konzentrieren||concentrarse / concentrar|Ich kann mich nicht konzentrieren.|No {puedo concentrarme/me puedo concentrar}. // No consigo concentrarme.
-die Medizin|-|la medicina (carrera) / la medicina|Sie studiert Medizin.|[Ella] estudia {Medicina/la carrera de Medicina}.
+die Medizin|-|la medicina (carrera) / la medicina|Sie studiert Medizin.|{Ella/} estudia {Medicina/la carrera de Medicina}.
 das Semester|Semester|el semestre / el cuatrimestre|Das Semester beginnt im Oktober.|El {semestre/cuatrimestre} empieza en octubre.
 der Erfolg|Erfolge|el éxito|Viel Erfolg morgen!|¡Mucho éxito mañana! // ¡Mucha suerte mañana!`,
 sents: `
 Ich weiß nicht, ob ich Zeit habe.|No sé si tengo tiempo.|¿Tengo tiempo o no? Es una duda: ob.
 Weißt du, wann die Prüfung ist?|¿Sabes cuándo es el examen?
-Sie fragt, ob du morgen kommst.|[Ella] pregunta si vienes mañana.
+Sie fragt, ob du morgen kommst.|{Ella/} pregunta si vienes mañana.
 Ich freue mich auf das Wochenende. // Ich freue mich aufs Wochenende.|Tengo ganas de que llegue el fin de semana. // {Tengo ganas del/Tengo muchas ganas del/Me hace ilusión el} fin de semana. // Estoy deseando que llegue el fin de semana.|«sich freuen auf» es tener ganas de algo que va a pasar.
 Fühlst du dich heute besser?|¿Te {sientes/encuentras} mejor hoy?
 Ich interessiere mich für Medizin.|Me interesa la medicina. // Me intereso por la medicina.|En alemán eres tú el sujeto y se usa «für».
-Er bereitet sich auf die Prüfung vor.|[Él] se prepara para el examen. // [Él] {prepara/está preparando} el examen. // [Él] {se está preparando/está preparándose} para el examen.|«sich vorbereiten auf»: el prefijo «vor» va al final.
+Er bereitet sich auf die Prüfung vor.|{Él/} se prepara para el examen. // [Él] {prepara/está preparando} el examen. // [Él] {se está preparando/está preparándose} para el examen.|«sich vorbereiten auf»: el prefijo «vor» va al final.
 Wir sind nervös, weil wir morgen eine Prüfung haben.|Estamos {nerviosos/nerviosas} porque mañana tenemos un examen.
 Ich weiß noch nicht, was ich studieren will.|Todavía no sé qué quiero estudiar. // Aún no sé qué quiero estudiar. // No sé todavía qué quiero estudiar.
 Hast du die Prüfung bestanden?|¿Has {aprobado/pasado} el examen? // ¿{Aprobaste/Pasaste} el examen?
@@ -379,7 +379,7 @@ Marie ist am schnellsten. // Marie ist die Schnellste.|Marie es la más rápida.
 Ist Deutsch schwieriger als Spanisch?|¿Es el alemán más {difícil/complicado} que el {español/castellano}? // ¿El alemán es más {difícil/complicado} que el {español/castellano}?
 Heute ist es wärmer als gestern.|Hoy hace más calor que ayer.
 Am liebsten spiele ich Fußball.|Lo que más me gusta es jugar al fútbol. // Lo que prefiero es jugar al fútbol.
-Er ist nicht so fleißig wie du.|[Él] no es tan {trabajador/aplicado} como tú.
+Er ist nicht so fleißig wie du.|{Él/} no es tan {trabajador/aplicado} como tú.
 Wer kocht bei euch am besten?|¿Quién cocina mejor en {vuestra casa/casa}? // ¿Quién cocina mejor {de vosotros/entre vosotros/de vosotras}? // ¿Quién es el que mejor cocina en vuestra casa?
 Ich glaube, dass Lukas stärker ist als ich. // Ich glaube, dass Lukas stärker als ich ist. // Ich glaube, Lukas ist stärker als ich.|Creo que Lukas es más fuerte que yo.
 Mein Bruder ist jünger, aber größer. // Mein Bruder ist jünger, aber er ist größer.|Mi hermano es {más joven/menor/más pequeño}, pero más alto. // Mi hermano es {más joven/menor/más pequeño}, pero es más alto.
@@ -413,6 +413,7 @@ denken|pensar||hat gedacht|32
 meinen|opinar||hat gemeint|32
 hoffen|esperar que||hat gehofft|32
 stimmen|ser cierto||hat gestimmt|32
+diskutieren|debatir||hat diskutiert|32
 scheinen|brillar, parecer||hat geschienen|33
 regnen|llover||hat geregnet|33
 schneien|nevar||hat geschneit|33

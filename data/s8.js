@@ -31,7 +31,7 @@ der Rock|Röcke|la falda|Der Rock ist kurz.|La falda es corta.
 der Schuh|Schuhe|el zapato|Wo sind meine Schuhe?|¿Dónde están mis zapatos?
 der Pullover|Pullover|el jersey / el suéter|Der Pullover ist warm.|El {jersey/suéter} {es caliente/abriga/es calentito/es de abrigo/abriga mucho}.
 der Mantel|Mäntel|el abrigo|Ich suche einen Mantel.|Busco un abrigo.
-tragen||llevar (ropa) / llevar / llevar puesto / cargar|Sie trägt oft Schwarz.|[Ella] {a menudo viste de negro/viste de negro a menudo/viste a menudo de negro/va a menudo de negro/lleva a menudo negro/suele vestir de negro}. // [Ella] viste mucho de negro.
+tragen||llevar (ropa) / llevar / llevar puesto / cargar|Sie trägt oft Schwarz.|{Ella/} {a menudo viste de negro/viste de negro a menudo/viste a menudo de negro/va a menudo de negro/lleva a menudo negro/suele vestir de negro}. // [Ella] viste mucho de negro.
 rot||rojo / roja|Mein Auto ist rot.|Mi coche es rojo.
 blau||azul|Das Meer ist blau.|El mar es azul.
 grün||verde|Seine Augen sind grün.|Sus ojos son verdes. // [Él] tiene los ojos verdes.
@@ -51,7 +51,7 @@ die Brille|Brillen|las gafas|Ohne Brille sehe ich nichts.|Sin gafas no veo nada.
 sents: `
 Das ist ein schönes Kleid.|{Ese/Este/Eso/Esto} es un {vestido bonito/bonito vestido}. // Es un {vestido bonito/bonito vestido}.
 Ich suche eine schwarze Hose.|Busco un pantalón negro. // Busco {unos pantalones negros/pantalones negros}.
-Er trägt einen blauen Pullover.|[Él] lleva un {jersey/suéter} azul.|Masculino y complemento directo: las dos palabras acaban en -en.
+Er trägt einen blauen Pullover.|{Él/} lleva un {jersey/suéter} azul.|Masculino y complemento directo: las dos palabras acaban en -en.
 Marie hat neue Schuhe gekauft.|Marie {ha comprado/se ha comprado/compró/se compró} zapatos nuevos. // Marie {ha comprado/se ha comprado/compró/se compró} unos zapatos nuevos.
 Das ist ein guter Mantel.|{Ese/Este/Eso/Esto} es un {buen abrigo/abrigo bueno}. // Es un {buen abrigo/abrigo bueno}.
 Hast du ein weißes Hemd?|¿Tienes una camisa blanca?
@@ -59,7 +59,7 @@ Mein roter Rock ist zu kurz.|Mi falda roja es {demasiado/muy} corta.
 Ich brauche einen warmen Mantel für den Winter.|Necesito un abrigo {caliente/de abrigo/calentito/que abrigue} para el invierno.
 Die grüne Jacke passt mir nicht.|La {chaqueta/cazadora} verde no me {queda bien/va bien/viene/cabe/está bien/vale/entra}.
 Kann ich die Schuhe in Größe 40 anprobieren?|¿{Puedo probarme/Me puedo probar} los zapatos en la talla 40? // ¿{Puedo probarme/Me puedo probar} los zapatos {en un/del/en el/en} 40? // ¿{Puedo probarme/Me puedo probar} los zapatos {de la/en} talla 40?
-Sie trägt eine rote Mütze.|[Ella] lleva {un gorro rojo/una gorra roja}.
+Sie trägt eine rote Mütze.|{Ella/} lleva {un gorro rojo/una gorra roja}.
 Ich habe keine schwarzen Schuhe.|No tengo zapatos negros. // No tengo ningún zapato negro.|Con «keine» y plural, el adjetivo acaba en -en.`,
 drills: `
 Das ist ein ___ Rock. (rot)|roter|rote/rotes|Es una falda roja.|«Rock» es masculino (der): el adjetivo muestra la -r.
@@ -76,8 +76,8 @@ dlg: { title: 'En el probador', lines: `
 Verkäufer|Guten Tag! Kann ich Ihnen *helfen*?|¡Buenos días! ¿Puedo ayudarle?
 Anna|Ja, ich suche einen *warmen* Pullover.|Sí, busco un jersey que abrigue.
 Verkäufer|Welche *Farbe* möchten Sie?|¿Qué color quiere?
-Anna|Rot oder blau. Und keine zu enge *Größe*, bitte.|Rojo o azul. Y una talla no muy ajustada, por favor.
-Verkäufer|Hier ist ein *roter* Pullover in Größe M.|Aquí tiene un jersey rojo de la talla M.
+Anna|Rot oder blau. Und in *Größe* M, bitte.|Rojo o azul. Y de la talla M, por favor.
+Verkäufer|Hier ist ein *roter* Pullover, er ist sehr warm.|Aquí tiene un jersey rojo, abriga mucho.
 Anna|Schön! Kann ich ihn *anprobieren*?|¡Qué bonito! ¿Puedo probármelo?
 Verkäufer|Natürlich. Passt er Ihnen?|Por supuesto. ¿Le queda bien?
 Anna|Ja, perfekt. Ich nehme ihn!|Sí, perfecto. ¡Me lo llevo!`, qs: `
@@ -107,7 +107,7 @@ La regla más agradecida: en dativo y con artículo, el adjetivo acaba siempre e
 > Sie lebt mit netten Leuten zusammen. | Vive con gente maja.
 ! Recuerda: **mit, von, bei, zu, aus** y **in** (si no hay movimiento) piden dativo.` }],
 words: `
-vermieten||alquilar (a otra persona) / alquilar / poner en alquiler|Sie vermietet ein Zimmer.|[Ella] alquila una habitación.
+vermieten||alquilar (a otra persona) / alquilar / poner en alquiler|Sie vermietet ein Zimmer.|{Ella/} alquila una habitación.
 die Miete|Mieten|el alquiler|Wie hoch ist die Miete?|¿{Cuánto es/De cuánto es/A cuánto sube/Cuánto cuesta} el alquiler?
 hell||luminoso / claro / luminosa / clara|Das Zimmer ist sehr hell.|La habitación es muy {luminosa/clara}. // La habitación tiene mucha luz.
 dunkel||oscuro / oscura|Im Winter ist es früh dunkel.|En invierno {oscurece/anochece/se hace de noche} {pronto/temprano}.
@@ -115,7 +115,7 @@ gemütlich||acogedor / acogedora|Deine Wohnung ist so gemütlich!|¡Tu piso es t
 modern||moderno / moderna|Die Küche ist modern.|La cocina es moderna.
 der Eingang|Eingänge|la entrada|Der Eingang ist links.|La entrada está a la izquierda.
 der Vermieter|Vermieter|el casero / el propietario|Der Vermieter wohnt im Haus.|El {casero/propietario} vive en {el edificio/la casa/el mismo edificio}.
-umziehen||mudarse|Wir möchten im Mai umziehen.|{Queremos/Quisiéramos/Nos gustaría/Querríamos} mudarnos en mayo. // Nos {queremos/querríamos} mudar en mayo.
+umziehen||mudarse|Wir möchten im Mai umziehen.|{Quisiéramos/Queremos/Nos gustaría/Querríamos} mudarnos en mayo. // Nos {queremos/querríamos} mudar en mayo.
 der Umzug|Umzüge|la mudanza|Ich helfe dir beim Umzug.|Te ayudo con la mudanza. // Te ayudo en la mudanza.
 die WG|WGs|el piso compartido|Lukas wohnt in einer WG.|Lukas vive en un piso compartido. // Lukas comparte piso.
 der Mitbewohner|Mitbewohner|el compañero de piso|Mein Mitbewohner kocht gern.|A mi compañero de piso le gusta cocinar.
@@ -140,7 +140,7 @@ Wir wohnen in einem alten Haus.|Vivimos en una casa {vieja/antigua}. // Vivimos 
 Der alte Aufzug ist sehr langsam.|El {ascensor viejo/viejo ascensor/ascensor antiguo} es muy lento. // El {ascensor viejo/viejo ascensor/ascensor antiguo} va muy lento.
 Anna wohnt in einer kleinen WG.|Anna vive en un piso compartido pequeño. // Anna vive en un pequeño piso compartido.
 Die Miete ist zu hoch, aber die Lage ist gut.|El alquiler es {demasiado/muy} {alto/caro}, pero la {ubicación/zona/situación} es buena.
-Ich möchte ein Zimmer mit einem großen Fenster.|{Quiero/Quisiera/Me gustaría/Querría} una habitación con una ventana grande. // {Quiero/Quisiera/Me gustaría/Querría} una habitación con un ventanal.
+Ich möchte ein Zimmer mit einem großen Fenster.|{Quisiera/Quiero/Me gustaría/Querría} una habitación con una ventana grande. // {Quisiera/Quiero/Me gustaría/Querría} una habitación con un ventanal.
 Das alte Dach ist nicht mehr sicher.|El tejado {viejo/antiguo} ya no es seguro. // El viejo tejado ya no es seguro.
 Wann ziehst du um?|¿Cuándo te mudas?
 Wir haben den neuen Vertrag schon unterschrieben.|Ya {hemos firmado/firmamos} {el contrato nuevo/el nuevo contrato}.
@@ -162,7 +162,7 @@ Lea|Ja! Hier ist das Zimmer. Es hat vierzehn *Quadratmeter*.|¡Sí! Esta es la h
 Paul|Schön *hell*! Wie hoch ist die Miete?|¡Qué luminosa! ¿Cuánto es el alquiler?
 Lea|Vierhundert Euro, mit *Heizung*.|Cuatrocientos euros, con calefacción.
 Paul|Und wer wohnt hier?|¿Y quién vive aquí?
-Lea|Ich und ein *netter* Mitbewohner aus Wien.|Yo y un compañero de piso muy majo de Viena.
+Lea|Ein *netter* Mitbewohner aus Wien und ich.|Un compañero de piso muy majo, de Viena, y yo.
 Paul|Ich nehme das Zimmer! Wann kann ich *kommen*?|¡Me quedo la habitación! ¿Cuándo puedo venir?
 Lea|Du kannst am ersten Mai *einziehen*.|Puedes instalarte el uno de mayo.`, qs: `
 ¿Cuánto cuesta la habitación?|400 euros|140 euros|500 euros
@@ -197,10 +197,10 @@ die Firma|Firmen|la empresa / la compañía|Die Firma ist in Hamburg.|La empresa
 das Büro|Büros|la oficina / el despacho|Ich bin noch im Büro.|Todavía estoy en {la oficina/el despacho}. // Aún estoy en {la oficina/el despacho}. // Sigo en {la oficina/el despacho}.
 der Kollege|Kollegen|el compañero de trabajo / el colega / el compañero|Ein Kollege hilft mir.|Un {compañero/colega/compañero de trabajo} me ayuda.
 die Kollegin|Kolleginnen|la compañera de trabajo / la colega / la compañera|Meine Kollegin heißt Marie.|Mi {compañera/colega/compañera de trabajo} se llama Marie.
-die Stelle|Stellen|el puesto de trabajo / el puesto / el empleo|Sie hat eine neue Stelle.|[Ella] tiene {un puesto nuevo/un nuevo puesto/un empleo nuevo/un nuevo empleo/un trabajo nuevo/un nuevo trabajo/un puesto de trabajo nuevo/un nuevo puesto de trabajo}.
+die Stelle|Stellen|el puesto de trabajo / el puesto / el empleo|Sie hat eine neue Stelle.|{Ella/} tiene {un puesto nuevo/un nuevo puesto/un empleo nuevo/un nuevo empleo/un trabajo nuevo/un nuevo trabajo/un puesto de trabajo nuevo/un nuevo puesto de trabajo}.
 bewerben||solicitar (un puesto) / solicitar / presentarse|Ich bewerbe mich um die Stelle.|{Solicito/Me presento para/Me postulo para/Me presento a/Opto a} {el puesto/el empleo/el puesto de trabajo}.
 die Bewerbung|Bewerbungen|la solicitud de trabajo / la solicitud / la candidatura|Schicken Sie uns Ihre Bewerbung!|¡Envíenos su {solicitud/candidatura/solicitud de trabajo}! // ¡Mándenos su {solicitud/candidatura/solicitud de trabajo}!
-verdienen||ganar (dinero) / ganar / merecer|Er verdient nicht viel.|[Él] no gana mucho.
+verdienen||ganar (dinero) / ganar / merecer|Er verdient nicht viel.|{Él/} no gana mucho.
 das Gehalt|Gehälter|el sueldo / el salario|Das Gehalt ist gut.|El {sueldo/salario} es bueno. // El {sueldo/salario} está bien.
 das Praktikum|Praktika|las prácticas|Im Sommer mache ich ein Praktikum.|En verano hago [unas] prácticas.
 die Erfahrung|Erfahrungen|la experiencia|Ich habe noch keine Erfahrung.|{Todavía/Aún} no tengo experiencia.
@@ -210,17 +210,17 @@ die Ingenieurin|Ingenieurinnen|la ingeniera|Anna will Ingenieurin werden.|Anna q
 der Anwalt|Anwälte|el abogado|Der Anwalt arbeitet zu viel.|El abogado trabaja demasiado.
 die Anwältin|Anwältinnen|la abogada|Ich spreche mit der Anwältin.|Hablo con la abogada.
 das Gespräch|Gespräche|la conversación / la charla / la entrevista|Das Gespräch war kurz.|La {conversación/charla/entrevista} fue {corta/breve}.
-arbeitslos||en paro / desempleado / parado / desempleada / parada|Sie ist seit Mai arbeitslos.|[Ella] está {en paro/desempleada/parada/en el paro} desde mayo. // [Ella] lleva {en paro/desempleada/en el paro} desde mayo.
+arbeitslos||en paro / desempleado / parado / desempleada / parada|Sie ist seit Mai arbeitslos.|{Ella/} está {en paro/desempleada/parada/en el paro} desde mayo. // [Ella] lleva {en paro/desempleada/en el paro} desde mayo.
 selbstständig||autónomo / independiente / autónoma|Mein Vater ist selbstständig.|Mi padre es {autónomo/independiente}.
-kündigen||dejar el trabajo / despedir / dimitir / rescindir|Ich möchte kündigen.|{Quiero/Quisiera/Me gustaría/Querría} {dejar el trabajo/dimitir/dejar mi trabajo}.`,
+kündigen||dejar el trabajo / despedir / dimitir / rescindir|Ich möchte kündigen.|{Quisiera/Quiero/Me gustaría/Querría} {dejar el trabajo/dimitir/dejar mi trabajo}.`,
 sents: `
 Ich bin müde, deshalb gehe ich nach Hause.|Estoy {cansado/cansada}, por eso {voy/me voy} a casa.|«deshalb» ocupa el lugar 1; luego van el verbo y el sujeto.
-Er ist krank, trotzdem arbeitet er.|[Él] está {enfermo/malo}, {aun así/sin embargo/pero aun así/a pesar de todo/pero} trabaja. // [Él] está {enfermo/malo}; trabaja de todos modos.
+Er ist krank, trotzdem arbeitet er.|{Él/} está {enfermo/malo}, {aun así/sin embargo/pero aun así/a pesar de todo/pero} trabaja. // [Él] está {enfermo/malo}; trabaja de todos modos.
 Gestern musste ich lange arbeiten.|Ayer {tuve/he tenido} que trabajar {mucho/mucho tiempo/hasta tarde/muchas horas}.
 Als Kind wollte ich Arzt werden.|De {pequeño/pequeña/niño/niña} quería ser {médico/doctor}. // Cuando era {pequeño/pequeña/niño/niña} quería ser {médico/doctor}.|El oficio va sin artículo, como en español.
 Wir konnten nicht kommen.|No pudimos {venir/ir}. // No podíamos {venir/ir}. // No hemos podido {venir/ir}.
 Die Arbeit ist anstrengend, aber interessant.|El trabajo es {cansado/agotador/duro}, pero interesante.
-Sie verdient wenig, deshalb sucht sie eine neue Stelle.|[Ella] gana poco, por eso busca {un puesto nuevo/un nuevo puesto/un empleo nuevo/un nuevo empleo/otro trabajo/un trabajo nuevo/un nuevo trabajo/otro empleo/otro puesto}.
+Sie verdient wenig, deshalb sucht sie eine neue Stelle.|{Ella/} gana poco, por eso busca {un puesto nuevo/un nuevo puesto/un empleo nuevo/un nuevo empleo/otro trabajo/un trabajo nuevo/un nuevo trabajo/otro empleo/otro puesto}.
 Konntest du gestern schlafen?|¿{Pudiste/Has podido/Podías} dormir ayer?
 Ich habe keine Erfahrung, trotzdem bewerbe ich mich.|No tengo experiencia, {aun así/sin embargo/pero aun así/a pesar de todo/pero} {me presento/lo solicito/presento mi solicitud/envío mi solicitud/envío una solicitud/me postulo}.
 Paul macht ein Praktikum in einer kleinen Firma.|Paul hace [unas] prácticas en una {empresa pequeña/pequeña empresa}.
@@ -272,7 +272,7 @@ Para pedir con educación o imaginar cosas:
 «Me gustaría hacer algo» es **ich würde gern** + infinitivo al final.
 ! Los puntos lo cambian todo: k**o**nnte es «pude» y k**ö**nnte es «podría».` }],
 words: `
-werden||hacerse / volverse / convertirse en / llegar a ser / ponerse|Er will Lehrer werden.|[Él] quiere ser {profesor/maestro}. // [Él] quiere hacerse {profesor/maestro}.
+werden||hacerse / volverse / convertirse en / llegar a ser / ponerse|Er will Lehrer werden.|{Él/} quiere ser {profesor/maestro}. // [Él] quiere hacerse {profesor/maestro}.
 die Zukunft|-|el futuro|Die Zukunft ist spannend.|El futuro es {emocionante/apasionante/interesante}.
 irgendwann||en algún momento / algún día|Irgendwann lerne ich das.|{Algún día/En algún momento} {aprenderé eso/lo aprenderé/aprendo eso/aprenderé esto}.
 bestimmt||seguramente / seguro que / sin duda|Du schaffst das bestimmt.|{Seguro que/Seguramente/Sin duda} {lo consigues/lo consigues tú/lo conseguirás/lo logras/lo lograrás}. // Lo conseguirás seguro.
@@ -365,7 +365,7 @@ aufgeben||rendirse / abandonar / renunciar|Du darfst nicht aufgeben!|¡No {debes
 das Ziel|Ziele|la meta / el objetivo / el destino|Was ist dein Ziel?|¿Cuál es tu {meta/objetivo}?
 erreichen||alcanzar / conseguir / lograr|Du kannst alles erreichen.|Puedes {alcanzarlo/conseguirlo/lograrlo} todo. // Lo puedes {alcanzar/conseguir/lograr} todo. // Puedes {conseguir/lograr/alcanzar} {todo/cualquier cosa}.
 der Wunsch|Wünsche|el deseo|Ich habe einen Wunsch.|Tengo un deseo.
-das Ausland|-|el extranjero|Ich möchte im Ausland leben.|{Quiero/Quisiera/Me gustaría/Querría} vivir en el extranjero.
+das Ausland|-|el extranjero|Ich möchte im Ausland leben.|{Quisiera/Quiero/Me gustaría/Querría} vivir en el extranjero.
 das Leben|Leben|la vida|Das Leben ist schön.|La vida es {bella/bonita/hermosa}.
 versuchen||intentar / probar|Ich versuche es noch einmal.|Lo intento {otra vez/una vez más/de nuevo}. // Vuelvo a intentarlo. // Lo vuelvo a intentar.
 schaffen||conseguir (lograr) / lograr / conseguir / poder con|Wir schaffen das!|¡{Lo conseguiremos/Lo lograremos/Lo conseguimos/Podemos/Podemos con ello/Podemos con esto/Podemos con eso/Podemos hacerlo}!
@@ -395,7 +395,7 @@ Es war schwierig, trotzdem haben wir es geschafft.|{Fue/Era/Ha sido} {difícil/c
 Hast du dich schon entschieden?|¿Ya te has decidido? // ¿Te has decidido ya? // ¿Ya te decidiste? // ¿Ya lo has decidido?
 Ich glaube, dass das die beste Entscheidung war. // Ich glaube, das war die beste Entscheidung.|Creo que {esa/esta/eso/esto} {fue/ha sido/era} la mejor decisión. // Creo que {fue/ha sido} la mejor decisión.
 Früher hatte ich Angst vor der Grammatik.|Antes [le] tenía miedo a la gramática. // Antes me daba miedo la gramática.|«tener miedo a» es «Angst haben vor» con dativo.
-Ich möchte mein Deutsch verbessern, deshalb übe ich jeden Tag.|{Quiero/Quisiera/Me gustaría/Querría} mejorar mi alemán, por eso practico {todos los días/cada día}.
+Ich möchte mein Deutsch verbessern, deshalb übe ich jeden Tag.|{Quisiera/Quiero/Me gustaría/Querría} mejorar mi alemán, por eso practico {todos los días/cada día}.
 Alles ist möglich, wenn man es versucht.|Todo es posible {si/cuando} {se intenta/uno lo intenta/lo intentas}.
 Das ist nicht das Ende, sondern der Anfang.|{Esto/Eso/Este/Ese} no es el {final/fin}, sino el {principio/comienzo/inicio}. // No es el {final/fin}, sino el {principio/comienzo/inicio}.`,
 drills: `
@@ -410,7 +410,7 @@ Wir sitzen in ___ Park.|dem|den/das|Estamos sentados en el parque.|¿Dónde? No 
 Das Geschenk ist für ___ Freund. (mein)|meinen|meinem/mein|El regalo es para mi amigo.|«für» siempre pide acusativo: meinen.
 Er hat ein großes ___.|Ziel|Traum/Entscheidung|Tiene una gran meta.|«großes» acaba en -s: el nombre es neutro, das Ziel.`,
 dlg: { title: '¡A2 completado!', lines: `
-Anna|Wir haben es *geschafft*! Der A2-Kurs ist fertig.|¡Lo hemos conseguido! El curso A2 está terminado.
+Anna|Wir haben es *geschafft*! Der A2-Kurs ist zu Ende.|¡Lo hemos conseguido! El curso A2 ha terminado.
 Lukas|Ich bin so *stolz* auf uns!|¡Estoy tan orgulloso de nosotros!
 Anna|Am *Anfang* konnte ich nur «Hallo» sagen.|Al principio solo sabía decir «hola».
 Lukas|Und jetzt? Was wirst du machen?|¿Y ahora? ¿Qué harás?
