@@ -66,7 +66,7 @@ Ich fahre mit ___ Bus.|dem|der/den|Voy en autobús.|«mit» pide dativo, y «der
 Wir fahren mit ___ U-Bahn.|der|dem/die|Vamos en metro.|«die U-Bahn» en dativo es «der U-Bahn».
 Er fährt mit ___ Auto. (un)|einem|einer/ein|Va en un coche.|«das Auto» es neutro: en dativo, «einem Auto».
 Sie wohnt mit ___ Schwester. (su)|ihrer|ihrem/ihre|Vive con su hermana.|Femenino en dativo: la terminación es -er, «mit ihrer Schwester».
-Ich spiele mit ___ Kindern.|den|dem/die|Juego con los niños.|En dativo plural el artículo es «den» y el sustantivo acaba en -n.
+Ich spiele mit ___ Kindern.|den|dem/die|Juego con los niños.|En dativo plural el artículo es «den» y el sustantivo acaba en -n (salvo los plurales en -s).
 Ich gehe ___ Schule.|zur|zum/zu|Voy a la escuela.|zu + der = zur, porque «Schule» es femenino.
 Wie komme ich ___ Bahnhof?|zum|zur/nach|¿Cómo llego a la estación?|zu + dem = zum, porque «Bahnhof» es masculino.
 Der Bus kommt ___ Zentrum.|vom|zum/zur|El autobús viene del centro.|von + dem = vom. «zum» sería hacia el centro.
@@ -234,7 +234,7 @@ drills: `
 Wir gehen durch ___ Park.|den|dem/der|Vamos por el parque.|«durch» pide acusativo: der Park pasa a den Park.
 Das ist für ___ Bruder. (mi)|meinen|meinem/mein|Esto es para mi hermano.|«für» pide acusativo: meinen Bruder.
 Ich trinke Kaffee ___ Milch.|ohne|für/gegen|Bebo café sin leche.|«ohne» es «sin».
-Heute spielen wir ___ Paul und Lukas.|gegen|ohne/durch|Hoy jugamos contra Paul y Lukas.|«gegen» es «contra».
+Heute spielen wir ___ Paul und Lukas.|gegen|um/durch|Hoy jugamos contra Paul y Lukas.|«gegen» es «contra».
 Das Geschenk ist für ___. (ti)|dich|dir/du|El regalo es para ti.|«für» va con acusativo: dich, no dir.
 Ich wohne ___ meinen Eltern.|bei|zu/für|Vivo en casa de mis padres.|Vivir en casa de alguien se dice con «bei» y dativo.
 Nach ___ Kreuzung gehst du links.|der|die/dem|Después del cruce vas a la izquierda.|«nach» pide dativo: die Kreuzung pasa a der Kreuzung.
@@ -320,8 +320,8 @@ Das Auto steht vor ___ Haus.|dem|das/der|El coche está delante de la casa.|¿D�
 Die Post ist neben ___ Bank.|der|die/dem|Correos está al lado del banco.|«die Bank» en dativo es «der Bank».
 Der Park ist ___ dem Bahnhof. (detrás)|hinter|vor/unter|El parque está detrás de la estación.|«hinter» es detrás y «vor» es delante.
 Die Katze liegt ___ dem Tisch. (debajo)|unter|über/auf|El gato está debajo de la mesa.|«unter» es debajo; «auf» es encima, tocando.
-Ich stehe ___ Anna und Paul.|zwischen|neben/hinter|Estoy entre Anna y Paul.|Entre dos personas o cosas: «zwischen».
-Wir sind ___ Park.|im|am/in der|Estamos en el parque.|Dentro de un sitio masculino: in + dem = im.
+Ich stehe ___ Anna und Paul.|zwischen|auf/in|Estoy entre Anna y Paul.|Entre dos personas o cosas: «zwischen».
+Wir sind ___ Park.|im|ins/in der|Estamos en el parque.|Dentro de un sitio masculino: in + dem = im.
 Ich warte ___ Fluss. (junto al)|am|im/an der|Espero junto al río.|an + dem = am. «im Fluss» sería dentro del agua.
 Er arbeitet in ___ Bibliothek.|der|dem/die|Trabaja en la biblioteca.|Femenino en dativo: in der. No se junta.
 Das Buch ___ auf dem Tisch. (tumbado)|liegt|sitzt/hängt|El libro está en la mesa.|Lo que está plano «liegt».

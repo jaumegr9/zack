@@ -151,7 +151,7 @@ drills: `
 Ich ___ nach Hause gehen. (wollen)|will|wolle/willt|Quiero irme a casa.|En singular wollen pasa a will, sin terminación: ich will.
 ___ du ins Kino gehen? (wollen)|Willst|Wollst/Will|¿Quieres ir al cine?|Con «du»: du willst.
 Paul ___ feiern. (wollen)|will|willt/wollt|Paul quiere celebrarlo.|er will es igual que ich will, sin -t.
-___ wir grillen?|Wollen|Will/Müssen|¿Hacemos una barbacoa?|Para proponer un plan: «Wollen wir…?».
+___ wir grillen?|Wollen/Sollen|Will/Müssen|¿Hacemos una barbacoa?|Para proponer un plan: «Wollen wir…?».
 Ich ___ eine Pizza, bitte.|möchte|will/kann|Quisiera una pizza, por favor.|Para pedir con educación, möchten en lugar de wollen.
 ___ ich hier warten? (dürfen)|Darf|Dürf/Darfst|¿Puedo esperar aquí?|dürfen cambia en singular: ich darf.
 Hier ___ du nicht rauchen.|darfst|musst/sollst|Aquí tienes prohibido fumar.|Prohibición: «nicht dürfen». «Du musst nicht» sería «no hace falta».

@@ -139,7 +139,7 @@ Das ist Anna. Sie ist aus Berlin.|{Esta/Esa} es Anna. [Ella] es de Berlín.
 Er kommt nicht aus Deutschland.|[Él] no {es/viene} de Alemania.|«nicht» va detrás del verbo, al revés que nuestro «no».
 Ich spreche Spanisch und Katalanisch.|Hablo {español/castellano} y catalán.
 Sprechen Sie Deutsch?|¿Habla usted alemán? // ¿Hablan ustedes alemán? // ¿Habla alemán? // ¿Hablan alemán?
-Wer ist der Freund?|¿Quién es el {amigo/novio}?
+Wer ist die Frau?|¿Quién es la {mujer/señora}?
 Sie spricht ein bisschen Spanisch.|[Ella] habla un poco [de] {español/castellano}.
 Seid ihr aus der Schweiz?|¿Sois de Suiza?|«die Schweiz» es de los pocos países con artículo: «aus der Schweiz».
 Wir sind nicht müde.|No estamos {cansados/cansadas}.
@@ -386,7 +386,7 @@ Morgen spielen wir Fußball.|Mañana jugamos al fútbol.
 Er redet immer viel.|[Él] siempre habla mucho.
 Das kostet zwölf Euro.|{Eso/Esto} cuesta doce euros. // Cuesta doce euros.
 Ich finde die Arbeit gut.|El trabajo me parece {bueno/bien}. // Me parece {bueno/bien} el trabajo.
-Am Freitag gehe ich nie nach Hause.|El viernes nunca {voy/me voy} a casa. // Los viernes nunca {voy/me voy} a casa.`,
+Am Freitag kocht Anna nie.|{Los viernes/El viernes} Anna {nunca cocina/no cocina nunca}. // Anna {nunca cocina/no cocina nunca} {los viernes/el viernes}.`,
 drills: `
 Er ___ heute. (arbeiten)|arbeitet|arbeitt/arbeite|Hoy trabaja.|La raíz acaba en -t, así que se añade una e: arbeitet.
 Du ___ zu viel. (arbeiten)|arbeitest|arbeitst/arbeitet|Trabajas demasiado.|Raíz acabada en -t: du arbeitest.
